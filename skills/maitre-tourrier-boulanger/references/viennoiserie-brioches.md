@@ -100,10 +100,10 @@ Thomas Marie (MOF), Jean-Marie Lanio et Patrice Mitaillé préconisent l'adjonct
 * **Matière Grasse Cuve Rationnelle** : Margarine Opale cuve à 18 % (point de fusion 34–36 °C) incorporée en 2e vitesse sur réseau formé (décollement parfait des tapis, rentabilité maximale).
 * **Protocole Anti-Marbrage Version Chocolat (`V-VIE-02`)** : Pépites chocolat noir 50 % froides (+4 °C) incorporées impérativement en **1re vitesse lente (V1) pendant 45 à 60 secondes max**, évitant la fonte du beurre de cacao et le marbrage de la pâte.
 * **Règles Critiques de Volume PAC (Viennoises `V-VIE` & Brioches `V-BRI`)** :
-  * **Incorporation différée de la levure Or** : Incorporer la levure fraîche en **fin de 1ʳᵉ vitesse (V1)** afin d'éviter le choc thermique/osmotique avec l'eau glacée (+1 °C) et le sel, et préserver le stock de tréhalose membranaire.
-  * **Zéro pointage chaud avant Stock 1 cru surgelé** : Lorsque la fournée part en Stock 1 cru surgelé (`-35 °C`), limiter au strict minimum le temps en cuve/détente à 20 °C (≤ 5–10 min, pâte ≤ 19–20 °C) afin que la levure n'entame pas son bourgeonnement avant le passage en cellule.
-  * **Arrêt de pousse & Block PAC** : Stopper l'étuve (26 °C / 75–80 % HR) à **75 % du volume final** (ni `< 70 %` ni `> 85 %`), raffermir 10–15 min à +4 °C puis flash `-35 °C` jusqu'à **-10 °C sonde à cœur strict**. Voir [fermentation-et-volume-viennoiserie.md](fermentation-et-volume-viennoiserie.md).
-* **Cuisson Directe Four Ventilé** : 165 °C (11 min pour Nature 285 g cuit, 9 min pour Chocolat 142 g cuit), **ouras rigoureusement FERMÉS** tout au long pour piéger l'humidité et maintenir le satiné (ou avec coupure turbine 2 min après buée sur brioches au sucre ouras ouverts).
+  * **Chargement cuve séparé dès le départ (anti-oubli)** : Tout peser au départ en versant liquides/eau glacée + sel au fond, farines par-dessus, et **levure fraîche émiettée tout en haut sur le dôme de farine sèche** (loin du sel et de la glace).
+  * **Pointage court réduit avant Stock 1 cru surgelé** : Lorsque la fournée part en Stock 1 cru surgelé (`-35 °C`), limiter le pointage en cuve à **5–10 min max** (pâte ≤ 19–20 °C) afin que la levure n'entame pas son bourgeonnement avant le passage en cellule (15–20 min uniquement en pousse directe).
+  * **Chambre programmée & Bloc PAC** : Nuit `+4 °C` (8–10 h) $\rightarrow$ **rampe auto 35–45 min vers `18 °C` sans vapeur (`60–65 % HR`)** $\rightarrow$ pousse active `26 °C / 75 % HR` jusqu'à **75–80 % du volume final**, raffermir 10–15 min à +4 °C puis flash `-35 °C` jusqu'à **-10 °C sonde à cœur strict**. Voir [fermentation-et-volume-viennoiserie.md](fermentation-et-volume-viennoiserie.md).
+* **Cuisson Directe Four Ventilé** : 165 °C en **démarrant en ventilation faible pendant les 5 premières minutes**, puis ventilation normale (11 min Nature 285 g, 9 min Chocolat 142 g, **ouras FERMÉS** en continu ; 11–13 min Brioche sucre, **ouras OUVERTS** en continu).
 
 ---
 

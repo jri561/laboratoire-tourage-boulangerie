@@ -64,23 +64,23 @@
 
 ```mermaid
 flowchart TD
-    A["Pétrin Spirale 200 kg\nFarines + Eau glacée (+1 °C) + Œufs + PFV + Sucre + Lait + Sel\n+ Levure Or + Kimo Short (1,5%) + Soft'r Puratos (1,5%) [1]\nFrasage 5 min en 1re vitesse (V1)"]
+    A["Pétrin Spirale 200 kg\nChargement séparé (eau+sel fond -> farines -> levure sur farine sèche) [1]\nFrasage 5 min en 1re vitesse (V1)"]
     --> B["Passage en 2e vitesse (V2) :\nPétrir 4 min jusqu'à amorce de voile\nAjouter Margarine Opale [2] en dés froids\nPétrir 4 min jusqu'au VOILE PARFAIT et DÉCOLLEMENT NET"]
     --> C["INCORPORATION ANTI-ÉCRASEMENT DES PÉPITES :\nRepasser impérativement en 1re vitesse (V1)\nVerser pépites chocolat noir 50 % froides (+4 °C) [3]\nTourner 45 à 60 secondes MAX (Arrêt dès dispersion homogène)\n(Température sortie stricte : 19 °C à 21 °C)"]
-    --> D["MÉTHODE DIRECTE LE JOUR MÊME :\nPointage court en cuve 15 à 20 min chrono à 20–22 °C\n(Zéro passage 24 h au frigo, force 100 % homogène)"]
+    --> D["MÉTHODE DIRECTE LE JOUR MÊME :\nPointage court : 5–10 min max si Stock 1 -35 °C (15 min si pousse directe)\n(Zéro passage 24 h au frigo, force 100 % homogène)"]
     --> E["Pesée des bacs à 5 600 g net pile\nDivision Hydraulique 20 parts (Pâtons 280 g)\nRecoupe immédiate en deux au coupe-pâte -> 40 pièces de 140 g"]
     --> F["Détente 8 à 10 min sur tour sous bâche étanche\nFaçonnage mécanique direct sur Façonneuse à Tapis\n(Boudins cylindriques 14–16 cm parfaitement rectilignes)"]
     --> G["Plaquage 16 à 18 pièces / plaque 60x40\n1re Dorure Végétale au Pinceau + 3 coups de lame nets\nCellule Flash -35 °C (35 min) ➔ Stock 1 Cru Compact (-18 °C)"]
-    --> H["Décongélation lente (+4 °C, 8–10 h) + Pousse Étuve 26 °C / 80% HR\nArrêt strict de pousse à 70 % du volume (1 h 30 à 1 h 45)"]
+    --> H["Chambre programmée : nuit +4 °C (8–10 h)\nRampe 35–45 min -> 18 °C sans vapeur (60–65 % HR) -> 26 °C / 75 % HR\nArrêt strict de pousse à 75–80 % du volume (1 h 30 à 1 h 45)"]
     --> I["Raffermissement 10 min (+4 °C) + 2e voile dorure pistolet\nCellule Flash -35 °C sous sonde à cœur ➔ ARRÊT STRICT À -10 °C CŒUR\nStock 2 PAC Prêt-à-Cuire (-18 °C) livré aux boutiques"]
-    --> J["Enfournement Direct Congelé en Boutique (Four Ventilé 165 °C)\nDurée 9 min pile, OURAS STRICTEMENT FERMÉS tout au long\n(Ressuage grille : pépites fondantes non marbrées, moelleux 7 jours)"]
+    --> J["Enfournement Direct Congelé en Boutique (Four Ventilé 165 °C)\nVent. FAIBLE 5 min puis normale (9 min pile, OURAS FERMÉS)\n(Ressuage grille : pépites fondantes non marbrées, moelleux 7 jours)"]
 ```
 
 ---
 
 ### Étape 1 : Pétrissage & Protocole Anti-Marbrage
-1. **Frasage Biphasique avec Couple Kimo / Soft'r** :
-   * Verser l'eau très froide (+1 °C), les farines (Gruau T45 et T65), la PFV, les œufs entiers liquides, le sucre, la Trimoline, la poudre de lait 26 %, le sel, la levure Or, le S500 Kimo Short (1,5 %), le Soft'r Puratos (1,5 %) et la vanille `[1]` Bleu dans la cuve.
+1. **Chargement Séparé & Frasage Biphasique (`[1]`)** :
+   * **Chargement anti-oubli dès le départ** : verser l'eau très froide (`+1 °C`), le sel, les œufs, la PFV, le sucre, la Trimoline, la poudre de lait, les améliorants et la vanille au fond, recouvrir des farines (Gruau T45 + T65), puis **émietter la levure fraîche *L'Hirondelle Or* tout en haut sur le dôme de farine sèche** (loin du sel et de l'eau glacée).
    * Frasage pendant **5 minutes en 1ʳᵉ vitesse**.
 2. **Développement du Réseau de Gluten & Émulsion** :
    * Passer en **2ᵉ vitesse pendant 4 minutes**.
@@ -96,8 +96,8 @@ flowchart TD
 ---
 
 ### Étape 2 : Méthode Directe, Division 20x2 & Façonnage Tapis
-1. **Pointage Court en Cuve (15 à 20 min chrono)** :
-   * Laisser reposer la pâte chocolatée en cuve recouverte d'un film étanche pendant **15 à 20 minutes** à 20–22 °C.
+1. **Pointage Court en Cuve** :
+   * Si départ en **Stock 1 cru surgelé (`-35 °C`)** : limiter à **5–10 minutes maximum** à 19–21 °C (préserve le tréhalose de la levure avant congélation). Si pousse directe le jour même : **15 à 20 minutes** sous film étanche.
 2. **Division Hydraulique 20 Parts & Recoupe en Deux** :
    * Débarrasser la pâte dans des bacs plats pesés à **5 600 g net pile**.
    * Transférer dans la diviseuse hydraulique 20 parts $\longrightarrow$ délivre **20 pâtons de 280 g**.
@@ -115,9 +115,9 @@ flowchart TD
 ### Étape 3 : Standardisation des Deux Stocks PAC (Hub & Spoke)
 1. **Stock 1 : Cru Non Poussé Compact (-18 °C)** :
    * Cellule flash à **-35 °C pendant 35 minutes** $\longrightarrow$ stockage hermétique à **-18 °C**.
-2. **Pousse Contrôlée en Étuve PAC (Laboratoire Central)** :
-   * Pousse en étuve régulée à **26 °C et 80 % HR pendant 1 h 30 à 1 h 45**.
-   * **Arrêt strict de la pousse à 70 % du volume maximal**.
+2. **Pousse Contrôlée en Chambre Programmée (Laboratoire Central)** :
+   * Nuit de décongélation lente à **+4 °C pendant 8 à 10 heures**, puis **rampe automatique 35–45 min vers 18 °C sans vapeur (60–65 % HR)** avant bascule auto à **26 °C et 75 % HR** (~1 h 30 à 1 h 45).
+   * **Arrêt strict de la pousse à 75–80 % du volume maximal**.
 3. **2ᵉ Dorure & 2ᵉ Blocage PAC (Stock 2 Boutiques)** :
    * 10 min en froid positif (+4 °C) $\rightarrow$ 2e passe légère de dorure pistolet $\rightarrow$ Cellule -35 °C sous sonde $\longrightarrow$ **ARRÊT STRICT DÈS QUE LA SONDE ATTEINT -10 °C À CŒUR**.
    * Stocker à **-18 °C (Stock 2 PAC prêt-à-cuire)** pour expédition boutiques.
@@ -127,7 +127,12 @@ flowchart TD
 ### Étape 4 : Cuisson Directe Four Ventilé en Boutique (Sans Étuve)
 * **Départ four** : Directement du congélateur (-18 °C), **ZÉRO DÉCONGÉLATION**.
 * **Préchauffage Four Ventilé** : **180 °C**.
-* **Consigne de Cuisson Régulée** : **165 °C en continu**.
+* **Consigne de Cuisson Régulée** : **165 °C** — **démarrer en ventilation faible pendant les 5 premières minutes**, puis ventilation normale.
 * **Durée de Cuisson** : **9 minutes pile**.
 * **Gestion des Ouras** : **OURAS STRICTEMENT FERMÉS pendant les 9 minutes**.
 * **Ressuage** : Sur grille inox. Poids net cuit mesuré : **133 g ($\pm 2\text{ g}$)**.
+
+---
+
+### Historique des versions
+* **`v3.2` (2026-11-29)** : Chargement séparé cuve (levure sur dôme de farine), pointage `5–10 min max` si Stock 1 `-35 °C`, rampe chambre programmée, arrêt `75–80 %`, cuisson **ventilation faible 5 min**. Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.1` : [PAC_v3.1_2026-11-29/](../archives/historique_versions/PAC_v3.1_2026-11-29/).

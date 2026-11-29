@@ -32,9 +32,9 @@ Guide méthodique de résolution d'incidents en laboratoire de panification et v
   4. **Sous-pousse avant blocage PAC (`< 70 %`)** : insuffisance de gaz préexistant avant le second gel, incapacité à regonfler avant inactivation thermique de la levure (~55 °C).
   5. ***Crust locking* en cuisson directe congelée (`-18 °C`)** : ventilation forte dès l'enfournement séchant la croûte avant dégel du cœur et démarrant la prise avant l'*ovenspring*.
 * **Actions correctives** :
-  1. Incorporer la levure fraîche **en fin de 1ʳᵉ vitesse (V1)** et supprimer tout pointage chaud avant Stock 1 `-35 °C`.
-  2. Appliquer le **palier étuve anti-condensation** (`15–18 °C / 65–70 % HR`, 30–45 min) avant la pousse active (`25–26 °C / 75–78 % HR`), puis arrêter à **75–80 %**.
-  3. À l'enfournement congelé (`-18 °C`), injecter la buée puis **couper les turbines (ou vitesse minimale) pendant 2 à 3 min** avant de relancer la convection.
+  1. Charger le pétrin en **séparant les couches dès le départ** (eau/glace + sel au fond $\rightarrow$ farines $\rightarrow$ levure émiettée sur le dôme de farine sèche) et supprimer tout pointage chaud avant Stock 1 `-35 °C` (`5–10 min max`).
+  2. Programmer la chambre sur une **rampe anti-condensation de 35–45 min vers `18 °C` sans vapeur (`60–65 % HR`)** avant la bascule à `25–26 °C / 75 % HR`, puis arrêter à **75–80 %**.
+  3. À l'enfournement congelé (`-18 °C`), démarrer en **ventilation faible (vitesse 1) pendant les 5 premières minutes** (après 3 s de buée en PLF), puis passer en ventilation normale.
   4. Rotation FIFO stricte Stock 2 PAC ≤ 7–15 jours, et vérification du **Hagberg farine (cible 240–280 s)**.
 
 ---

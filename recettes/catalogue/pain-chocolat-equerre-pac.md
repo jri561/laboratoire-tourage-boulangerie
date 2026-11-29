@@ -8,7 +8,7 @@
   * **Stock 2 (Prêt-à-Cuire Poussé-Surgelé PAC -18 °C)** : Pousse menée exclusivement au laboratoire central (70–75% vol.) puis re-blocage flash à -35 °C. Expédition vers les boutiques satellites : **les boutiques n'ont aucune chambre de pousse à gérer**, enfournement direct congelé par le cuiseur.
 * **Équipements Clés** : Pétrin spirale, Laminoir Rondo, Ligne Rondo Polyline, Guillotine transversale, Cellule flash -35 °C.
 * **Format d'Atelier** : Double Page Vis-à-Vis (Page Gauche : Poste Pesée | Page Droite : Conduite Polyline, Roulage 1 Barre & Logistique Double Stock)
-* **Statut** : 🟢 Validé Production — Base PLF `v3.1` (2026-11-29) — Doctrine Officielle Laboratoire Central Multi-Boutiques
+* **Statut** : 🟢 Validé Production — Base PLF `v3.2` (2026-11-29) — Doctrine Officielle Laboratoire Central Multi-Boutiques
 
 ---
 
@@ -24,7 +24,7 @@
 | 🌀 **Tourage Unifié** | **1 Tour Double + 1 Tour Simple** | **12 films de matière grasse** | Zéro multiplication des programmes ; même pâton que le croissant |
 
 ### Tableau Chronologique des Pesées en 4 Phases
-*Détrempe Étalon PLF Universelle v3.1 (Base Farine 100,0 % = 4 450 g/bac : 70 % Gruau T45 + 30 % T65 Tradition pure) | Pétrissage : 15 min V1 (margarine en V1) + 2–3 min V2 max | Tolérance : ± 1 g ingrédients critiques.*
+*Détrempe Étalon PLF Universelle v3.2 (Base Farine 100,0 % = 4 450 g/bac : 70 % Gruau T45 + 30 % T65 Tradition pure) | Chargement séparé (levure sur dôme de farine sèche), 15 min V1 + 2–3 min V2 max | Tolérance : ± 1 g ingrédients critiques.*
 
 | Phase & Ordre | Ingrédient d'Atelier | % Meunier | Base 1 kg Farine | 1 Bac (8 000 g) | 10 Bacs (80 000 g) | 20 Bacs (160 000 g) | Spécification & Rôle Biochimique |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -66,10 +66,10 @@ flowchart TD
     --> G["Guillotine de coupe transversale Polyline\n(Longueur calibrée -> Poids net pâte pile 75 g)"]
     --> H{"AIGUILLAGE LOGISTIQUE ATELIER"}
     H -->|Circuit 1 : Stock Tampon Massif| I["Plaquage serré en bacs gerbables\nCellule Flash -35 °C (40 min)\nSTOCK CRU NON POUSSÉ (-18 °C)\nGain de place x3 / Stock pour plusieurs pousses"]
-    H -->|Circuit 2 : Alimentation Magasins| J["Décongélation Froid (+2/+4 °C)\n+ Pousse Étuve Labo Central (25–26 °C / 75% vol.)\n+ Dorure Végétale Pistolet\n+ Flash -35 °C (Sonde cœur -10 °C)\nPRÊT-À-CUIRE SURGELÉ PAC (-18 °C)"]
+    H -->|Circuit 2 : Alimentation Magasins| J["Chambre programmée (+4 °C nuit)\n+ Rampe 35–45 min -> 18 °C sans vapeur (60–65 % HR)\n+ Pousse 25–26 °C / 75 % HR (Arrêt 75–80 % vol.)\n+ Dorure Végétale + Flash -35 °C (Sonde -10 °C)\nPRÊT-À-CUIRE SURGELÉ PAC (-18 °C)"]
     I -.->|Quand le stock PAC faiblit| J
     J --> K["Expédition Boutiques Satellites\n(ZÉRO POUSSE EN BOUTIQUE)"]
-    K --> L["Poste Cuiseur (1 opérateur)\nFour ventilé 160–165 °C (18 à 20 min)\nOuras ouverts à 14 min -> Chaud permanent"]
+    K --> L["Poste Cuiseur (1 opérateur)\nBuée 3 s -> Vent. FAIBLE 5 min -> Vent. normale (160–165 °C, 18–20 min)\nOuras ouverts à 14 min -> Chaud permanent"]
 ```
 
 ---
@@ -110,10 +110,9 @@ flowchart TD
   * **Fonctionnement :** Dès que le stock de prêt-à-cuire (PAC) commence à faiblir au laboratoire ou dans les boutiques, on sort le nombre exact de plaques de cru surgelé nécessaire pour déclencher une pousse. **Une seule tournée de non poussé permet ainsi d'alimenter 3 ou 4 pousses fractionnées dans la semaine.**
 
 #### CIRCUIT 2 : RÉASSORT DU PRÊT-À-CUIRE POUSSÉ-SURGELÉ (PAC) — EXPÉDITION BOUTIQUES
-1. **Décongélation Lente :** Placer les plaques de cru non poussé en chambre positive à +2 °C / +4 °C pendant 10 h à 12 h (ou départ chambre de pousse programmée).
-2. **Pousse Contrôlée au Laboratoire Central :**
-   * Étuve régulée à **25 °C – 26 °C et 75–80 % HR** pendant **2 h 15 à 2 h 30**.
-   * **Arrêt impératif à 70–75 % du volume final** : Ne jamais pousser à 100% avant le 2e gel (préserve l'élasticité membranaire).
+1. **Décongélation & Pousse en Chambre Programmée (Laboratoire Central) :**
+   * Nuit à **+4 °C pendant 10 à 12 h**, puis **rampe automatique de 35–45 min vers 18 °C sans injection de vapeur (60–65 % HR)** pour éviter toute condensation, suivie de la pousse active à **25 °C – 26 °C et 75 % HR** (~2 h 00 à 2 h 30).
+   * **Arrêt impératif à 75–80 % du volume final** : Ne jamais pousser à 100% avant le 2e gel (préserve l'élasticité membranaire et évite le *collapse*).
 3. **Raffermissement & Dorure Végétale :** 15 minutes à +4 °C pour figer le beurre superficiel, puis pulvérisation d'un voile de dorure végétale au pistolet à 1,5 bar.
 4. **2e Blocage Flash PAC :** Cellule rapide à -35 °C $\rightarrow$ **arrêt dès que la sonde à cœur affiche -10 °C**.
 5. **Conditionnement & Expédition Magasins :** Conditionner en caisses carton étanches avec sachets bleus. Stocker à **-18 °C**. 
@@ -127,7 +126,7 @@ flowchart TD
 * **Préchauffage du Four ventilé** : Préchauffer à **185 °C – 190 °C**.
 * **Enfournement & Buée** : Enfourner immédiatement la charge congelée et injecter **3 secondes de buée**.
 * **Conduite de Cuisson** :
-  * Réguler la consigne à **160 °C à 165 °C**.
+  * **Démarrer en ventilation faible (petite vitesse) pendant les 5 premières minutes**, puis passer en **ventilation normale** à **160 °C – 165 °C**.
   * Durée totale : **18 à 20 minutes**.
   * **Ouverture des ouras à 14 minutes** pour assécher la croûte, dorer les feuillets et éliminer l'affaissement au ressuage.
 * **Ressuage** : Débarrasser sur grilles ajourées en zone tempérée sans courant d'air. Le cuiseur peut réitérer cette opération 4 à 6 fois par jour pour maintenir une vitrine chaude en permanence.
@@ -136,4 +135,5 @@ flowchart TD
 *Fiche d'atelier normalisée — Laboratoire R&D Tourage & Boulangerie — Usage exclusif opérateurs de production.*
 
 ### Historique des versions
-* **Base PLF `v3.1` (2026-11-29)** : Kimo Short `3,0 %` (`134 g`/bac), `15 min V1 (margarine en V1) + 2–3 min V2 max`, base farine `4 450 g`/bac (`8 000 g` pile). Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.0` : [PLF_v3.0_2026-11-29/](../archives/historique_versions/PLF_v3.0_2026-11-29/).
+* **Base PLF `v3.2` (2026-11-29)** : Chargement cuve séparé (levure sur dôme de farine), rampe chambre programmée anti-condensation, arrêt `75–80 %`, cuisson **ventilation faible 5 min**. Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.1` : [PAC_v3.1_2026-11-29/](../archives/historique_versions/PAC_v3.1_2026-11-29/).
+* **Base PLF `v3.1` (2026-11-29)** : Kimo Short `3,0 %` (`134 g`/bac), `15 min V1 (margarine en V1) + 2–3 min V2 max`, base farine `4 450 g`/bac (`8 000 g` pile). Archive `v3.0` : [PLF_v3.0_2026-11-29/](../archives/historique_versions/PLF_v3.0_2026-11-29/).

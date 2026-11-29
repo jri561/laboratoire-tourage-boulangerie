@@ -62,22 +62,22 @@
 
 ```mermaid
 flowchart TD
-    A["Pétrin Spirale 200 kg\nFarines + Eau glacée (+1 °C) + Œufs + PFV + Sucre + Lait + Sel\n+ Levure Or + Kimo Short (1,5%) + Soft'r Puratos (1,5%) [1]\nFrasage 5 min en 1re vitesse (V1)"]
+    A["Pétrin Spirale 200 kg\nChargement séparé (eau+sel fond -> farines -> levure sur farine sèche) [1]\nFrasage 5 min en 1re vitesse (V1)"]
     --> B["Passage en 2e vitesse (V2) :\nPétrir 4 min jusqu'à amorce de voile\nAjouter Margarine Opale [2] en dés froids\nPétrir 4 min jusqu'au VOILE PARFAIT et DÉCOLLEMENT NET\n(Température sortie stricte : 19 °C à 21 °C)"]
-    --> C["MÉTHODE DIRECTE LE JOUR MÊME :\nPointage court en cuve 15 à 20 min chrono à 20–22 °C\n(Zéro passage 24 h au frigo, force 100 % homogène)"]
+    --> C["MÉTHODE DIRECTE LE JOUR MÊME :\nPointage court : 5–10 min max si Stock 1 -35 °C (15 min si pousse directe)\n(Zéro passage 24 h au frigo, force 100 % homogène)"]
     --> D["Pesée des bacs à 5 600 g net pile\nDivision Hydraulique Immédiate 20 parts (20 x 280 g)"]
     --> E["Détente 8 à 10 min sur tour sous bâche étanche\nFaçonnage mécanique direct sur Façonneuse à Tapis\n(Boudins cylindriques 22–24 cm parfaitement rectilignes)"]
     --> F["Plaquage 10 pièces / plaque 60x40\n1re Dorure Végétale au Pinceau + 5 à 6 coups de lame nets\nCellule Flash -35 °C (35 min) ➔ Stock 1 Cru Compact (-18 °C)"]
-    --> G["Décongélation lente (+4 °C, 8–10 h) + Pousse Étuve 26 °C / 80% HR\nArrêt strict de pousse à 70 % du volume (1 h 45 à 2 h 00)"]
+    --> G["Chambre programmée : nuit +4 °C (8–10 h)\nRampe 35–45 min -> 18 °C sans vapeur (60–65 % HR) -> 26 °C / 75 % HR\nArrêt strict de pousse à 75–80 % du volume (1 h 45 à 2 h 00)"]
     --> H["Raffermissement 10 min (+4 °C) + 2e voile dorure pistolet\nCellule Flash -35 °C sous sonde à cœur ➔ ARRÊT STRICT À -10 °C CŒUR\nStock 2 PAC Prêt-à-Cuire (-18 °C) livré aux boutiques"]
-    --> I["Enfournement Direct Congelé en Boutique (Four Ventilé 165 °C)\nDurée 11 min pile, OURAS STRICTEMENT FERMÉS tout au long\n(Ressuage grille : mie filante, cotonneuse, fraîcheur 7 jours)"]
+    --> I["Enfournement Direct Congelé en Boutique (Four Ventilé 165 °C)\nVent. FAIBLE 5 min puis normale (11 min pile, OURAS FERMÉS)\n(Ressuage grille : mie filante, cotonneuse, fraîcheur 7 jours)"]
 ```
 
 ---
 
 ### Étape 1 : Pétrissage Haute Rétention & Conduite Thermique
-1. **Frasage Biphasique avec Couple Kimo / Soft'r** :
-   * Verser l'eau très froide (+1 °C), les farines (Gruau T45 et T65), la PFV, les œufs entiers liquides, le sucre, la Trimoline, la poudre de lait 26 %, le sel, la levure Or, le S500 Kimo Short (1,5 %), le Soft'r Puratos (1,5 %) et la vanille `[1]` Bleu dans la cuve.
+1. **Chargement Séparé & Frasage Biphasique (`[1]`)** :
+   * **Chargement anti-oubli dès le départ** : verser l'eau très froide (`+1 °C`), le sel, les œufs, la PFV, le sucre, la Trimoline, la poudre de lait, les améliorants et la vanille au fond, recouvrir des farines (Gruau T45 + T65), puis **émietter la levure fraîche *L'Hirondelle Or* tout en haut sur le dôme de farine sèche** (loin du sel et de l'eau glacée).
    * Frasage pendant **5 minutes en 1ʳᵉ vitesse**.
 2. **Développement du Réseau & Émulsion Lipidique** :
    * Passer en **2ᵉ vitesse pendant 4 minutes** jusqu'à amorce de lissage.
@@ -88,8 +88,8 @@ flowchart TD
 ---
 
 ### Étape 2 : Méthode Directe, Division & Façonnage Tapis
-1. **Pointage Court en Cuve (15 à 20 min chrono)** :
-   * Laisser reposer la masse en cuve sous film plastique pendant **15 à 20 minutes** à 20–22 °C.
+1. **Pointage Court en Cuve** :
+   * Si départ en **Stock 1 cru surgelé (`-35 °C`)** : limiter à **5–10 minutes maximum** à 19–21 °C (préserve le tréhalose de la levure avant congélation). Si pousse directe le jour même : **15 à 20 minutes** sous film plastique.
 2. **Division Hydraulique 20 Parts** :
    * Débarrasser la pâte par pâtons pesés à **5 600 g net pile** dans des bacs plats légèrement huilés.
    * Déposer dans la diviseuse 20 parts $\longrightarrow$ actionner le cycle : **20 pâtons de 280 g net**.
@@ -107,10 +107,10 @@ flowchart TD
 1. **Stock 1 : Cru Non Poussé Compact (-18 °C)** :
    * Passer les plaques en cellule flash à **-35 °C pendant 35 minutes**.
    * Conditionner en cartons sous sache PE étanche fermée. Stocker à **-18 °C**.
-2. **Pousse Contrôlée en Étuve PAC (Laboratoire Central)** :
-   * Si départ Stock 1 : Décongélation lente à **+2 °C / +4 °C pendant 8 à 10 heures**.
-   * Pousse en étuve à **26 °C et 80 % HR pendant 1 h 45 à 2 h 00**.
-   * **Arrêt impératif de la pousse à 70 % du volume maximal**.
+2. **Pousse Contrôlée en Chambre Programmée (Laboratoire Central)** :
+   * Nuit de décongélation lente à **+4 °C pendant 8 à 10 heures** (zéro manutention).
+   * Au déclenchement auto : **rampe douce 35–45 min vers 18 °C sans vapeur (60–65 % HR)**, puis bascule à **26 °C et 75 % HR** (~1 h 45 à 2 h 00).
+   * **Arrêt impératif de la pousse à 75–80 % du volume maximal**.
 3. **2ᵉ Dorure & 2ᵉ Blocage PAC (Stock 2 Boutiques)** :
    * Sortir de l'étuve et passer **10 minutes en froid positif (+4 °C)**.
    * Pulvériser une seconde passe de **Dorure Végétale au pistolet**.
@@ -123,7 +123,12 @@ flowchart TD
 ### Étape 4 : Cuisson Directe Four Ventilé en Boutique (Sans Étuve)
 * **Départ four** : Directement du congélateur (-18 °C) dans le four ventilé en boutique, **ZÉRO DÉCONGÉLATION PRÉALABLE**.
 * **Préchauffage Four Ventilé** : **180 °C**.
-* **Consigne de Cuisson Régulée** : **165 °C en continu**.
+* **Consigne de Cuisson Régulée** : **165 °C** — **démarrer en ventilation faible pendant les 5 premières minutes**, puis ventilation normale.
 * **Durée de Cuisson** : **11 minutes pile**.
 * **Gestion des Ouras** : **OURAS STRICTEMENT FERMÉS pendant les 11 minutes**.
 * **Ressuage** : Sur grille inox. Poids net cuit mesuré : **266 g ($\pm 3\text{ g}$)**. Moelleux 7 jours garanti par le clivage enzymatique de Soft'r.
+
+---
+
+### Historique des versions
+* **`v3.2` (2026-11-29)** : Chargement séparé cuve (levure sur dôme de farine), pointage `5–10 min max` si Stock 1 `-35 °C`, rampe chambre programmée, arrêt `75–80 %`, cuisson **ventilation faible 5 min**. Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.1` : [PAC_v3.1_2026-11-29/](../archives/historique_versions/PAC_v3.1_2026-11-29/).

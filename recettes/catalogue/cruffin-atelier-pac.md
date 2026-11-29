@@ -5,7 +5,7 @@
 * **Procédé** : Double Congélation PAC (Cru Surgelé -35 °C $\rightarrow$ Pousse Étuvée en Alvéoles $\rightarrow$ Blocage PAC Sonde -10 °C à cœur)
 * **Ligne de Façonnage** : Laminoir Rondo Compas + Polyline (Disques de découpe bandelettes + Fente axiale + Façonnage en turban + Moules muffins)
 * **Format d'Atelier** : Double Page Vis-à-Vis (Page Gauche : Poste Pesée & Pâton | Page Droite : Conduite Moules Muffins, PAC & Finition Sucre)
-* **Version** : `v2.0-STANDARD-USINE` (Base PLF `v3.1` — 2026-11-29) | **Statut** : 🟢 Validé Production & Standard Atelier
+* **Version** : `v2.0-STANDARD-USINE` (Base PLF `v3.2` — 2026-11-29) | **Statut** : 🟢 Validé Production & Standard Atelier
 
 ---
 
@@ -23,7 +23,7 @@
 ---
 
 ### Tableau Chronologique des Pesées en 4 Phases
-*Détrempe Étalon PLF Universelle v3.1 (Base Farine 100,0 % = 4 450 g/bac : 70 % Gruau T45 + 30 % T65 Tradition pure) | Pétrissage : 15 min V1 (margarine en V1) + 2–3 min V2 max | Tolérance : ± 1 g ingrédients critiques.*
+*Détrempe Étalon PLF Universelle v3.2 (Base Farine 100,0 % = 4 450 g/bac : 70 % Gruau T45 + 30 % T65 Tradition pure) | Chargement séparé (levure sur dôme de farine sèche), 15 min V1 + 2–3 min V2 max | Tolérance : ± 1 g ingrédients critiques.*
 
 | Phase & Ordre | Ingrédient d'Atelier | % Meunier | Base 1 kg Farine | 1 Bac (8 000 g) | 10 Bacs (80 000 g) | 20 Bacs (160 000 g) | Spécification & Rôle Biochimique |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -115,10 +115,9 @@ flowchart TD
 1. **1ʳᵉ Surgélation Flash** :
    * Chariots de plaques muffins passés en cellule flash à **-35 °C pendant 40 minutes**.
    * Stockage tampon en cartons hermétiques étanches à **-18 °C**.
-2. **Pousse Contrôlée (Après décongélation nocturne)** :
-   * Décongélation lente en chambre positive à +2 °C / +4 °C pendant 10 h à 12 h.
-   * Transfert en étuve à **25 °C – 26 °C et 75–80 % HR** pendant **2 h 15 à 2 h 30**.
-   * **Arrêt de pousse strict à 70–75 % du volume** : Le pâton doit atteindre le rebord supérieur de l'alvéole sans déborder sur les côtés.
+2. **Pousse Contrôlée en Chambre Programmée (Après décongélation nocturne)** :
+   * Nuit à **+4 °C pendant 10 h à 12 h**, puis **rampe automatique 35–45 min vers 18 °C sans vapeur (60–65 % HR)** avant bascule auto à **25 °C – 26 °C et 75 % HR** (~2 h 00 à 2 h 30).
+   * **Arrêt de pousse strict à 75–80 % du volume** : Le pâton doit atteindre le rebord supérieur de l'alvéole sans déborder sur les côtés.
 3. **Raffermissement & 2ᵉ Blocage PAC** :
    * Passer les chariots **15 minutes à +4 °C** pour figer les graisses. (Zéro dorure : le sucre d'enrobage final assure le visuel).
    * Cellule flash -35 °C $\rightarrow$ **arrêt strict dès que la sonde atteint -10 °C à cœur**.
@@ -131,7 +130,7 @@ flowchart TD
 * **Préchauffage four** : Préchauffer à **185 °C – 190 °C**.
 * **Enfournement & Buée** : Enfourner la charge et injecter **3 secondes de buée**.
 * **Conduite de Cuisson (Adaptée Moules Silicone $\lambda = 0,16\text{ W/(m}\cdot\text{K)}$)** :
-  * Consigne de température : **165 °C à 170 °C** (le silicone étant isolant, ne pas descendre sous 165 °C afin de bien saisir la base et les parois).
+  * **Démarrer en ventilation faible (petite vitesse) pendant les 5 premières minutes**, puis passer en **ventilation normale** à **165 °C – 170 °C** (le silicone étant isolant, ne pas descendre sous 165 °C afin de bien saisir la base et les parois).
   * Durée : **20 à 22 minutes** en moules silicone *(17 à 19 minutes si alvéoles métalliques)*.
   * **Ouverture des ouras à 16–17 minutes** (ou 14 min sur métal) pour sécher le feuilletage et évaporer l'humidité de fond d'alvéole.
 * **Démoulage & Enrobage Immédiat à Chaud (Règle d'Or)** :
@@ -143,4 +142,5 @@ flowchart TD
 ---
 
 ### Historique des versions
-* **Base PLF `v3.1` (2026-11-29)** : Kimo Short `3,0 %` (`134 g`/bac), `15 min V1 (margarine en V1) + 2–3 min V2 max`, base farine `4 450 g`/bac (`8 000 g` pile). Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.0` : [PLF_v3.0_2026-11-29/](../archives/historique_versions/PLF_v3.0_2026-11-29/).
+* **Base PLF `v3.2` (2026-11-29)** : Chargement séparé cuve (levure sur dôme de farine), rampe chambre programmée, arrêt `75–80 %`, cuisson **ventilation faible 5 min**. Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.1` : [PAC_v3.1_2026-11-29/](../archives/historique_versions/PAC_v3.1_2026-11-29/).
+* **Base PLF `v3.1` (2026-11-29)** : Kimo Short `3,0 %` (`134 g`/bac), `15 min V1 (margarine en V1) + 2–3 min V2 max`, base farine `4 450 g`/bac (`8 000 g` pile). Archive `v3.0` : [PLF_v3.0_2026-11-29/](../archives/historique_versions/PLF_v3.0_2026-11-29/).

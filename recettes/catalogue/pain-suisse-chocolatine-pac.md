@@ -5,7 +5,7 @@
 * **Procédé** : Double Congélation PAC (Cru Surgelé -35 °C $\rightarrow$ Pousse Étuvée $\rightarrow$ Blocage PAC Sonde -10 °C à cœur)
 * **Ligne de Façonnage** : Ligne Rondo Polyline (Doseuse de crème + Racleur à mi-bande + Épandeur pépites + Plieuse portefeuille + Guillotine)
 * **Format d'Atelier** : Double Page Vis-à-Vis (Page Gauche : Poste Pesée & Garnitures | Page Droite : Conduite Polyline, PAC & Cuisson)
-* **Version** : `v1.0-STANDARD-USINE` (Base PLF `v3.1` — 2026-11-29) | **Statut** : 🟢 Validé Production & Standard Atelier
+* **Version** : `v1.0-STANDARD-USINE` (Base PLF `v3.2` — 2026-11-29) | **Statut** : 🟢 Validé Production & Standard Atelier
 
 ---
 
@@ -23,7 +23,7 @@
 ---
 
 ### Tableau Chronologique des Pesées en 4 Phases
-*Détrempe Étalon PLF Universelle v3.1 (Base Farine 100,0 % = 4 450 g/bac : 70 % Gruau T45 + 30 % T65 Tradition pure) | Pétrissage : 15 min V1 (margarine en V1) + 2–3 min V2 max | Tolérance : ± 1 g ingrédients critiques.*
+*Détrempe Étalon PLF Universelle v3.2 (Base Farine 100,0 % = 4 450 g/bac : 70 % Gruau T45 + 30 % T65 Tradition pure) | Chargement séparé (levure sur dôme de farine sèche), 15 min V1 + 2–3 min V2 max | Tolérance : ± 1 g ingrédients critiques.*
 
 | Phase & Ordre | Ingrédient d'Atelier | % Meunier | Base 1 kg Farine | 1 Bac (8 000 g) | 10 Bacs (80 000 g) | 20 Bacs (160 000 g) | Spécification & Rôle Biochimique |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -136,10 +136,9 @@ flowchart TD
    * Déposer sur plaques 60×40 (3 rangées de 5 ou 6 = **15 à 18 pièces par plaque**, sur Silpat ou papier siliconé).
    * Passage immédiat en cellule flash à **-35 °C pendant 45 minutes**.
    * Stockage tampon en cartons hermétiques étanches à **-18 °C**.
-2. **Pousse Contrôlée (Après décongélation)** :
-   * Décongélation lente en froid positif (+2 °C à +4 °C) pendant 10 h à 12 h.
-   * Transfert en étuve régulée à **25 °C – 26 °C et 75–80 % HR** pendant **2 h 15 à 2 h 30**.
-   * **Arrêt de pousse strict à 70–75 % du volume** : Les pavés doivent gonfler de manière compacte sans que la crème ne déborde par les tranches ouvertes.
+2. **Pousse Contrôlée en Chambre Programmée (Après décongélation)** :
+   * Nuit à **+4 °C pendant 10 h à 12 h**, puis **rampe automatique 35–45 min vers 18 °C sans vapeur (60–65 % HR)** avant bascule auto à **25 °C – 26 °C et 75 % HR** (~2 h 00 à 2 h 30).
+   * **Arrêt de pousse strict à 75–80 % du volume** : Les pavés doivent gonfler de manière compacte sans que la crème ne déborde par les tranches ouvertes.
 3. **Raffermissement & Dorure Végétale** :
    * Passage **15 minutes à +4 °C** pour figer les graisses de surface.
    * Pulvériser un voile de **Dorure Végétale au pistolet** sur le dessus des pavés.
@@ -155,7 +154,7 @@ flowchart TD
 * **Préchauffage four ventilé** : Préchauffer à **185 °C – 190 °C**.
 * **Enfournement & Buée** : Enfourner la charge et injecter **3 secondes de buée**.
 * **Conduite de Cuisson** :
-  * Consigne de température : **160 °C à 165 °C**.
+  * **Démarrer en ventilation faible (petite vitesse) pendant les 5 premières minutes**, puis passer en **ventilation normale** à **160 °C – 165 °C**.
   * Durée : **15 à 17 minutes**.
   * **Ouverture des ouras à 13 minutes** pour sécher le feuilletage et donner une texture croustillante à la croûte supérieure.
 * **Ressuage** : Débarrasser sur grilles à température ambiante. (Pas de sirop nécessaire sur le Pain Suisse standard, la dorure végétale apporte une brillance dorée naturelle).
@@ -163,4 +162,5 @@ flowchart TD
 ---
 
 ### Historique des versions
-* **Base PLF `v3.1` (2026-11-29)** : Kimo Short `3,0 %` (`134 g`/bac), `15 min V1 (margarine en V1) + 2–3 min V2 max`, base farine `4 450 g`/bac (`8 000 g` pile). Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.0` : [PLF_v3.0_2026-11-29/](../archives/historique_versions/PLF_v3.0_2026-11-29/).
+* **Base PLF `v3.2` (2026-11-29)** : Chargement séparé cuve (levure sur dôme de farine), rampe chambre programmée, arrêt `75–80 %`, cuisson **ventilation faible 5 min**. Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.1` : [PAC_v3.1_2026-11-29/](../archives/historique_versions/PAC_v3.1_2026-11-29/).
+* **Base PLF `v3.1` (2026-11-29)** : Kimo Short `3,0 %` (`134 g`/bac), `15 min V1 (margarine en V1) + 2–3 min V2 max`, base farine `4 450 g`/bac (`8 000 g` pile). Archive `v3.0` : [PLF_v3.0_2026-11-29/](../archives/historique_versions/PLF_v3.0_2026-11-29/).

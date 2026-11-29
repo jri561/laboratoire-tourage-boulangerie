@@ -38,8 +38,8 @@ D'après les fiches techniques Lesaffre France (*L'hirondelle pâtes sucrées* /
 | **1. Direct Jour Même** | 2,5–3,5 % | 22–24 °C | 15–45 min à 20–24 °C | 25–27 °C / 75–80 % HR (90–120 min) | Zéro stress gel ; surveiller la détente avant façonnage |
 | **2. Pointage Retardé Masse** | 2,0–2,5 % | 18–21 °C | Flash `-35 °C` puis `0 à +1,5 °C` (12–15 h) | 25–26 °C / 75–80 % HR (2 h–2 h 30) | Ne jamais monter à +4 °C en masse 8 kg (sur-fermentation) |
 | **3. Pousse Contrôlée / Bloquée** | 1,5–2,2 % | 16–20 °C | Blocage sur pièces façonnées `+2 à +4 °C` (12–24 h) | Remontée 16–18 °C puis 25–26 °C / 75–80 % HR | Éviter l'à-coup thermique (point de rosée) |
-| **4. Cru Surgelé (Stock 1)** | 4,0–5,0 % | **19–21 °C** (max 23 °C INBP) | **Zéro pointage chaud** (flash `-35 °C` immédiat) → `-18 °C` | Décongélation `+2/+4 °C` (10–15 h) → palier 15–18 °C → 25–26 °C | Incorporation levure fin V1 ; rotation `-18 °C` ≤ 15–30 j |
-| **5. Double Congélation PAC (Stock 2)** | **4,2–4,8 %** | **19–21 °C** | Stock 1 cru (`-18 °C`) → décongélation + étuve | Arrêt pousse **75–80 %** → ressuyage 10–15 min `+4 °C` → flash `-35 °C` (cœur `-10 °C`) → `-18 °C` | Double stress : arrêt pousse ni `< 70 %` ni `> 85 %` ; cuisson turbine coupée post-buée ; rotation Stock 2 idéalement ≤ 7–15 j |
+| **4. Cru Surgelé (Stock 1)** | 4,0–5,0 % | **19–21 °C** (max 23 °C INBP) | **Zéro pointage chaud** (flash `-35 °C` immédiat) → `-18 °C` | Décongélation `+4 °C` (nuit) → rampe 18 °C (sans vapeur) → 25–26 °C | Levure sur dôme de farine (loin sel/glace) ; rotation `-18 °C` ≤ 15–30 j |
+| **5. Double Congélation PAC (Stock 2)** | **4,2–4,8 %** | **19–21 °C** | Stock 1 cru (`-18 °C`) → décongélation `+4 °C` + rampe étuve | Arrêt pousse **75–80 %** → ressuyage 10–15 min `+4 °C` → flash `-35 °C` (cœur `-10 °C`) → `-18 °C` | Double stress : arrêt pousse **75–80 %** ; four **ventilation faible 5 min** ; rotation Stock 2 ≤ 7–15 j |
 
 ---
 
@@ -47,10 +47,14 @@ D'après les fiches techniques Lesaffre France (*L'hirondelle pâtes sucrées* /
 
 Les travaux de cryobiologie (Méric et al. 1995 ; Hino et al. 1990 ; Hsu et al. 1979 ; Ribotta et al. 2003 ; Verheyen et al. 2014/2016 ; Ban et al. 2016 ; Xie et al. 2025) démontrent pourquoi le volume chute si trois verrous ne sont pas respectés :
 
-### Loi 1 — Incorporation différée de la levure fraîche (protéger le tréhalose et éviter le choc sel/glace)
+### Loi 1 — Chargement complet séparé en cuve (anti-oubli sur 160–200 kg) pour protéger le tréhalose
 * **Mécanisme prouvé** : Méric et al. (1995, *Cereal Chem.*) montrent que le catabolisme du tréhalose démarre dès l'hydratation : après 45 min de préparation à 22 °C + 80 min de repos à 20 °C, le tréhalose chute de **9,6–13,7 % à 3,6 %** (sous le seuil critique protecteur de **4–5 %**), provoquant une perte de pouvoir gazéifiant de **25–32 %** après stockage congelé. Hino et al. (1990) confirment cette chute dès **30 min** de pré-fermentation.
 * **Choc osmotique & thermique** : Selon les guides Lesaffre (*Saf-Instant*) et la revue Rosell & Gómez, le contact direct de la levure avec l'**eau glacée / glace paillette** ou simultanément avec le **sel** provoque un choc thermique et osmotique aigu (lyse cellulaire).
-* **Consigne atelier** : Sur toutes les recettes **cru surgelé et PAC** (PLF `15 min V1`, Viennoises, Brioches), incorporer la levure fraîche émiettée **en fin de 1ʳᵉ vitesse (les 2 à 3 dernières minutes de V1)** — jamais dès le départ dans le bain d'eau glacée et de sel — après que farines, eau, sucre et sel ont formé un premier amalgame homogène. *(Alternative industrielle au-delà de 3 mois de stockage : levure semi-sèche surgelée Lesaffre LHIS Or, insensible à l'eau glacée et dosée 2,5× moins).*
+* **Consigne atelier principale sur pétrins 160–200 kg (Zéro oubli + Zéro choc)** : En production de masse (3,7 à 4,2 kg de levure pour 160 kg de pâte à 45 % d'hydratation), ajouter la levure en fin de V1 exposerait à deux risques majeurs : pâte déjà trop ferme pour disperser la levure de façon homogène et risque d'oubli opérateur. **Tout peser et charger dès le départ en respectant strictement la séparation par couches dans la cuve** :
+  1. Eau froide (`+1 °C`) / glace écaille + **sel** + liquides/sucres au fond.
+  2. **Farines par-dessus** (tapis isolant sec).
+  3. **Levure fraîche *L'Hirondelle Or* émiettée tout en haut sur le dôme de farine sèche**, à l'opposé du sel (zéro contact direct avec la glace ou le sel avant le démarrage mécanique).
+  *(Option secondaire si pétrissage très long : ajout à 3–4 min de V1 une fois l'eau et la glace liées, mais jamais en toute fin de V1 sur pâte ferme. Alternative industrielle au-delà de 3 mois de stockage : levure semi-sèche surgelée Lesaffre LHIS Or, insensible à l'eau glacée et dosée 2,5× moins).*
 
 ### Loi 2 — Zéro pointage chaud avant la 1ʳᵉ surgélation crue (`-35 °C`)
 * **Preuves quantitatives** :
@@ -80,12 +84,13 @@ Le **point de rosée ($T_d$)** est la température à laquelle l'air saturé (10
 * **Si $T_{\text{surface pâton}} < T_d$** : L'eau condense sur la pièce froide → pellicule liquide collante → **les spires et les bords des feuillets se collent**, la levure de surface démarre pendant que le cœur reste figé → apparition de cloques puis chute de développement.
 * **Si HR `< 70 %` ou ventilation excessive** : Évaporation rapide → **croûtage sec** formant une carapace rigide qui bloque l'expansion gazeuse et provoque des déchirures.
 
-### 4.2 Protocole d'étuve en 2 paliers (cru décongelé → PAC)
-1. **Décongélation lente nocturne** : Chambre positive à **+2 °C / +4 °C pendant 10 à 15 h** (sous housse ou à 70–75 % HR) pour amener le cœur à +2 °C sans choc thermique ni réveil anarchique.
-2. **Palier 1 — Réchauffage anti-condensation (30–45 min)** : Étuve à **15–18 °C, 65–70 % HR** (ou mode *Rest* sans injection vapeur massive) pour franchir +14/+16 °C à cœur **avant** d'injecter chaleur et humidité.
-3. **Palier 2 — Pousse active** :
-   * **PLF beurrée (`V-PLF-01..07`)** : **25 °C – 26 °C** (strictement sous la zone de fusion du beurre 29–34 °C) et **75–78 % HR** (~2 h 00 à 2 h 30).
-   * **Viennoises & Brioches (`V-VIE`, `V-BRI`)** : **26 °C – 27 °C** et **75–80 % HR** (~1 h 45 à 2 h 00).
+### 4.2 Conduite en chambre de fermentation programmée (décongélation `+4 °C` $\rightarrow$ bascule auto)
+En atelier équipé d'une chambre de fermentation programmée (cycle automatique nuit $\rightarrow$ pousse sans manutention) :
+1. **Décongélation lente nocturne** : Sortie `-18 °C` $\rightarrow$ chambre programmée à **+4 °C pendant 8 à 12 h** (ou `+2/+4 °C` 10–15 h) pour décongeler le cœur sans réveil fermentaire prématuré.
+2. **Rampe automatique anti-condensation (35–45 min, sans vapeur)** : Au déclenchement programmé, monter progressivement vers **18 °C sans injection d'humidité (`60–65 % HR`)** afin de réchauffer les chariots et la surface des pièces au-dessus du point de rosée **avant** l'envoi de vapeur. *(Si l'armoire ne possède qu'un seul palier fixe sans retard vapeur, baisser la consigne d'étuve à `25 °C / 72–74 % HR` au lieu de `80 % HR`).*
+3. **Bascule automatique en pousse active** :
+   * **PLF beurrée (`V-PLF-01..07`)** : **25 °C – 26 °C** (strictement sous la zone de fusion du beurre 29–34 °C) et **75 % HR** (~2 h 00 à 2 h 30).
+   * **Viennoises & Brioches (`V-VIE`, `V-BRI`)** : **26 °C** et **75 % HR** (~1 h 30 à 2 h 00).
 
 ---
 
@@ -115,9 +120,9 @@ D'après Bloksma (1986, 1990), Fan et al. (1999), Deligny & Lucas (2015), Lucas 
 En four ventilé, la convection forte dès l'enfournement sur des pièces glacées sèche et coagule la peau externe (**crust set point**) avant que le cœur à `-18 °C` ait atteint `+50/+65 °C` : **la croûte fige et bloque le volume**.
 1. **Remise en température courte optionnelle (si possible en boutique)** : *La Toque* (2023) et les fiches PAC industrielles (Panydis, Baker & Baker, Bridor) recommandent **15 à 40 min** à température ambiante avant enfournement (ou cycle de pré-décongélation vapeur type *MIWE Frostlingsbacken* jusqu'à ~0 °C à cœur) pour éviter le « blanc à cœur » et laisser la peau souple au démarrage.
 2. **Sur-préchauffage contrôlé** : Préchauffer à **185–195 °C** (+15 à +25 °C au-dessus de la consigne de cuisson) pour compenser la chute thermique de la charge à `-18 °C` (Eurofours eDrive4 applique +30 °C par défaut).
-3. **Injection de buée + Coupure turbine / période calme post-buée** :
-   * Injecter **3 à 5 s de buée** dès fermeture de porte, **turbines à l'arrêt** (indispensable pour que la vapeur condense uniformément sur la peau froide, Convotherm *BakePro* ; Eurofours maintient les turbines coupées pendant la buée + 30 s ; Pavailler *Zirco* intègre un paramètre dédié « Arrêt ventilateur après injection de buée »).
-   * Laisser une **phase calme de 2 à 3 min** (ventilation coupée ou vitesse minimale 40 % type *Softbaking* / *Pack pâtisserie fine*) le temps que le cœur franchisse 0 °C et démarre l'*ovenspring*, puis réguler à **160–165 °C** (165–170 °C selon charge).
+3. **Injection de buée + Démarrage en ventilation faible (5 premières minutes)** :
+   * Injecter **3 s de buée** au départ sur la PLF (turbines coupées durant la buée sur Eurofours/Pavailler/Convotherm pour condenser uniformément sur la surface froide).
+   * **Démarrer la cuisson en ventilation faible (petite vitesse / vitesse 1) pendant les 5 premières minutes** pour laisser le cœur à `-18 °C` dégeler et enclencher l'*ovenspring* sans croûter prématurément la peau, puis passer en **ventilation normale** à **160–165 °C** (165–170 °C selon charge) pour achever cuisson et dorure.
 4. **Ouverture des ouras en fin de cuisson** :
    * **PLF & Brioche au sucre (`V-PLF`, `V-BRI-01`)** : oura fermé au départ, puis **ouverture impérative les 3 à 5 dernières minutes** (à 13–14 min) pour évacuer l'humidité, vitrifier le feuilletage et empêcher le ramollissement/affaissement au ressuage.
    * **Pains Viennois (`V-VIE-01/02`)** : cuits **ouras fermés** pour préserver la tendreté de croûte sans croûtage épais.
@@ -128,10 +133,10 @@ En four ventilé, la convection forte dès l'enfournement sur des pièces glacé
 
 | Symptôme observé | Produit concerné | Cause racine probable | Action corrective immédiate atelier |
 | :--- | :--- | :--- | :--- |
-| **Faible pousse en étuve + mie serrée** | PLF / Viennoise / Brioche | Levure choquée (contact direct glace/sel dès le début) ou pointage chaud avant Stock 1 (`-35 °C`) ayant vidé le tréhalose | Incorporer la levure **en fin de V1** ; supprimer tout pointage chaud avant flash `-35 °C` |
+| **Faible pousse en étuve + mie serrée** | PLF / Viennoise / Brioche | Levure choquée (contact direct glace/sel dès le début) ou pointage chaud avant Stock 1 (`-35 °C`) ayant vidé le tréhalose | Charger **eau/glace + sel au fond → farines → levure sur dôme de farine sèche** ; supprimer tout pointage chaud avant flash `-35 °C` (`5–10 min max`) |
 | **Volume diminue sur lots anciens (`> 2–3 sem.`)** | Stock 1 / Stock 2 PAC | Mortalité levurienne à `-18 °C` + relargage de GSH dégradant le gluten | Limiter le Stock 2 PAC à **≤ 7–15 jours** (FIFO strict) ; ou compenser la levure (+20 % à 7 j, +50 % à 30 j en cru) |
-| **Surface humide/collante en étuve, puis volume plat** | PLF / Brioches | **Condensation de point de rosée** ($T_{\text{pâton}} < T_d$ de l'étuve) soudant les feuillets externes | Introduire après nuit à `+2/+4 °C` par **palier 15–18 °C / 65–70 % HR (30–45 min)** avant 25–26 °C |
-| **Pièces petites et denses après cuisson directe** | PLF / PAC | Arrêt de pousse trop précoce (`< 70 %`) ou **crust locking** (ventilation à 100 % dès l'enfournement `-18 °C`) | Pousser à **75–80 %** strict ; en boutique, **buée + coupure turbine 2–3 min** au démarrage |
+| **Surface humide/collante en étuve, puis volume plat** | PLF / Brioches | **Condensation de point de rosée** ($T_{\text{pâton}} < T_d$) lors de la bascule auto de `+4 °C` vers `26 °C / 80 % HR` | Programmer **rampe 35–45 min vers 18 °C sans vapeur (`60–65 % HR`)** avant bascule à `25–26 °C / 75 % HR` |
+| **Pièces petites et denses après cuisson directe** | PLF / PAC | Arrêt de pousse trop précoce (`< 70 %`) ou **crust locking** (ventilation forte dès l'enfournement `-18 °C`) | Pousser à **75–80 %** strict ; démarrer le four en **ventilation faible les 5 premières minutes** (après 3 s buée PLF), puis normale |
 | **Pièces gonflées puis affaissées / creuses au centre** | PLF / Brioches PAC | Sur-pousse avant blocage (`> 85 %`) causant un *collapse* au gel, ou ouras restés fermés en fin de cuisson PLF | Ramener l'arrêt de pousse à **75 %** ; ouvrir les **ouras à 13 min** ; ressuage grille 20 min |
 | **Croissant pâle + faible volume en fin d'apprêt** | PLF sur farine T65 pure | Indice de chute de **Hagberg trop élevé (`> 300–320 s`)** : manque de maltose fermentescible | Vérifier bulletin meunier (cible **240–280 s**) ; corriger avec 0,2–0,4 % malt diastasique |
 

@@ -26,7 +26,7 @@
 
 | Code | Produit & Déclinaison | Calibre / Format | Procédé / Spécificité Atelier | Fiche d'Atelier Double-Page | Statut de Validation |
 | :--- | :--- | :---: | :--- | :--- | :---: |
-| `V-PLF-01` | **Croissant d'Excellence PAC** | 75 g | Poussé-Surgelé (PAC), 1D+1S (12 films), Croissomat SCM50 — **v3.1 (Kimo 3 %, V1 15 min)** | [Fiche d'Atelier](recettes/catalogue/croissant-pac-excellence.md) | 🟢 Validé Production (v3.1) |
+| `V-PLF-01` | **Croissant d'Excellence PAC** | 75 g | Poussé-Surgelé (PAC), 1D+1S (12 films), Croissomat SCM50 — **v3.2 (Kimo 3 %, V1 15 min, vent. faible 5')** | [Fiche d'Atelier](recettes/catalogue/croissant-pac-excellence.md) | 🟢 Validé Production (v3.2) |
 | `V-PLF-02` | **Pain au Chocolat Équerré PAC** | 85 g (75g pâte + 10g choco) | Poussé-Surgelé (PAC), Tourage 1D+1S unifié (12 films), Polyline, Guillotine équerre | [Fiche d'Atelier](recettes/catalogue/pain-chocolat-equerre-pac.md) | 🟢 Validé Production |
 | `V-PLF-03` | **Pain aux Raisins (Escargot) PAC** | 90 g (55g pâte + 20g crème + 15g raisins) | Poussé-Surgelé (PAC), Raisins secs bruts anti-synérèse, Sirop 44° Brix sortie four | [Fiche d'Atelier](recettes/catalogue/pain-raisins-escargot-pac.md) | 🟢 Validé Production |
 | `V-PLF-04` | **Pain Suisse (Chocolatines) PAC** | 120 g (70g pâte + 35g crème + 15g pépites) | Poussé-Surgelé (PAC), Bande 28 x 4,8 cm, Pliage manuel portefeuille | [Fiche d'Atelier](recettes/catalogue/pain-suisse-chocolatine-pac.md) | 🟢 Validé Production |

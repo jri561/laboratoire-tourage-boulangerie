@@ -36,19 +36,18 @@
 ## PAGE DROITE — CONDUITE, DIVISION 20×4, GRAINAGE & CUISSON
 
 ### 1. Pétrissage & Raffermissement
-1. **Frasage (`[1]`) :** Mettre tous les ingrédients `[1]` dans le pétrin spirale. Tourner **5 min en 1ʳᵉ vitesse (V1)**.
+1. **Chargement Séparé & Frasage (`[1]`) :** Tout peser au départ : liquides + sel au fond, farine par-dessus, **levure émiettée sur le dôme de farine sèche** (loin du sel/glace). Tourner **5 min en 1ʳᵉ vitesse (V1)**.
 2. **Incorporation Huile (`[2]`) :** Passer en **2ᵉ vitesse (V2)** pendant **4 min** jusqu'à amorce de voile, puis verser l'**huile de colza en filet très lent**. Pétrir encore **6 à 7 min en V2** jusqu'à obtenir une **pâte lisse qui se décolle des parois**. Température sortie : **20 °C à 22 °C**.
-3. **Pointage & Froid :** Peser des bacs plats à **6 000 g** (épaisseur `3,0 cm`). Pointer **20 min à 20–22 °C** sous film, puis raffermir **25 min à `+4 °C`** (indispensable pour éviter tout collage à la diviseuse).
+3. **Pointage & Froid :** Peser bacs plats à **6 000 g** (`3,0 cm`). Pointer **5–10 min max** si départ Stock 1 `-35 °C` (ou 20 min en direct), puis raffermir **25 min à `+4 °C`** (anti-collage diviseuse).
 
 ### 2. Division `20 × 4`, Boulage & Double Congélation PAC
 1. **Division :** Passer à la diviseuse hydraulique 20 parts (`20 × 300 g`), puis couper immédiatement chaque pâton en 4 en croix au coupe-pâte = **80 boules de 75 g**.
 2. **Boulage & Stock 1 :** Bouler serré à la main (clé fermée dessous), plaquer **24 pièces / plaque 60×40**, flasher **30 min à `-35 °C`**, stocker à `-18 °C`.
 3. **Pousse & Grainage (Stock 2 Boutiques) :**
-   - Décongélation lente `+4 °C` (`8–10 h`).
-   - Étuve **`26 °C / 80 % d'humidité`** pendant **`~1 h 45`** — arrêt strict à **70–75 % du volume**.
+   - Chambre programmée : nuit `+4 °C` (`8–10 h`), **rampe auto 35–45 min vers `18 °C` sans vapeur (`60–65 % HR`)**, puis **`26 °C / 75 % HR`** (`~1 h 45`) — arrêt à **75–80 % du volume**.
    - Raffermir **10 min à `+4 °C`**, pulvériser la **Dorure Végétale** au pistolet et parsemer immédiatement le **Sucre Grain n°10** (`~7 g/pièce`) au labo.
    - Passer en **cellule flash `-35 °C`** jusqu'à **`-10 °C` sonde à cœur**, puis stocker à `-18 °C`.
 
 ### 3. Cuisson Directe Congelé en Boutique (`-18 °C`)
-- **Four ventilé :** **`165 °C`** pendant **`11 à 13 minutes`**.
+- **Four ventilé :** **`165 °C`** pendant **`11 à 13 minutes`** (**ventilation faible les 5 premières min**, puis normale).
 - **Ouras :** **OUVERTS EN CONTINU** tout au long de la cuisson (préserve le croquant immaculé des perles de sucre).

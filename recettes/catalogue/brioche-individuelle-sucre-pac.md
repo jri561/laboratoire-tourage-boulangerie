@@ -62,21 +62,21 @@
 
 ```mermaid
 flowchart TD
-    A["Pétrin Spirale 200 kg\nFarine Gruau + Eau glacée (+1 °C) + Œufs + Sucre + Lait + Sel\n+ Levure Or + Kimo Short (1,5%) + Soft'r Puratos (1,5%) [1]\nFrasage 5 min en 1re vitesse (V1)"]
+    A["Pétrin Spirale 200 kg\nChargement séparé (eau+sel fond -> farine -> levure sur farine sèche) [1]\nFrasage 5 min en 1re vitesse (V1)"]
     --> B["Passage en 2e vitesse (V2) :\nPétrir 4 min jusqu'à amorce de voile\nVerser Huile de Colza neutre [2] en filet continu très lent\nPétrir 6 à 7 min jusqu'au VOILE PARFAIT et DÉCOLLEMENT NET\n(Température sortie pétrin : 20 °C à 22 °C)"]
-    --> C["Pesée des bacs plats à 6 000 g pile\nPointage court 20 min à 20–22 °C sous film étanche\n+ Raffermissement flash 25 min au froid (+4 °C)"]
+    --> C["Pesée des bacs plats à 6 000 g pile\nPointage court : 5–10 min max si Stock 1 -35 °C (20 min si pousse directe)\n+ Raffermissement flash 25 min au froid (+4 °C)"]
     --> D["Diviseuse Hydraulique 20 parts (Épaisseur idéale 3,0 cm) :\nMachine délivre 20 pâtons de 300 g pile\nDécoupe immédiate en 4 au coupe-pâte (en croix) -> 80 pièces de 75 g"]
     --> E["Boulage régulier à la main (clé bien fermée en dessous)\nDisposition sur plaques 60x40 (24 pcs / plaque) -> Stock 1 Cru Flash -35 °C (30 min)"]
-    --> F["Décongélation lente (+4 °C, 8–10 h) + Pousse Étuve 26 °C / 80% HR\nArrêt strict de pousse à 70–75% du volume (~1 h 45)"]
+    --> F["Chambre programmée : nuit +4 °C (8–10 h)\nRampe 35–45 min -> 18 °C sans vapeur (60–65 % HR) -> 26 °C / 75 % HR\nArrêt strict de pousse à 75–80 % du volume (~1 h 45)"]
     --> G["Raffermissement 10 min (+4 °C) + Dorure Spéciale Bamix\n+ Saupoudrage Sucre Grain n°10 (7 g/pc) au labo\n+ Blocage PAC Sonde -10 °C à cœur -> Stock 2 PAC (-18 °C)"]
-    --> H["Cuisson Directe Congelé en Boutique (Four Ventilé 165 °C)\n11 à 13 min, ZÉRO MANIPULATION, OURAS OUVERTS EN CONTINU\n(Dôme doré éclatant, perles de sucre immaculées et croquantes)"]
+    --> H["Cuisson Directe Congelé en Boutique (Four Ventilé 165 °C)\nVent. FAIBLE 5 min puis normale (11–13 min, OURAS OUVERTS)\n(Dôme doré éclatant, perles de sucre immaculées et croquantes)"]
 ```
 
 ---
 
 ### Étape 1 : Pétrissage & Réseau Élastique
-1. **Frasage Biphasique avec Couple Kimo / Soft'r** :
-   * Verser l'eau très froide (+1 °C), la farine Gruau Rouge T45, les œufs, le sucre, la Trimoline, la poudre de lait 26 %, le sel, la levure Or, le Kimo Short (1,5 %), le Soft'r Puratos (1,5 %) et la vanille `[1]` Bleu dans la cuve.
+1. **Chargement Séparé & Frasage Biphasique (`[1]`)** :
+   * **Chargement anti-oubli dès le départ** : verser l'eau très froide (`+1 °C`), le sel, les œufs, le sucre, la Trimoline, la poudre de lait, les améliorants et la vanille au fond, recouvrir de la farine Gruau Rouge T45, puis **émietter la levure fraîche *L'Hirondelle Or* tout en haut sur le dôme de farine sèche** (loin du sel et de l'eau glacée).
    * Frasage pendant **5 minutes en 1ʳᵉ vitesse**.
 2. **Incorporation Huile de Colza en Filet & Voile Translucide** :
    * Passer en **2ᵉ vitesse pendant 4 minutes**.
@@ -86,7 +86,7 @@ flowchart TD
    * **Température de sortie pétrin** : **20 °C à 22 °C**.
 3. **Mise en Bacs Plats & Raffermissement au Froid** :
    * Peser des bacs plats à **6 000 g net pile** (gabarit 80 pièces de 75 g).
-   * Laisser pointer **20 minutes à température ambiante (20–22 °C)** sous film plastique étanche.
+   * Laisser pointer **5–10 minutes max** si la tournée part en Stock 1 cru surgelé `-35 °C` (ou **20 minutes** à 20–22 °C si pousse directe le jour même).
    * Passer **25 minutes en chambre froide positive (+4 °C)** : fige la pâte, la rend ferme et évite tout collage à la diviseuse.
 
 ---
@@ -107,9 +107,9 @@ flowchart TD
 1. **Option Stock 1 Cru Non Poussé (-18 °C)** :
    * Après façonnage et plaquage, passer en cellule flash **-35 °C pendant 30 min** (sans pousse), puis conditionner en cartons étanches sous sache PE à **-18 °C**.
    * Pour lancer une fournée ultérieure depuis le Stock 1 : décongeler **8 à 10 h en froid positif (+4 °C)** avant d'entrer en étuve.
-2. **Pousse en Étuve Régulée** :
-   * Transférer en étuve à **26 °C et 80 % HR pendant 1 h 45 à 2 h 00**.
-   * **Arrêt de pousse strict à 70–75 % du volume maximal**.
+2. **Pousse en Chambre Programmée** :
+   * Nuit de décongélation lente à **+4 °C pendant 8 à 10 h**, puis **rampe automatique 35–45 min vers 18 °C sans vapeur (60–65 % HR)** avant bascule auto à **26 °C et 75 % HR** (~1 h 45).
+   * **Arrêt de pousse strict à 75–80 % du volume maximal**.
 3. **Raffermissement, Dorure Bamix & Grainage au Laboratoire** :
    * Passer les chariots **10 minutes en froid positif (+4 °C)** pour raffermir la membrane.
    * **Dorure Spéciale Bamix** : Émulsionner au Bamix 200 g œufs + 40 g jaunes + 40 g crème 35 % + 3 g sel + 5 g sucre, filtrer au chinois.
@@ -124,7 +124,12 @@ flowchart TD
 ### Étape 4 : Cuisson Directe Four Ventilé (Zéro Manipulation)
 * **Départ four** : Directement du congélateur (-18 °C), **ZÉRO DÉCONGÉLATION PRÉALABLE** et **ZÉRO GRAINAGE EN BOUTIQUE** (pièces déjà dorées et sucrées avant surgélation).
 * **Barème de Cuisson Four Ventilé** :
-  * **Préchauffage Four** : **180 °C** | **Température de Cuisson Régulée** : **165 °C en continu**.
+  * **Préchauffage Four** : **180 °C** | **Température de Cuisson Régulée** : **165 °C** (**démarrer en ventilation faible pendant les 5 premières minutes**, puis ventilation normale).
   * **Durée de Cuisson** : **11 à 13 minutes**.
   * **OURAS GRANDS OUVERTS EN CONTINU** : Évacuation immédiate de l'humidité pour sécher le dôme et empêcher la fonte des perles de sucre.
 * **Ressuage** : Refroidir sur grille inox. Grâce à l'huile de colza et au Soft'r, la mie est d'un moelleux cotonneux incomparable et ne rassit jamais.
+
+---
+
+### Historique des versions
+* **`v3.2` (2026-11-29)** : Chargement séparé cuve (levure sur dôme de farine), pointage `5–10 min max` si Stock 1 `-35 °C`, rampe chambre programmée, arrêt `75–80 %`, cuisson **ventilation faible 5 min**. Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.1` : [PAC_v3.1_2026-11-29/](../archives/historique_versions/PAC_v3.1_2026-11-29/).

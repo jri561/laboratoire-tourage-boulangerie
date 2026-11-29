@@ -33,14 +33,14 @@
 
 | Produit | État au Départ | Four Ventilé | Buée | Durée Totale | Gestion des Ouras | Finition Sortie Four |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Croissant (`75 g`)** | Congelé `-18 °C` | **160–165 °C** | **3 s** | **16–18 min** | **Ouvrir à 13 min** | Refroid. grille |
-| **Pain au Chocolat (`85 g`)** | Congelé `-18 °C` | **160–165 °C** | **3 s** | **18–20 min** | **Ouvrir à 14 min** | Refroid. grille |
-| **Pain aux Raisins (`90 g`)** | Congelé `-18 °C` | **165 °C** | — | **16–18 min** | **Ouvrir à 12 min** | **Sirop 44° froid** |
-| **Pain Suisse (`120 g`)** | Congelé `-18 °C` | **165 °C** | — | **18–20 min** | **Ouvrir à 14 min** | Sirop 44° froid *(opt.)* |
-| **Oranais Abricots (`100 g`)** | Congelé `-18 °C` | **165–170 °C** | — | **18–20 min** | **Ouvrir à 14 min** | **Sirop 44° froid** |
-| **Pain Viennois Nature (`280 g`)** | Congelé `-18 °C` | **165 °C** | — | **11 min** | **FERMÉS en continu** | Refroid. grille |
-| **Pain Viennois Choc (`140 g`)** | Congelé `-18 °C` | **165 °C** | — | **9 min** | **FERMÉS en continu** | Refroid. grille |
-| **Brioche au Sucre (`75 g`)** | Congelé `-18 °C` | **165 °C** | — | **11–13 min** | **OUVERTS en continu** | Refroid. grille |
+| **Croissant (`75 g`)** | Congelé `-18 °C` | **160–165 °C** *(vent. faible 5')* | **3 s** | **16–18 min** | **Ouvrir à 13 min** | Refroid. grille |
+| **Pain au Chocolat (`85 g`)** | Congelé `-18 °C` | **160–165 °C** *(vent. faible 5')* | **3 s** | **18–20 min** | **Ouvrir à 14 min** | Refroid. grille |
+| **Pain aux Raisins (`90 g`)** | Congelé `-18 °C` | **165 °C** *(vent. faible 5')* | — | **16–18 min** | **Ouvrir à 12 min** | **Sirop 44° froid** |
+| **Pain Suisse (`120 g`)** | Congelé `-18 °C` | **165 °C** *(vent. faible 5')* | — | **18–20 min** | **Ouvrir à 14 min** | Sirop 44° froid *(opt.)* |
+| **Oranais Abricots (`100 g`)** | Congelé `-18 °C` | **165–170 °C** *(vent. faible 5')* | — | **18–20 min** | **Ouvrir à 14 min** | **Sirop 44° froid** |
+| **Pain Viennois Nature (`280 g`)** | Congelé `-18 °C` | **165 °C** *(vent. faible 5')* | — | **11 min** | **FERMÉS en continu** | Refroid. grille |
+| **Pain Viennois Choc (`140 g`)** | Congelé `-18 °C` | **165 °C** *(vent. faible 5')* | — | **9 min** | **FERMÉS en continu** | Refroid. grille |
+| **Brioche au Sucre (`75 g`)** | Congelé `-18 °C` | **165 °C** *(vent. faible 5')* | — | **11–13 min** | **OUVERTS en continu** | Refroid. grille |
 | **Kouign-Amann Indiv (`100 g`)** | Poussé `+24 °C` | **200 °C (1') → 175 °C** | — | **25 min** | **Ouvrir à fond à 20 min** | Grille perm. / Retourner 4–6' |
 | **Kouign-Amann Partage (`400/600 g`)** | Poussé `+24 °C` | **200 °C (1') → 175 °C** | — | **30 min** | **Ouvrir à fond à 24 min** | Grille perm. / Retourner 4–6' |
 | **Galettes des Rois (4 / 6 pers.)** | Décongelée `+4 °C` | **175 °C** | — | **35–42 min** | **Ouvrir 12–15 dern. min** | Cales `40 mm` + **Sirop Miroir** |

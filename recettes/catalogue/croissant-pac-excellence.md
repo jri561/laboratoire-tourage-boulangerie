@@ -5,7 +5,7 @@
 * **Procédé** : Double Congélation Hub & Spoke (Cru Surgelé -35 °C $\rightarrow$ Décongélation lente $\rightarrow$ Pousse Étuvée 70–75 % $\rightarrow$ Blocage PAC Sonde -10 °C à cœur $\rightarrow$ Stockage -18 °C $\rightarrow$ Cuisson Directe Congelée en Boutique)
 * **Équipements Clés** : Pétrin spirale 160 kg (bacs de 8 kg), Laminoir Rondo Compas, Ligne Rondo Polyline, Enrouleur Rondo Croissomat SCM50 (rampe & matrice fixe, 3 manettes), Cellules flash -35 °C, Bacs Paneo
 * **Format d'Atelier** : Double Page Vis-à-Vis (Page Gauche : Formulation & Pesées | Page Droite : Conduite Laminoir, SCM50, Cryogénie & Cuisson Directe)
-* **Version** : `v3.1-CORRECTION-DECHIRURE-POUSSE` (2026-11-29) | **Statut** : 🟢 Standard Maître Tourrier Actif (v3.1)
+* **Version** : `v3.2-OPTIMISATION-VOLUME-PAC` (2026-11-29) | **Statut** : 🟢 Standard Maître Tourrier Actif (v3.2)
 
 ---
 
@@ -65,10 +65,10 @@ flowchart TD
     F --> G["Ligne Rondo Polyline\nAbaisse finale 3,5 mm (Sweet Spot 11 °C)\nDécompression libre >= 60 s anti-snapback"]
     G --> H["Croissomat SCM50 (Sens Droite -> Gauche)\nDéroulage Farinage Inversé (Farine en bas)\nGalets bleus = Séparation pure\nTablier 3 manettes : Amorce 5-6 mm / Dégagement 28-32 mm / 3-4 spires lâches clé 6h"]
     H --> I["Stock 1 Labo : 1re Surgélation Cru -35 °C\n(Mise en caisses PE étanches 200 pcs / -18 °C)"]
-    I --> J["Décongélation lente nuit (+2 °C / +4 °C, 10–12 h)\n+ Étuve 25–26 °C / 75–80 % HR (2 h 15–2 h 30)"]
-    J --> K["Arrêt Pousse strict à 70–75 % volume\n+ Ressuyage 15 min (+4 °C) + Dorure Végétale Pistolet"]
+    I --> J["Chambre programmée : nuit +4 °C (10–12 h)\nRampe auto 35–45 min vers 18 °C sans vapeur (60–65 % HR)\nPuis bascule 25–26 °C / 75 % HR (2 h 00–2 h 30)"]
+    J --> K["Arrêt Pousse strict à 75–80 % volume\n+ Ressuyage 15 min (+4 °C) + Dorure Végétale Pistolet"]
     K --> L["Stock 2 Boutiques : 2e Blocage PAC Flash -35 °C\nArrêt strict Sonde à Cœur -10 °C\n(Caisses doublées 2 couches max / -18 °C)"]
-    L --> M["Boutiques : Cuisson Directe Congelé (Zéro Décongélation)\nFour 160–165 °C / Buée 3 s / 16–18 min\nOURAS OUVERTS À 13 MIN (anti-affaissement ressuage)"]
+    L --> M["Boutiques : Cuisson Directe Congelé (Zéro Décongélation)\nBuée 3 s -> Vent. FAIBLE 5 min -> Vent. normale (160–165 °C, 16–18 min)\nOURAS OUVERTS À 13 MIN (anti-affaissement ressuage)"]
 ```
 
 ---
@@ -76,8 +76,8 @@ flowchart TD
 ### Protocole Opératoire Détaillé en 4 Étapes
 
 #### 1. Pétrissage & Conduite Thermique J-1 (10h55 – 12h30)
-1. **Frasage & Pétrissage Contrôlé (V1 long + V2 courte)** :
-   - Verser les poudres et liquides `[1]` Bleu dans la cuve du pétrin spirale 160 kg (glace ajustée selon `scripts/calculateur_fournee.py`).
+1. **Chargement Cuve Séparé & Pétrissage Contrôlé (V1 long + V2 courte)** :
+   - **Chargement anti-oubli dès le départ (160 kg)** : verser l'eau glacée (`+1 °C` / glace calculée selon `scripts/calculateur_fournee.py`), le sel et les autres ingrédients `[1]` au fond, recouvrir de toutes les farines, puis **émietter la levure fraîche *L'Hirondelle Or* tout en haut sur le dôme de farine sèche à l'opposé du sel** (aucun contact direct glace/sel avant démarrage mécanique).
    - Incorporer la margarine cuve `[2]` Ambre en morceaux de 500 g en cours de **1ʳᵉ vitesse (V1)** et tourner **15 minutes en V1** pour développer un réseau de gluten souple sans échauffer la masse.
    - Passer en **2ᵉ vitesse (V2)** pendant **2 à 3 minutes maximum**.
    - **Arrêt sur pâte lisse et extensible** : Vérifier qu'un morceau s'étire sans rompre. Ne jamais arrêter au 1ᵉʳ décollement précoce (piège sur pâte froide/raide à 45 % d'hydratation).
@@ -129,10 +129,10 @@ flowchart TD
    - Descente flash immédiate en cellule à **-35 °C pulsé** pendant 35 à 45 min.
    - Dès la sortie (pièces dures), glisser par traction 4 feuilles directement dans une caisse plastique inclinée doublée d'une housse PE alimentaire : **200 pièces par caisse** (le papier sert d'intercalaire anti-collage).
    - Rabattement hermétique croisé de la housse (écran total anti-sublimation de glace) et stockage à **-18 °C**.
-2. **Pousse Contrôlée (Fractionnée selon commandes magasins)** :
-   - Décongélation lente nocturne 10 h à 12 h en chambre froide positive (+2 °C / +4 °C).
-   - Transfert en étuve régulée à **25 °C – 26 °C et 75–80 % HR** pendant 2 h 15 à 2 h 35.
-   - **Arrêt de pousse strict à 70–75 % du volume** : Ne jamais pousser à 100 %. Le réseau de gluten doit conserver une réserve d'élasticité pour encaisser le second choc thermique.
+2. **Pousse Contrôlée en Chambre Programmée (Fractionnée selon commandes magasins)** :
+   - Nuit de décongélation lente à **+4 °C pendant 10 à 12 h** en chambre programmée (zéro manutention).
+   - Au déclenchement automatique : **rampe douce 35–45 min vers 18 °C sans injection de vapeur (60–65 % HR)** pour réchauffer les pièces au-dessus du point de rosée (anti-condensation), puis bascule auto à **25 °C – 26 °C et 75 % HR** (~2 h 00 à 2 h 30).
+   - **Arrêt de pousse strict à 75–80 % du volume** : Sous 70 %, manque de volume après second gel ; au-dessus de 85 %, *collapse* au blocage PAC. Le réseau doit conserver une réserve d'élasticité sans affaissement.
 3. **Ressuyage & Dorure Végétale** :
    - Passage de **15 min en froid positif (+4 °C)** pour figer la surface et sécher la condensation d'étuve (anti-cloques).
    - Pulvérisation fine de la dorure végétale au pistolet basse pression.
@@ -145,7 +145,7 @@ flowchart TD
    - Sortie directe du congélateur boutique à -18 °C $\rightarrow$ dépose sur plaques froides avec papier siliconé.
    - Préchauffage du four ventilé à **185 °C – 190 °C**.
    - Enfournement direct sans aucun tempérage + injection immédiate de **3 secondes de buée**.
-   - Régulation de cuisson : **160 °C – 165 °C pendant 16 à 18 minutes**.
+   - **Démarrage en ventilation faible (petite vitesse / vitesse 1) pendant les 5 premières minutes** (laisse le cœur à -18 °C dégeler et enclencher l'*ovenspring* sans croûter la peau), puis passage en **ventilation normale** à **160 °C – 165 °C** (durée totale **16 à 18 minutes**).
    - **OUVERTURE DES OURAS OBLIGATOIRE À 13 MINUTES** (les 4 à 5 dernières minutes de cuisson) : Évacuation massive de la vapeur d'eau d'enceinte, séchage des micro-feuillets superficiels, vitrification croustillante et élimination définitive de l'affaissement au ressuage.
    - Ressuage obligatoire de 20 minutes sur grilles inox à l'air libre.
 
@@ -155,5 +155,6 @@ flowchart TD
 
 | Version | Date | Paramètres clés | Statut & Référence |
 | :--- | :---: | :--- | :--- |
-| **`v3.1`** | 2026-11-29 | Kimo Short **3,0 %** (`134 g`/bac), **15 min V1** (margarine en V1) + **2–3 min V2 max**, arrêt pâte lisse & extensible, base farine `4 450 g`/bac (`8 000 g` pile) | 🟢 Active (`recette-plf-v3.1`) — Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) |
+| **`v3.2`** | 2026-11-29 | Chargement séparé cuve 160 kg (levure sur dôme de farine), rampe chambre programmée (`35–45 min -> 18 °C sans vapeur` puis `25–26 °C / 75 % HR`, arrêt `75–80 %`), cuisson **ventilation faible 5 min** puis normale | 🟢 Active (`recette-plf-v3.2`) — Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) |
+| `v3.1` | 2026-11-29 | Kimo Short **3,0 %** (`134 g`/bac), **15 min V1** (margarine en V1) + **2–3 min V2 max**, arrêt pâte lisse & extensible, base farine `4 450 g`/bac (`8 000 g` pile) | 📦 Archivée (`recette-plf-v3.1`) — [PAC_v3.1_2026-11-29/](../archives/historique_versions/PAC_v3.1_2026-11-29/) |
 | `v3.0` | 2026-11-08 | Kimo Short 2,0 % (`90 g`/bac), 5 min V1 + 4 min 30 V2 (arrêt 1ᵉʳ décollement), base farine `4 470 g`/bac | 📦 Archivée (`recette-plf-v3.0`) — [PLF_v3.0_2026-11-29/](../archives/historique_versions/PLF_v3.0_2026-11-29/) |

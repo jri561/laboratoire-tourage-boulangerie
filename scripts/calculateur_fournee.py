@@ -3,9 +3,10 @@
 Calculateur de Fournée & Balance Thermique (TB)
 Laboratoire R&D Tourage, Boulangerie & Viennoiserie
 
-Standard Usine PLF Semi-Industrielle (PLF v3.1 — 2026-11-29) :
+Standard Usine PLF Semi-Industrielle (PLF v3.2 — 2026-11-29) :
 - Coupage Meunier 70 % Gruau T45 / 30 % T65 Tradition (sans E300)
 - Cryoprotection : Trimoline 3,5 %, Levure Or 4,2 %, S500 Kimo Short 3,0 %
+- Chargement cuve séparé (anti-oubli) : eau/glace + sel au fond -> farines -> levure sur dôme de farine sèche
 - Pétrissage : 15 min V1 (margarine OPAL ajoutée en V1) + 2–3 min V2 max, sortie 20–21 °C sonde
 - Calibrage : 8,00 kg net de détrempe / bac Paneo (base farine 4 450 g/bac, galette 3 cm) + 2,00 kg beurre tourage = 10,00 kg pâton touré
 """
@@ -54,7 +55,7 @@ def main():
     
     args = parser.parse_args()
 
-    # Formule Étalon Atelier PLF v3.1 :
+    # Formule Étalon Atelier PLF v3.2 :
     # 20 bacs = 89,00 kg farine totale (62,30 kg Gruau + 26,70 kg T65 Trad) -> 160,00 kg détrempe pile
     coef = args.bacs / 20.0
     gruau_t45_kg = coef * 62.300
@@ -88,9 +89,9 @@ def main():
 
     print("=" * 72)
     print(f"LABORATOIRE TOURAGE & BOULANGERIE : FEUILLE DE PESÉE — {args.bacs} BAC(S) PANEO")
-    print(f"Standard Étalon : PLF PAC Semi-Industrielle v3.1 (1 Bac = 8,00 kg net / galette 3 cm)")
+    print(f"Standard Étalon : PLF PAC Semi-Industrielle v3.2 (1 Bac = 8,00 kg net / galette 3 cm)")
     print("=" * 72)
-    print("PHASE 1 • CUVE FRASAGE & PÉTRISSAGE V1 (15 min lente — margarine OPAL ajoutée en V1) :")
+    print("PHASE 1 • CHARGEMENT SÉPARÉ (eau+sel fond -> farines -> levure sur farine sèche) & V1 15 min :")
     print(f"  - Farine Gruau Rouge T45 (Moulin Cadillac - 70%) : {gruau_t45_kg:7.2f} kg ({gruau_t45_kg*1000:6.0f} g)")
     print(f"  - Farine Tradition pure Décret 93 (30,0 %)       : {trad_t65_kg:7.2f} kg ({trad_t65_kg*1000:6.0f} g) [Zéro E300]")
     print(f"  >>> TOTAL FARINE (100,0 %)              : {farine_totale_kg:7.2f} kg ({farine_totale_kg*1000:6.0f} g)")

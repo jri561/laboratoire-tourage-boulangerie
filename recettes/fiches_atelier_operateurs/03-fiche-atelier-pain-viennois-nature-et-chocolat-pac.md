@@ -49,13 +49,13 @@
 ## PAGE DROITE — CONDUITE PÉTRIN, FAÇONNAGE TAPIS & CUISSON PAC
 
 ### 1. Pétrissage Direct & Pépites (Éviter les Marbrures)
-1. **Frasage (`[1]`) :** Verser tous les ingrédients `[1]` dans le pétrin spirale. Tourner **5 min en 1ʳᵉ vitesse (V1)**.
+1. **Chargement Séparé & Frasage (`[1]`) :** Tout peser au départ : liquides + sel au fond, farines par-dessus, **levure émiettée sur le dôme de farine sèche** (loin du sel/glace). Tourner **5 min en 1ʳᵉ vitesse (V1)**.
 2. **Pétrissage & Beurre (`[2]`) :** Passer en **2ᵉ vitesse (V2)** pendant **4 min**, puis incorporer la **margarine OPAL** tempérée à **14–16 °C** (en dés de 1–2 cm). Poursuivre **3 à 4 min en V2** jusqu'à obtenir une **pâte lisse qui se décolle des parois**.
 3. **Version Pépites Chocolat uniquement (`[3]`) :** Repasser impérativement en **1ʳᵉ vitesse (V1)**, verser les **pépites stockées à `+4 °C`** et tourner **45 à 60 secondes MAX** (zéro fonte, zéro marbrage).
 4. **Température de sortie pétrin :** **19 °C à 21 °C maximum**.
 
 ### 2. Division, Façonnage Mécanique & Double Congélation
-1. **Pointage court :** Laisser pointer **15 à 20 min en cuve** (`20–22 °C`), puis peser en bacs de **5 600 g**.
+1. **Pointage court :** Si pousse directe : **15 min en cuve** ; si départ **Stock 1 (`-35 °C`)** : **5–10 min max** (préserve la levure au gel), puis peser à **5 600 g**.
 2. **Division hydraulique (20 parts) :**
    - *Nature (`280 g`) :* 20 pâtons directs de `280 g`.
    - *Chocolat (`140 g`) :* 20 pâtons de `280 g` recoupés en 2 au coupe-pâte = `40 × 140 g`.
@@ -64,12 +64,11 @@
    - *Chocolat (`140 g`) :* Boudins de `14–16 cm`, **16 à 18 pièces / plaque**, **3 coups de lame** nets.
 4. **Stock 1 (Cru) :** Flash **`-35 °C` (35 min)** → stockage `-18 °C`.
 5. **Pousse PAC (Stock 2 Boutiques) :**
-   - Décongélation lente `+4 °C` (`8–10 h`).
-   - Étuve **`26 °C / 80 % d'humidité`** : arrêt strict à **70 % du volume** (`1 h 45–2 h 00` Nature / `1 h 30–1 h 45` Chocolat).
+   - Chambre programmée : nuit `+4 °C` (`8–10 h`), **rampe auto 35–45 min vers `18 °C` sans vapeur (`60–65 % HR`)**, puis **`26 °C / 75 % HR`** jusqu'à **75–80 % du volume** (`1 h 45–2 h 00` Nature / `1 h 30–1 h 45` Chocolat).
    - Refroidissement **10 min `+4 °C`**, pulvérisation **Dorure Végétale au pistolet** (1,5 bar), puis **flash `-35 °C` jusqu'à `-10 °C` sonde à cœur**.
 
 ### 3. Cuisson Directe Congelé en Boutique (`-18 °C`)
 | Référence | Four Ventilé | Durée | Gestion Ouras | Poids Cuit Visé |
 | :--- | :---: | :---: | :---: | :---: |
-| **Pain Viennois Nature (`280 g`)** | **165 °C** | **11 min** | **OURAS STRICTEMENT FERMÉS** | **~266 g** |
-| **Pain Viennois Chocolat (`140 g`)** | **165 °C** | **9 min** | **OURAS STRICTEMENT FERMÉS** | **~133 g** |
+| **Pain Viennois Nature (`280 g`)** | **165 °C** *(vent. faible 5')* | **11 min** | **OURAS STRICTEMENT FERMÉS** | **~266 g** |
+| **Pain Viennois Chocolat (`140 g`)** | **165 °C** *(vent. faible 5')* | **9 min** | **OURAS STRICTEMENT FERMÉS** | **~133 g** |

@@ -25,8 +25,8 @@ Identifier ou qualifier immédiatement le cadre opérationnel pour calibrer la r
    * **Panification & Levain** : Taux d'hydratation, autolyse, indice de chute de Hagberg, équilibre lactique/acétique du levain, ensemencement au pic.
    * **Pâtisserie Boulangère** : Pâtes friables sans corsage, gélatinisation de l'amidon du flan, foisonnement maîtrisé des crèmes.
 2. **Procédé & Schéma de Fermentation** :
-   * **PAC (Poussé Surgelé / Double Congélation)** : Formule cryo-protégée (levure osmotolérante L'Hirondelle Or, sucres cryo, S500 Kimo Short 1–3 % selon fiche Puratos `4101033` — **3,0 %** en PLF double gel `v3.1`), arrêt de pousse à **75–80 %**, blocage sonde à **-10 °C**.
-   * **Cru Surgelé** : Levure osmotolérante incorporée en fin de V1, hydratation réduite de 2 points, **zéro pointage chaud en cuve**, descente flash immédiate à `-35 °C`.
+   * **PAC (Poussé Surgelé / Double Congélation)** : Formule cryo-protégée (levure osmotolérante L'Hirondelle Or, sucres cryo, S500 Kimo Short 1–3 % selon fiche Puratos `4101033` — **3,0 %** en PLF double gel `v3.2`), chargement cuve séparé anti-oubli, arrêt de pousse à **75–80 %**, blocage sonde à **-10 °C**.
+   * **Cru Surgelé** : Levure osmotolérante chargée sur dôme de farine sèche (loin sel/glace), hydratation réduite de 2 points, **zéro pointage chaud en cuve** (`5–10 min max` sur pâte levée), descente flash immédiate à `-35 °C`.
    * **Pousse Lente / Bloquée (`+2 °C` à `+4 °C`, 12 h à 24 h)** : Standard artisanal, levure modérée (1,5–2,2 %), zéro améliorant de synthèse.
    * **Direct / Travail du jour** : Levure standard (2,5–3,5 %), pointage court, gestion de la détente.
 3. **Cahier des Charges Qualité** :
@@ -63,18 +63,18 @@ Ne jamais confondre l'eau de coulage avec l'eau totale apportée par les ingréd
 * *Calcul de l'eau de coulage* : Température de Base ($TB = T_{\text{pièce}} + T_{\text{farine}} + T_{\text{eau}}$) ajustée selon l'échauffement propre du pétrin. En période chaude, intégrer de la glace paillette en substitution de l'eau.
 
 ### 2.4 Pétrissage et Réseau
-* **PLF Semi-Industrielle (`v3.1`)** : **15 min en V1** (margarine OPAL incorporée en V1 en morceaux de 500 g) + **2–3 min max en V2**, arrêt sur **pâte lisse et extensible** (un morceau s'étire sans rompre ; **ne pas arrêter au 1ᵉʳ décollement précoce** sur pâte froide/raide à 45 % d'hydratation).
-* **Pâtes surgelées (Cru Surgelé & PAC)** : **Incorporation différée de la levure fraîche** (en fin de V1, les 2–3 dernières minutes) pour éviter le choc froid/osmotique avec l'eau glacée et le sel et préserver le stock de tréhalose.
+* **PLF Semi-Industrielle (`v3.2`)** : **15 min en V1** (margarine OPAL incorporée en V1 en morceaux de 500 g) + **2–3 min max en V2**, arrêt sur **pâte lisse et extensible** (un morceau s'étire sans rompre ; **ne pas arrêter au 1ᵉʳ décollement précoce** sur pâte froide/raide à 45 % d'hydratation).
+* **Pâtes surgelées sur pétrins 160–200 kg (Cru Surgelé & PAC)** : **Tout peser et charger dès le départ** pour zéro oubli opérateur, en **séparant les couches dans la cuve** : eau froide / glace + sel au fond $\rightarrow$ farines par-dessus $\rightarrow$ **levure fraîche émiettée tout en haut sur le dôme de farine sèche** (à l'opposé du sel, sans contact direct glace/sel).
 * **Brioches riches** : Recherche du voile parfait translucide avant incorporation du beurre froid à 12–14 °C (ou huile de colza en filet lent V2).
 * **Tradition** : Autolyse recommandée 30–60 min, pétrissage court en 1re vitesse, lissage bref en 2e vitesse pour préserver les caroténoïdes.
 
 ### 2.5 Conduite des Fermentations, Optimisation du Volume & Doctrine Fiches Fabricants
 * **Les 5 leviers critiques du volume en viennoiserie PAC** (détails et sources dans `references/fermentation-et-volume-viennoiserie.md`) :
-  1. **Levure osmotolérante différée en fin de V1** (préserve le tréhalose membranaire et évite la lyse au contact glace/sel).
-  2. **Zéro pointage chaud avant Stock 1 cru surgelé (`-35 °C`)** : supprimer toute attente chaude en cuve (> 5–10 min) avant la 1ʳᵉ surgélation pour éviter la perte de tréhalose (chute de 60–70 % dès 30–80 min) et le relargage de GSH. Rotation `-18 °C` stricte (≤ 7–15 jours sur Stock 2 PAC).
-  3. **Étuve en 2 paliers (anti-condensation de point de rosée)** : après décongélation lente `+2/+4 °C`, réchauffage `15–18 °C / 65–70 % HR` (30–45 min) avant la pousse active (`25–26 °C / 75–78 % HR` en PLF, `26–27 °C` en viennoise/brioche) afin de ne jamais condenser sous le point de rosée ($T_d \approx 22,3\text{ }^\circ\text{C}$ à 26 °C / 80 % HR).
+  1. **Chargement cuve séparé dès le départ (anti-oubli 160 kg)** : eau/glace + sel au fond, farines au milieu, levure fraîche émiettée sur le dôme de farine sèche (préserve le tréhalose sans risque d'oubli ni grumeaux).
+  2. **Zéro pointage chaud avant Stock 1 cru surgelé (`-35 °C`)** : limiter à `5–10 min max` avant la 1ʳᵉ surgélation (Viennoises/Brioches) pour éviter la chute du tréhalose et le relargage de GSH. Rotation `-18 °C` stricte (≤ 7–15 jours sur Stock 2 PAC).
+  3. **Chambre programmée (rampe auto anti-condensation)** : après nuit de décongélation `+4 °C` (`8–12 h`), programmer une **rampe de 35–45 min vers `18 °C` sans vapeur (`60–65 % HR`)** avant la bascule auto à `25–26 °C / 75 % HR` afin de ne jamais condenser sous le point de rosée ($T_d \approx 22,3\text{ }^\circ\text{C}$ à 26 °C / 80 % HR).
   4. **Arrêt strict de pousse à `75–80 %` du volume final** : sous `< 70 %`, manque de volume après second gel ; au-dessus de `> 85 %`, *collapse* par contraction thermique des gaz ($PV = nRT$) contre la coque gelée (*frozen shell*). Raffermissement `10–15 min à +4 °C` puis flash `-35 °C` jusqu'à `-10 °C` à cœur.
-  5. **Prévention du *crust locking* en cuisson directe `-18 °C`** : sur-préchauffage `+15/+25 °C`, injection de buée suivie d'une **coupure turbine / ventilation minimale de 2–3 min** pour laisser le cœur dégeler et démarrer l'*ovenspring* avant prise de croûte, puis ouverture des ouras les 3–5 dernières minutes (PLF / brioche sucre) ou ouras fermés (viennoises).
+  5. **Démarrage four en ventilation faible (`5 min`) en cuisson directe `-18 °C`** : sur-préchauffage `+15/+25 °C`, 3 s de buée (PLF), puis **ventilation faible (petite vitesse) pendant les 5 premières minutes** pour laisser le cœur dégeler et enclencher l'*ovenspring* avant de passer en **ventilation normale** ; ouras ouverts en fin de cuisson sur PLF/brioche sucre, fermés en continu sur viennoises.
 * **Doctrine Fiches Fabricants (Règle obligatoire)** : **Toujours vérifier les fiches techniques officielles fabricants (Puratos, Lesaffre, moulins) sur le web avant d'annoncer ou d'imposer une plage de dosage, une composition enzymatique ou un plafond d'additif.** Ne jamais conserver un plafond théorique contredit par la fiche produit officielle.
 
 ---
@@ -131,7 +131,7 @@ Le laboratoire fonctionne avec une séparation nette entre la **conception R&D**
 1. **Phase 1 • Cahier R&D (`recettes/catalogue/`) — Le Fond d'abord** :
    * Source Unique de Vérité pour la formulation, la rhéologie, les équations physiques, les risques cryogéniques et le rapport qualité-prix atelier (colza, margarine Opal, Staufim à froid). Les déclinaisons haut de gamme/luxe vont exclusivement dans `recettes/catalogue/annexes_prestige/`.
    * **Standards de procédés validés en atelier (à respecter par défaut) :**
-     - *PLF Commune (`V-PLF-01..07`, `v3.1`) :* Base farine `4 450 g`/bac (`8 000 g` pile détrempe, `10 000 g` touré), **S500 Kimo Short 3,0 %** (`134 g`/bac), **15 min V1 (margarine en V1) + 2–3 min V2 max**, sortie `20–21 °C`.
+     - *PLF Commune (`V-PLF-01..07`, `v3.2`) :* Base farine `4 450 g`/bac (`8 000 g` pile détrempe, `10 000 g` touré), **S500 Kimo Short 3,0 %** (`134 g`/bac), chargement cuve séparé, **15 min V1 (margarine en V1) + 2–3 min V2 max**, rampe chambre programmée, cuisson **ventilation faible 5 min**.
      - *Viennoises (`V-VIE-01/02`) :* **Méthode directe sans cuisson de roux** avec complexe **Puratos Soft'r White Sense 1,5 % (`4103628`) + S500 Kimo Court 1,5 % (`4101033`)**, sortie pétrin 19–21 °C, cuisson 165 °C ouras fermés (zéro buée).
      - *Petite Brioche Sucre (`V-BRI-01`) :* Huile de colza 18 % + Soft'r/Kimo, division 20×4 (bacs 6 000 g $\rightarrow$ 80×75 g), grainage post-PAC, cuisson 165 °C ouras ouverts.
      - *Kouign-Amann (`V-KOU-01/02`) :* Beurre manié sucré **Ratio d'Or** (sucre extra-fin $\le 200\text{ }\mu\text{m}$ sans amidon), 2 tours simples, étuve plafonnée à **24 °C max**, cuisson moules silicone sous grille permanente + papier (flash 200 °C 1 min $\rightarrow$ 175 °C, ouras ouverts en fin de cuisson).
