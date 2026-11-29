@@ -1,7 +1,8 @@
 # Tableau de Bord & Cartographie de la Gamme — Laboratoire Tourage & Boulangerie
 ## Référentiel Général Homologué Production (38 Produits + Annexe Prestige)
 
-> **Cadre de travail & Règle d'or :** L'ensemble des recettes historiques issues des archives (`recettes/archives/legacy/`) est sanctuarisé comme base de référence documentaire étalon. L'intégralité du catalogue (38 produits répartis sur les pôles de fabrication) a été auditée de zéro à la lumière des 37 traités scientifiques et manuels constructeurs (`docs/INDEX_GLOBAL_SOURCES_ET_RECHERCHE.md`), recalculée au standard boulanger strict (Base 1 000 g de farine / 100,0 % avec pourcentages meuniers et extrapolations cuves industrielles) et formalisée selon le gabarit officiel d'atelier en **Double-Page Vis-à-Vis** (Page Gauche : Poste de Pesée haute lisibilité / Page Droite : Poste Conduite Machine, Thermomécanique, Barèmes de Cuisson et HACCP).
+> **Cadre de travail & Règle d'or :** L'ensemble des recettes historiques issues des archives (`recettes/archives/legacy/`) est sanctuarisé comme base de référence documentaire étalon. L'intégralité du catalogue (38 produits répartis sur les pôles de fabrication) a été auditée de zéro à la lumière des 37 traités scientifiques et manuels constructeurs (`docs/INDEX_GLOBAL_SOURCES_ET_RECHERCHE.md`), recalculée au standard boulanger strict (Base 1 000 g de farine / 100,0 % avec pourcentages meuniers et extrapolations cuves industrielles) et formalisée selon le gabarit officiel d'atelier en **Double-Page Vis-à-Vis** (Page Gauche : Poste de Pesée haute lisibilité / Page Droite : Poste Conduite Machine, Thermomécanique, Barèmes de Cuisson et HACCP).  
+> **Suivi des évolutions & Versioning :** Chaque modification d'une recette homologuée est consignée dans [recettes/CHANGELOG_RECETTES.md](recettes/CHANGELOG_RECETTES.md) avec snapshot figé dans [recettes/archives/historique_versions/](recettes/archives/historique_versions/) et tags Git (`recette-<famille>-vX.Y`).
 
 ---
 
@@ -25,7 +26,7 @@
 
 | Code | Produit & Déclinaison | Calibre / Format | Procédé / Spécificité Atelier | Fiche d'Atelier Double-Page | Statut de Validation |
 | :--- | :--- | :---: | :--- | :--- | :---: |
-| `V-PLF-01` | **Croissant d'Excellence PAC** | 75 g | Poussé-Surgelé (PAC), 1D+1S (12 films), Mutchadej 2025, Croissomat SCM50 | [Fiche d'Atelier](recettes/catalogue/croissant-pac-excellence.md) | 🟢 Validé Production |
+| `V-PLF-01` | **Croissant d'Excellence PAC** | 75 g | Poussé-Surgelé (PAC), 1D+1S (12 films), Croissomat SCM50 — **v3.1 (Kimo 3 %, V1 15 min)** | [Fiche d'Atelier](recettes/catalogue/croissant-pac-excellence.md) | 🟢 Validé Production (v3.1) |
 | `V-PLF-02` | **Pain au Chocolat Équerré PAC** | 85 g (75g pâte + 10g choco) | Poussé-Surgelé (PAC), Tourage 1D+1S unifié (12 films), Polyline, Guillotine équerre | [Fiche d'Atelier](recettes/catalogue/pain-chocolat-equerre-pac.md) | 🟢 Validé Production |
 | `V-PLF-03` | **Pain aux Raisins (Escargot) PAC** | 90 g (55g pâte + 20g crème + 15g raisins) | Poussé-Surgelé (PAC), Raisins secs bruts anti-synérèse, Sirop 44° Brix sortie four | [Fiche d'Atelier](recettes/catalogue/pain-raisins-escargot-pac.md) | 🟢 Validé Production |
 | `V-PLF-04` | **Pain Suisse (Chocolatines) PAC** | 120 g (70g pâte + 35g crème + 15g pépites) | Poussé-Surgelé (PAC), Bande 28 x 4,8 cm, Pliage manuel portefeuille | [Fiche d'Atelier](recettes/catalogue/pain-suisse-chocolatine-pac.md) | 🟢 Validé Production |

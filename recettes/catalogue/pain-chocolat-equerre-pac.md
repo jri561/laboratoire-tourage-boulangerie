@@ -8,7 +8,7 @@
   * **Stock 2 (Prêt-à-Cuire Poussé-Surgelé PAC -18 °C)** : Pousse menée exclusivement au laboratoire central (70–75% vol.) puis re-blocage flash à -35 °C. Expédition vers les boutiques satellites : **les boutiques n'ont aucune chambre de pousse à gérer**, enfournement direct congelé par le cuiseur.
 * **Équipements Clés** : Pétrin spirale, Laminoir Rondo, Ligne Rondo Polyline, Guillotine transversale, Cellule flash -35 °C.
 * **Format d'Atelier** : Double Page Vis-à-Vis (Page Gauche : Poste Pesée | Page Droite : Conduite Polyline, Roulage 1 Barre & Logistique Double Stock)
-* **Statut** : 🟢 Validé Production — Doctrine Officielle Laboratoire Central Multi-Boutiques
+* **Statut** : 🟢 Validé Production — Base PLF `v3.1` (2026-11-29) — Doctrine Officielle Laboratoire Central Multi-Boutiques
 
 ---
 
@@ -24,24 +24,24 @@
 | 🌀 **Tourage Unifié** | **1 Tour Double + 1 Tour Simple** | **12 films de matière grasse** | Zéro multiplication des programmes ; même pâton que le croissant |
 
 ### Tableau Chronologique des Pesées en 4 Phases
-*Détrempe Étalon PLF Universelle (Base Farine 100,0 % : 70 % Gruau T45 + 30 % T65 Tradition pure) | Tolérance : ± 1 g ingrédients critiques.*
+*Détrempe Étalon PLF Universelle v3.1 (Base Farine 100,0 % = 4 450 g/bac : 70 % Gruau T45 + 30 % T65 Tradition pure) | Pétrissage : 15 min V1 (margarine en V1) + 2–3 min V2 max | Tolérance : ± 1 g ingrédients critiques.*
 
 | Phase & Ordre | Ingrédient d'Atelier | % Meunier | Base 1 kg Farine | 1 Bac (8 000 g) | 10 Bacs (80 000 g) | 20 Bacs (160 000 g) | Spécification & Rôle Biochimique |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **`[1]` Bleu** | **Farine Gruau Rouge T45 (Moulin de Cadillac)** | **70,0 %** | **700 g** | **3 130 g** | **31 300 g** | **62 600 g** | $W > 330$, protéines ~14 %, armature cryorésistante pure |
-| **`[1]` Bleu** | **Farine Tradition pure (Décret 93)** | **30,0 %** | **300 g** | **1 340 g** | **13 400 g** | **26 800 g** | Sans E300 au moulin ; extensibilité ($L$), $P/L \approx 0,60$ |
-| **`[1]` Bleu** | **Eau glacée (+1 °C) / Glace** | **45,0 %** | **450 g** | **2 015 g** | **20 150 g** | **40 300 g** | $a_w$ maîtrisée, fraction d'eau libre minimisée |
-| **`[1]` Bleu** | **Sucre cristal semoule** | **8,8 %** | **88 g** | **394 g** | **3 940 g** | **7 880 g** | Substrat fermentaire et réactions de Maillard |
-| **`[1]` Bleu** | **Trimoline (Sucre inverti)** | **3,5 %** | **35 g** | **157 g** | **1 570 g** | **3 140 g** | $180\text{ g/mol}$ : abaisse $\Delta T_f$, cryoprotecteur naturel |
-| **`[1]` Bleu** | **Levure fraîche L'Hirondelle Or** | **4,2 %** | **42 g** | **188 g** | **1 880 g** | **3 760 g** | Osmotolérante, 40 min de latence à 21 °C, anti-lyse GSH |
-| **`[1]` Bleu** | **Poudre de lait entier 26 %** | **4,0 %** | **40 g** | **180 g** | **1 800 g** | **3 600 g** | Fixation de l'eau libre par les caséines, moelleux |
-| **`[1]` Bleu** | **Améliorant S500 Kimo Short** | **2,0 %** | **20 g** | **90 g** | **900 g** | **1 800 g** | **Plafonné à 2,0 %** : compense le GSH sans sur-oxyder |
-| **`[1]` Bleu** | **Sel fin d'atelier** | **2,0 %** | **20 g** | **90 g** | **900 g** | **1 800 g** | Ligne isolée : renforcement ionique du réseau |
+| **`[1]` Bleu** | **Farine Gruau Rouge T45 (Moulin de Cadillac)** | **70,0 %** | **700 g** | **3 115 g** | **31 150 g** | **62 300 g** | $W > 330$, protéines ~14 %, armature cryorésistante pure |
+| **`[1]` Bleu** | **Farine Tradition pure (Décret 93)** | **30,0 %** | **300 g** | **1 335 g** | **13 350 g** | **26 700 g** | Sans E300 au moulin ; extensibilité ($L$), $P/L \approx 0,60$ |
+| **`[1]` Bleu** | **Eau glacée (+1 °C) / Glace** | **45,0 %** | **450 g** | **2 000 g** | **20 000 g** | **40 000 g** | $a_w$ maîtrisée, fraction d'eau libre minimisée |
+| **`[1]` Bleu** | **Sucre cristal semoule** | **8,8 %** | **88 g** | **392 g** | **3 920 g** | **7 840 g** | Substrat fermentaire et réactions de Maillard |
+| **`[1]` Bleu** | **Trimoline (Sucre inverti)** | **3,5 %** | **35 g** | **156 g** | **1 560 g** | **3 120 g** | $180\text{ g/mol}$ : abaisse $\Delta T_f$, cryoprotecteur naturel |
+| **`[1]` Bleu** | **Levure fraîche L'Hirondelle Or** | **4,2 %** | **42 g** | **187 g** | **1 870 g** | **3 740 g** | Osmotolérante, 40 min de latence à 21 °C, anti-lyse GSH |
+| **`[1]` Bleu** | **Poudre de lait entier 26 %** | **4,0 %** | **40 g** | **178 g** | **1 780 g** | **3 560 g** | Fixation de l'eau libre par les caséines, moelleux |
+| **`[1]` Bleu** | **Améliorant S500 Kimo Short** | **3,0 %** | **30 g** | **134 g** | **1 340 g** | **2 680 g** | **Dosage v3.1 (avec V1 long 15 min)** : piège GSH, renforce parois |
+| **`[1]` Bleu** | **Sel fin d'atelier** | **2,0 %** | **20 g** | **89 g** | **890 g** | **1 780 g** | Ligne isolée : renforcement ionique du réseau |
 | **`[1]` Bleu** | **Vinaigre blanc d'alcool 8°** | **0,8 %** | **8 g** | **36 g** | **360 g** | **720 g** | Tampon pH 5,1–5,3 : inhibe polyphénol oxydase (anti-grisement) |
-| **`[2]` Ambre** | **Margarine Opal cuve (Michard 3825)** | **8,5 %** | **85 g** | **380 g** | **3 800 g** | **7 600 g** | Incorporé en V2 (pains 500 g) : plastifiant cryo et souplesse |
-| **TOTAL** | **SOUS-TOTAL DÉTREMPE NET** | **178,8 %** | **1 788 g** | **8 000 g pile** | **80 000 g pile** | **160 000 g pile** | **Poids net calibré à 8 000 g pile / bac Paneo** |
-| **`[3]` Vert** | **Beurre Debic Croissant tourage (Michard 6191)** | **25,0 % dét.** | **447 g** | **2 000 g** | **20 000 g** | **40 000 g** | 1 plaque de 2 000 g pile / bac (82% MG, PF 34–36 °C, **12 films**) |
-| **TOTAL** | **POIDS TOTAL PÂTON TOURÉ** | **223,5 %** | **2 235 g** | **10 000 g pile** | **100 000 g pile** | **200 000 g pile** | **10 000 g net de pâte prête au façonnage / bac** |
+| **`[2]` Ambre** | **Margarine Opal cuve (Michard 3825)** | **8,5 %** | **85 g** | **378 g** | **3 780 g** | **7 560 g** | Incorporé en cours de V1 (morceaux 500 g) : plastifiant cryo et souplesse |
+| **TOTAL** | **SOUS-TOTAL DÉTREMPE NET** | **179,8 %** | **1 798 g** | **8 000 g pile** | **80 000 g pile** | **160 000 g pile** | **Poids net calibré à 8 000 g pile / bac Paneo** |
+| **`[3]` Vert** | **Beurre Debic Croissant tourage (Michard 6191)** | **25,0 % dét.** | **450 g** | **2 000 g** | **20 000 g** | **40 000 g** | 1 plaque de 2 000 g pile / bac (82% MG, PF 34–36 °C, **12 films**) |
+| **TOTAL** | **POIDS TOTAL PÂTON TOURÉ** | **224,8 %** | **2 248 g** | **10 000 g pile** | **100 000 g pile** | **200 000 g pile** | **10 000 g net de pâte prête au façonnage / bac** |
 | **`[4]` Garniture**| **Barres chocolat 44 % (Calibre 160)**| **1 barre / pc** | **~29 barres** | **~130 barres** | **~1 300 barres**| **~2 600 barres**| 1 barre de 10 g / pièce (160 barres / boîte) |
 | **`[4]` Finition** | **Dorure Végétale au pistolet** | PM | PM | 50 g / plaque | 500 g | 1 000 g | Pulvérisation fine uniforme à froid (+4 °C) |
 
@@ -134,3 +134,6 @@ flowchart TD
 
 ---
 *Fiche d'atelier normalisée — Laboratoire R&D Tourage & Boulangerie — Usage exclusif opérateurs de production.*
+
+### Historique des versions
+* **Base PLF `v3.1` (2026-11-29)** : Kimo Short `3,0 %` (`134 g`/bac), `15 min V1 (margarine en V1) + 2–3 min V2 max`, base farine `4 450 g`/bac (`8 000 g` pile). Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.0` : [PLF_v3.0_2026-11-29/](../archives/historique_versions/PLF_v3.0_2026-11-29/).
