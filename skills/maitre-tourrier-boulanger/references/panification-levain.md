@@ -92,8 +92,20 @@ Un levain équilibré héberge environ $10^9$ bactéries lactiques (*Fructilacto
 
 ---
 
+## 4. Lois Fondamentales de Conduite Fermentaire & Équilibre Amylasique (Hagberg)
+
+* **Relation Température de pâte / Dose de levure / Durée** : Entre +15 °C et +35 °C, la cinétique de fermentation suit approximativement une progression de type $Q_{10} \approx 2$ (une variation de +3 à +4 °C modifie le temps de pousse de ~25–30 %). En **pousse bloquée (`+2 °C à +4 °C`, 12–24 h)**, doser la levure entre **0,4 % et 1,5 %** en panification (et **1,5–2,2 %** en viennoiserie artisanale) ; en **pointage retardé en bac (`0 °C à +1,5 °C`)**, descendre rapidement le cœur sous +6 °C pour bloquer la phase exponentielle.
+* **Indice de Chute de Hagberg (FN, ISO 3093)** :
+  * **Plage optimale boulangerie/viennoiserie** : **220 à 280 s** (cible **250 s**, Iorga et al. 2002 ; Szafrańska 2014).
+  * **Farine hyper-diastasique (`FN < 220 s`, critique `< 150–200 s`)** : Excès d'$\alpha$-amylase endogène active jusqu'à 75–85 °C → hydrolyse excessive de l'amidon gélatinisé en dextrines, pâte collante au laminage, mie gommeuse, croûte trop sombre et risque d'affaissement (Wang et al. 2025).
+  * **Farine hypo-diastasique (`FN > 300–320 s`)** : Déficit d'hydrolyse de l'amidon endommagé en **maltose** (seul sucre disponible après ~100 min de fermentation lorsque les sucres libres sont consommés, van Rooyen et al. 2023) → **chute du dégagement de $\text{CO}_2$ en fin d'apprêt, perte de volume et croûte pâle**. Corriger avec **0,2–0,4 % de farine de malt diastasique** ou un améliorant enzymatique adapté.
+* **Référence détaillée (fermentation surgelée, étuve & volume)** : Voir [fermentation-et-volume-viennoiserie.md](fermentation-et-volume-viennoiserie.md).
+
+---
+
 ## Renvois Croisés & Sources Primaires du Laboratoire
-* Pour la mise en œuvre de la pâte fermentée viennoise en viennoiserie : voir `viennoiserie-brioches.md` (Section 3).
-* Pour la théorie biochimique des amylases et de la gélatinisation : voir `references/science-amidon-gelatinisation.md`.
+* Pour la conduite des fermentations PAC, cryobiologie de la levure et volume en viennoiserie : voir [fermentation-et-volume-viennoiserie.md](fermentation-et-volume-viennoiserie.md).
+* Pour la mise en œuvre de la pâte fermentée viennoise en viennoiserie : voir [viennoiserie-brioches.md](viennoiserie-brioches.md) (Section 3).
+* Pour la théorie biochimique des amylases et de la gélatinisation : voir [science-amidon-gelatinisation.md](science-amidon-gelatinisation.md).
 * Sources primaires : Jean-Marie Lanio, Thomas Marie MOF & Patrice Mitaillé (*Le Grand Livre de la Boulangerie*), Roussel & Onno (*La panification au levain naturel*), Massari & Zoia (*Cresci : The Art of Leavened Dough*).
 

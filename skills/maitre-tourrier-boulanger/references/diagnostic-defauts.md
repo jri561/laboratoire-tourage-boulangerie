@@ -19,10 +19,23 @@ Guide méthodique de résolution d'incidents en laboratoire de panification et v
   2. Vérifier la descente flash en cellule : la surface doit atteindre 0 °C et le cœur < 6 °C en moins de 35 min.
 
 ### C. Affaissement des pièces lors de la cuisson directe PAC
-* **Mécanisme** : Arrêt de pousse trop tardif (> 80 % du volume). La trame alvéolaire est étirée à sa limite critique de rupture ; lors du deuxième passage en froid négatif (-10 °C), la contraction thermique brise les ponts de gluten affaiblis.
+* **Mécanisme** : Arrêt de pousse trop tardif (> 85 % du volume). La trame alvéolaire est étirée à sa limite critique de rupture ; lors du deuxième passage en froid négatif (-10 °C), la contraction thermique ($PV = nRT$) contre la coque figée (*frozen shell*, Lucas et al. 2010) rompt les films et provoque la coalescence.
 * **Action corrective** :
-  1. Stopper la pousse strictement à 70–75 % (le pâton doit garder une fermeté élastique sous le doigt).
-  2. Vérifier la température à cœur à la sonde lors du 2e blocage : -10 °C strict.
+  1. Stopper la pousse strictement à **75–80 %** (le pâton doit garder une fermeté élastique sous le doigt).
+  2. Vérifier la température à cœur à la sonde lors du 2e blocage : **-10 °C strict**.
+
+### D. Manque de volume, pièces plates ou absence d'ovenspring (PLF, Viennoises & Brioches PAC)
+* **Mécanisme & 5 causes racines classées** (voir [fermentation-et-volume-viennoiserie.md](fermentation-et-volume-viennoiserie.md)) :
+  1. **Perte de tréhalose pré-congélation / choc levure** : levure incorporée dès le début dans l'eau glacée + sel, ou pointage chaud > 15–20 min avant la 1ʳᵉ surgélation crue (`-35 °C`) consommant le tréhalose protecteur (Méric et al. 1995 ; Xie et al. 2025).
+  2. **Stockage `-18 °C` prolongé (`> 2–3 semaines`)** : mortalité levurienne et relargage de glutathion réduit (GSH, Verheyen et al. 2014/2016) clivant les ponts disulfures et réduisant la rétention gazeuse jusqu'à 20,4 %.
+  3. **Condensation d'étuve par point de rosée ($T_d$)** : pâton introduit trop froid (`+2/+4 °C`) directement à `26 °C / 80 % HR` ($T_d \approx 22,3\text{ }^\circ\text{C}$) → film d'eau liquide qui soude les spires/feuillets externes et bloque l'expansion.
+  4. **Sous-pousse avant blocage PAC (`< 70 %`)** : insuffisance de gaz préexistant avant le second gel, incapacité à regonfler avant inactivation thermique de la levure (~55 °C).
+  5. ***Crust locking* en cuisson directe congelée (`-18 °C`)** : ventilation forte dès l'enfournement séchant la croûte avant dégel du cœur et démarrant la prise avant l'*ovenspring*.
+* **Actions correctives** :
+  1. Incorporer la levure fraîche **en fin de 1ʳᵉ vitesse (V1)** et supprimer tout pointage chaud avant Stock 1 `-35 °C`.
+  2. Appliquer le **palier étuve anti-condensation** (`15–18 °C / 65–70 % HR`, 30–45 min) avant la pousse active (`25–26 °C / 75–78 % HR`), puis arrêter à **75–80 %**.
+  3. À l'enfournement congelé (`-18 °C`), injecter la buée puis **couper les turbines (ou vitesse minimale) pendant 2 à 3 min** avant de relancer la convection.
+  4. Rotation FIFO stricte Stock 2 PAC ≤ 7–15 jours, et vérification du **Hagberg farine (cible 240–280 s)**.
 
 ---
 

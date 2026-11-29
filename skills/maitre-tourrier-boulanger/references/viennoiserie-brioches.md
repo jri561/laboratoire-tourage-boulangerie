@@ -96,13 +96,14 @@ Thomas Marie (MOF), Jean-Marie Lanio et Patrice Mitaillé préconisent l'adjonct
 ## 4. Pains Viennois & Pâtes Molles Enrichies (Standard R&D Atelier)
 
 * **Rupture Technologique & Standardisation** : Bannissement strict du pointage 24 h en bacs au froid (qui créait un gradient thermique centre/bords, une sur-acidification locale et des boudins incurvés).
-* **Méthode Directe le Jour Même** : Pétrissage avec **Technologie Tangzhong (5 % farine / 25 % eau à 65 °C)** $\rightarrow$ Pointage court cuve (15–20 min) $\rightarrow$ Division 20 parts $\rightarrow$ Façonnage immédiat sur façonneuse à tapis. 100 % des pâtons conservent la même force et sortent rigoureusement rectilignes.
+* **Méthode Directe sans cuisson de roux (zéro Tangzhong)** : Pétrissage direct avec le **complexe bio-enzymatique Puratos Soft'r White Sense (`4103628`, 1,5 % — amylase maltogénique + E471) + S500 Kimo Court (`4101033`, 1,5 % — DATEM/E300/xylanase)** $\rightarrow$ Division 20 parts $\rightarrow$ Façonnage immédiat sur façonneuse à tapis. 100 % des pâtons conservent la même force et sortent rigoureusement rectilignes, avec un moelleux garanti 5 à 7 jours.
 * **Matière Grasse Cuve Rationnelle** : Margarine Opale cuve à 18 % (point de fusion 34–36 °C) incorporée en 2e vitesse sur réseau formé (décollement parfait des tapis, rentabilité maximale).
 * **Protocole Anti-Marbrage Version Chocolat (`V-VIE-02`)** : Pépites chocolat noir 50 % froides (+4 °C) incorporées impérativement en **1re vitesse lente (V1) pendant 45 à 60 secondes max**, évitant la fonte du beurre de cacao et le marbrage de la pâte.
-* **Schéma Cryogénique PAC Hub & Spoke** :
-  * *Stock 1 Cru Compact (-18 °C)* : Surgélation flash -35 °C immédiatement après façonnage.
-  * *Stock 2 PAC Prêt-à-Cuire (-18 °C)* : Pousse en étuve à 26 °C / 80 % HR jusqu'à **70 % du volume max**, dorure pistolet, puis second blocage flash sous sonde jusqu'à **-10 °C à cœur strict**.
-* **Cuisson Directe Four Ventilé** : 165 °C (11 min pour Nature 285 g cuit, 9 min pour Chocolat 142 g cuit), **ouras rigoureusement FERMÉS** tout au long pour piéger l'humidité et maintenir le satiné. Moelleux garanti 5 à 7 jours grâce au Tangzhong.
+* **Règles Critiques de Volume PAC (Viennoises `V-VIE` & Brioches `V-BRI`)** :
+  * **Incorporation différée de la levure Or** : Incorporer la levure fraîche en **fin de 1ʳᵉ vitesse (V1)** afin d'éviter le choc thermique/osmotique avec l'eau glacée (+1 °C) et le sel, et préserver le stock de tréhalose membranaire.
+  * **Zéro pointage chaud avant Stock 1 cru surgelé** : Lorsque la fournée part en Stock 1 cru surgelé (`-35 °C`), limiter au strict minimum le temps en cuve/détente à 20 °C (≤ 5–10 min, pâte ≤ 19–20 °C) afin que la levure n'entame pas son bourgeonnement avant le passage en cellule.
+  * **Arrêt de pousse & Block PAC** : Stopper l'étuve (26 °C / 75–80 % HR) à **75 % du volume final** (ni `< 70 %` ni `> 85 %`), raffermir 10–15 min à +4 °C puis flash `-35 °C` jusqu'à **-10 °C sonde à cœur strict**. Voir [fermentation-et-volume-viennoiserie.md](fermentation-et-volume-viennoiserie.md).
+* **Cuisson Directe Four Ventilé** : 165 °C (11 min pour Nature 285 g cuit, 9 min pour Chocolat 142 g cuit), **ouras rigoureusement FERMÉS** tout au long pour piéger l'humidité et maintenir le satiné (ou avec coupure turbine 2 min après buée sur brioches au sucre ouras ouverts).
 
 ---
 
@@ -117,8 +118,9 @@ Thomas Marie (MOF), Jean-Marie Lanio et Patrice Mitaillé préconisent l'adjonct
 ---
 
 ## Renvois Croisés & Sources Primaires du Laboratoire
-* Pour le schéma de laminage semi-industriel PAC sur ligne Rondo : voir `science-formulation-pac.md` et `croissomat-scm50-reglages.md`.
-* Pour la résolution des pannes de tourage (mie compacte, débeurrage) : voir `diagnostic-defauts.md`.
-* Pour la biochimie du beurre sec et les courbes SFC : voir `veille-scientifique-tourage.md` (Section 4).
+* Pour la conduite des fermentations PAC, cryobiologie de la levure et diagnostic du volume : voir [fermentation-et-volume-viennoiserie.md](fermentation-et-volume-viennoiserie.md).
+* Pour le schéma de laminage semi-industriel PAC sur ligne Rondo : voir [science-formulation-pac.md](science-formulation-pac.md) et [croissomat-scm50-reglages.md](croissomat-scm50-reglages.md).
+* Pour la résolution des pannes de tourage (mie compacte, débeurrage) : voir [diagnostic-defauts.md](diagnostic-defauts.md).
+* Pour la biochimie du beurre sec et les courbes SFC : voir [veille-scientifique-tourage.md](veille-scientifique-tourage.md) (Section 4).
 * Sources primaires : Bellouet, Perruchon & Paris (*Apprenez l'art de la viennoiserie*), Thomas Marie MOF, Jean-Marie Lanio & Patrice Mitaillé (*Le Grand Livre de la Boulangerie* et *Le Grand Livre de la Viennoiserie*).
 

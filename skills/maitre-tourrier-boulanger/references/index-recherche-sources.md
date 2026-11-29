@@ -167,6 +167,7 @@ Toutes les fiches techniques du skill sont interconnectées et accessibles dans 
 * `organisation-atelier.md` : Cadences de production, dimensionnement du parc plaques et gestion des équipes.
 * `panification-levain.md` : Tradition française (autolyse 1 h, bac 12 h à 3 °C) et conduite des levains dur/liquide.
 * `patisserie-boulangere.md` : Galettes Felder 4 cm, gâteaux de voyage Glacier, masse gélatine 1:6 et glaçage 103 °C Perruchon.
+* `fermentation-et-volume-viennoiserie.md` : Conduite des fermentations, cryobiologie PAC, psychrométrie d'étuve, thermodynamique de l'*ovenspring*, indice de chute de Hagberg et matrice de diagnostic volume (sourcé fabricants Lesaffre/Puratos/INBP/constructeurs & ONIRIS/INRAE).
 * `recettes-grands-createurs.md` : Formulations signées Martin, Grolet, Conticini, Frédéric, Lagrue.
 * `science-formulation-pac.md` : Formulation cryogénique PAC, équilibre GSH/tréhalose et cinétique thermique.
 * `veille-scientifique-tourage.md` : Synthèse théorique avancée (Levine & Drew, Goff, Eliasson, Deligny & Lucas).
@@ -174,3 +175,9 @@ Toutes les fiches techniques du skill sont interconnectées et accessibles dans 
 * `biscuiterie-cookies-laminage.md` : Traité de biscuiterie industrielle, crackers, cookies d'atelier et maîtrise du checking.
 * `pates-battues-cakes-emulsions.md` : Émulsions huile-dans-eau, méthode Grover/Seiler ($a_w$), cuisson douce bridée.
 * `science-amidon-gelatinisation.md` : Macromolécules d'amidon, antiplastification, rétrogradation et stabilité PAC.
+
+### Fiches Fabricants & Sources Fermentation / PAC Vérifiées (Mise à jour 2026-11-29)
+* **Puratos France / Belux** : *S500 Kimo Court* (code `4101033`, dosage officiel **1 à 3 %**, pâtes crues surgelées jusqu'à 3 mois) ; *Soft'r White Sense* (code `4103628`, dosage officiel **1 à 4 %**, amylase maltogénique + E471 + E300).
+* **Lesaffre France / Baking Center** : *L'hirondelle pâtes sucrées / L'Hirondelle Or* (osmotolérance > 10 % sucres, tréhalose 15–20 % MS, schémas direct/contrôlé/surgelé/PPS) ; *LHIS Or* (semi-sèche surgelée insensible à l'eau glacée).
+* **Guides Techniques & Constructeurs** : INBP Supplément n° 58 ; *La Toque / Lesaffre* (PPS 2023) ; MIWE (*Bäckerkälte*, *GVA*, *Frostlingsbacken*) ; Bongard (*Hera*, *Alcor*) ; Eurofours (*eDrive4*, coupure turbine post-buée) ; Pavailler (*Zirco*) ; Convotherm (*BakePro*) ; Vaisala (point de rosée).
+* **Publications scientifiques PAC / Volume** : Méric et al. (1995), Hino et al. (1990), Hsu et al. (1979), Ribotta et al. (2003), Verheyen et al. (2014/2016), Ban et al. (2016), Meziani et al. (2012), Xie et al. (2025), Le-Bail et al. (2010), Ben-Aissa et al. (2010), Lucas et al. (2010, 2018), Gabrić et al. (2011), Bloksma (1990), Fan et al. (1999), Deligny & Lucas (2015), Ooms et al. (2018), Allan et al. (2020), Szafrańska (2014), van Rooyen et al. (2023), Wang et al. (2025) — détaillés dans [fermentation-et-volume-viennoiserie.md](fermentation-et-volume-viennoiserie.md).

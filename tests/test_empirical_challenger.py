@@ -375,19 +375,20 @@ class TestEmpiricalChallenger(unittest.TestCase):
         )
 
     def test_07_workshop_references_integrity(self):
-        """g. Vérification des 15 fiches d'atelier dans skills/maitre-tourrier-boulanger/references/."""
+        """g. Vérification des 16 fiches d'atelier dans skills/maitre-tourrier-boulanger/references/."""
         self.assertTrue(SKILL_REF_DIR.exists(), f"Dossier de références skill introuvable : {SKILL_REF_DIR}")
 
         actual_files = sorted([f.name for f in SKILL_REF_DIR.iterdir() if f.is_file() and f.suffix == ".md"])
         self.assertEqual(
             len(actual_files),
-            15,
-            f"Attendu exactement 15 fiches d'atelier Markdown, trouvé {len(actual_files)} : {actual_files}"
+            16,
+            f"Attendu exactement 16 fiches d'atelier Markdown, trouvé {len(actual_files)} : {actual_files}"
         )
 
-        # Vérification des 3 nouvelles fiches
+        # Vérification des 4 nouvelles fiches
         new_files = [
             "biscuiterie-cookies-laminage.md",
+            "fermentation-et-volume-viennoiserie.md",
             "pates-battues-cakes-emulsions.md",
             "science-amidon-gelatinisation.md",
         ]
@@ -478,7 +479,7 @@ class TestEmpiricalChallenger(unittest.TestCase):
         self.assertIn("En synchronisation parfaite", proc.stdout)
 
     def test_09_sha256_uniqueness_and_no_duplicates(self):
-        """Stress-test : unicité cryptographique stricte SHA-256 des 37 sources et 15 références (zéro duplication)."""
+        """Stress-test : unicité cryptographique stricte SHA-256 des 37 sources et 16 références (zéro duplication)."""
         import hashlib
 
         biblio_hashes = {}
@@ -502,7 +503,7 @@ class TestEmpiricalChallenger(unittest.TestCase):
                 f"Fiche de référence dupliquée dans le skill : {p} et {ref_hashes.get(h)}"
             )
             ref_hashes[h] = p
-        self.assertEqual(len(ref_hashes), 15)
+        self.assertEqual(len(ref_hashes), 16)
 
     def test_10_sync_drive_cli_error_codes(self):
         """Stress-test : gestion robuste des codes d'erreur CLI du script de synchronisation."""
