@@ -44,9 +44,9 @@ Chaque composant de la formule et chaque paramètre opératoire répondent à de
 ### Sucre cristal (8,8 %) : le carburant métabolique
 * **Mécanisme biochimique** : Substrat énergétique hydrolysé par l'invertase de la levure pour produire l'éthanol et le $CO_2$. Les sucres résiduels participent aux réactions de Maillard et à la caramélisation thermique lors de la cuisson directe à 165 °C.
 
-### Améliorant S500 Kimo Short (2,0 %) : l'équilibre oxydo-réducteur
-* **Mécanisme biochimique** : L'acide ascorbique (E300) s'oxyde en acide déshydroascorbique, qui oxyde les groupements thiols ($-SH$) libres en ponts disulfures ($-S-S-$). Cela compense le glutathion réduit issu des quelques cellules de levure lysées par le gel. Les émulsifiants (DATEM) consolident l'interface gaz-liquide autour des alvéoles.
-* **Pourquoi 2,0 % et pas 3,0 % ?** : À 3 %, l'excès d'oxydant sature le réseau. Le gluten perd son allongement ($L$), devient rigide et cassant, ce qui provoque la déchirure des spires sous l'action du gaz en étuve. 2,0 % apporte la protection nécessaire sans brider l'élasticité.
+### Améliorant S500 Kimo Short / Court (3,0 %, réf. Puratos 4101033) : cryoprotection & équilibre oxydo-réducteur
+* **Mécanisme biochimique** : L'acide ascorbique (E300) s'oxyde en acide déshydroascorbique, qui oxyde les groupements thiols ($-SH$) libres en ponts disulfures ($-S-S-$). Cela compense le glutathion réduit issu des cellules de levure lysées par le gel. Les émulsifiants (DATEM) consolident l'interface gaz-liquide autour des alvéoles et limitent la formation de cristaux de glace destructeurs du réseau glutineux.
+* **Plage officielle Puratos (`4101033`) et justification du 3,0 %** : La fiche technique Puratos recommande **1 % à 3 % du poids de farine** pour les pâtes crues surgelées (conservation jusqu'à 3 mois). En procédé PAC à **double congélation** (2 cycles à -35 °C) sur coupage 70 % Gruau / 30 % T65 Tradition pure Décret 93 (**zéro E300 meunier**), le haut de plage (**3,0 %**) couplé à un pétrissage long en V1 (15 min) assure la cryoprotection des parois alvéolaires sans sur-oxyder le réseau.
 
 ### Poudre de lait entier 26 % (4,0 %) & Matière grasse de cuve (8,5 %)
 * **Mécanisme biochimique** : Les caséines du lait fixent une part importante d'eau libre. Le lactose, sucre non fermentescible par la levure, garantit une caramélisation régulière. Les lipides de cuve agissent comme des lubrifiants moléculaires qui s'intercalent entre les feuillets de gluten.
@@ -82,7 +82,7 @@ $$\text{Épaisseur moyenne du film de beurre} \approx \frac{\text{Épaisseur fin
 
 | Étape de transformation | Paramètre appliqué | Justification scientifique et mécanique |
 | :--- | :--- | :--- |
-| **Sortie de pétrin** | **20 °C – 21 °C** | Réalité d'échauffement sur 160 kg en spirale avec 5 min V1 + 5 min V2. Arrêt au premier décollement pour préserver l'extensibilité. |
+| **Sortie de pétrin** | **20 °C – 21 °C** | Pétrissage `v3.1` sur 160 kg en spirale : **15 min V1 (margarine en V1) + 2–3 min V2 max**, arrêt sur pâte lisse et extensible (sans arrêt au 1ᵉʳ décollement précoce). |
 | **Pré-laminage bac** | **Galette de 3 cm** | La pâte étant un isolant thermique, diviser l'épaisseur par deux multiplie la vitesse de diffusion thermique par quatre selon la loi de Fourier ($t \propto x^2$). |
 | **Descente flash** | **30–35 min à -35 °C** | Fige la surface proche de 0 °C et fait chuter le cœur sous 6 °C avant que la levure Or ne sorte de sa phase de latence. |
 | **Stockage J-1** | **0 °C à +1,5 °C strict** | Maintient la levure en quasi-dormance tout en autorisant la relaxation viscoélastique lente du réseau de gluten. |

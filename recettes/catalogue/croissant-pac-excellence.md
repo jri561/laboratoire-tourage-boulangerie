@@ -34,7 +34,7 @@
 | **`[1]` Bleu** | **Trimoline (Sucre inverti)** | **3,5 %** | **35 g** | **156 g** | **1 560 g** | **3 120 g** | Monosaccharides ($180\text{ g/mol}$) : abaissement cryoscopique $\Delta T_f$, anti-staling |
 | **`[1]` Bleu** | **Levure fraîche L'Hirondelle Or** | **4,2 %** | **42 g** | **187 g** | **1 870 g** | **3 740 g** | Souche osmotolérante : stocke tréhalose intracellulaire cryoprotecteur |
 | **`[1]` Bleu** | **Poudre de lait entier 26 % MG** | **4,0 %** | **40 g** | **178 g** | **1 780 g** | **3 560 g** | Caséines fixatrices d'eau libre, lactose non fermentescible (brunissement) |
-| **`[1]` Bleu** | **Améliorant S500 Kimo Short** | **3,0 %** | **30 g** | **134 g** | **1 340 g** | **2 680 g** | **Dosage v3.1 (avec V1 long 15 min uniquement)** : piège GSH, renforce parois ; si déchirure nette surface, revenir à 2,5 % |
+| **`[1]` Bleu** | **Améliorant S500 Kimo Short** | **3,0 %** | **30 g** | **134 g** | **1 340 g** | **2 680 g** | **Haut de plage officielle Puratos (1–3 %, réf. 4101033)** : limite les cristaux d'eau en double gel PAC, piège GSH, renforce parois |
 | **`[1]` Bleu** | **Sel fin de panification** | **2,0 %** | **20 g** | **89 g** | **890 g** | **1 780 g** | Resserrement ionique des chaînes de gluten, frein enzymatique |
 | **`[1]` Bleu** | **Vinaigre blanc d'alcool (8°)** | **0,8 %** | **8 g** | **36 g** | **360 g** | **720 g** | Tampon pH 5,0–5,2 : bloque polyphénol oxydase (anti-grisement) & amylases |
 | **`[2]` Ambre** | **Margarine Opal cuve (Michard 3825)** | **8,5 %** | **85 g** | **378 g** | **3 780 g** | **7 560 g** | Incorporé en cours de V1 (morceaux 500 g) : plastifiant cryo et souplesse |

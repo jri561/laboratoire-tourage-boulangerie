@@ -15,7 +15,7 @@ Ce document intègre au skill `maitre-tourrier-boulanger` les formulations étal
 | **Sel fin** | 2,0 % | 1,9 % | 1,8 % | 1,8 % | 1,8 % |
 | **Levure fraîche** | 4,2 % (L'Hirondelle Or) | 3,8 % | 4,5 % | 3,8 % | 4,0 % |
 | **Matière Grasse Cuve** | 8,5 % (Opale/Beurre) | 9,5 % beurre | 7,0 % beurre pommade | 10,0 % beurre pommade | 7,0 % beurre pommade |
-| **Apport aromatique/cryo** | Vinaigre blanc (0,8%), Kimo (2%) | Miel (2,0 %) | Miel (2,0 %) | Repos 16 h à froid positif | Pâte fermentée vienn. (20%) |
+| **Apport aromatique/cryo** | Vinaigre blanc (0,8%), Kimo (3%) | Miel (2,0 %) | Miel (2,0 %) | Repos 16 h à froid positif | Pâte fermentée vienn. (20%) |
 | **Beurre de tourage** | **44,8 % meunier (25% dét.)** | **46,0 % meunier** | **40,0 % meunier** | **50,0 % meunier** | **50,0 % meunier** |
 | **Architecture Tourage** | **1 Double + 1 Simple** (25 c.) | **1 Double + 1 Simple** (25 c.) | **1 Double + 1 Simple** (25 c.) | **1 Double + 1 Simple** (25 c.) | **2 Doubles (33 c.) ou 1D+1S** |
 

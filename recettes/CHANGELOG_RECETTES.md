@@ -29,7 +29,7 @@ Ce registre trace chaque évolution des recettes validées du laboratoire afin d
   * **Pétrissage** : `5 min V1 + 4 min 30 V2` (arrêt au 1ᵉʳ décollement) $\rightarrow$ **`15 min V1 (margarine OPAL ajoutée en V1) + 2–3 min V2 max`**, arrêt sur **pâte lisse et extensible** (morceau qui s'étire sans rompre ; proscrire l'arrêt au décollement précoce). Sortie pétrin maintenue à **20–21 °C à la sonde**.
   * **Recalibrage masse bac Paneo** : base farine ajustée de `4 470 g` $\rightarrow$ **`4 450 g`/bac** pour conserver exactement **`8 000 g` pile** de détrempe/bac (`179,8 %`, soit `10 000 g` pile touré avec `2 000 g` beurre).
 * **Motif métier** : Correction de la déchirure des croissants PAC à la pousse en étuve (25–26 °C). Restauration du couple historique éprouvé (« V1 long + Kimo ~3 % ») sur blend 70 % Gruau T45 / 30 % T65 Tradition pure Décret 93 (zéro E300 meunier).
-* **Note de vigilance** : Le dosage à `3,0 %` dépasse le plafond théorique de `2,5 %` documenté dans le référentiel R&D et ne s'applique qu'avec le pétrissage long en V1 (15 min). En cas de déchirure nette en surface (signe de sur-oxydation), redescendre à `2,5 %` en conservant la V1 de 15 min.
+* **Conformité fabricant (Puratos `4101033`)** : Le dosage à `3,0 %` est conforme à la fiche officielle Puratos *S500 Kimo Court* (`1 % à 3 %` du poids de farine), positionné en haut de plage pour couvrir la double congélation PAC sur farine T65 Décret 93 (zéro E300 meunier).
 * **Références** : Fiche d'essai [essai-v-plf-01-dechirure-pousse-kimo-3pct.md](essais/essai-v-plf-01-dechirure-pousse-kimo-3pct.md) • Archive v3.0 [PLF_v3.0_2026-11-29/](archives/historique_versions/PLF_v3.0_2026-11-29/).
 
 ### `PLF Commune — v3.0` (2026-11-08 $\rightarrow$ 2026-11-29) — 📦 Archivée

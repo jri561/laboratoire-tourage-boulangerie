@@ -37,9 +37,9 @@ Guide méthodique de résolution d'incidents en laboratoire de panification et v
   2. Plafonner la consigne d'étuve à 25–26 °C.
 
 ### B. Déchirement des pièces sur la ligne Croissomat
-* **Mécanisme** : Pâte manquant d'extensibilité ($L$). Causes probables : sur-pétrissage en 2e vitesse, farine trop tenace ($P/L > 0,90$), sur-oxydation par excès d'acide ascorbique (> 2,5 % d'améliorant), ou absence de relaxation sur tapis (snapback).
+* **Mécanisme** : Pâte manquant d'extensibilité ($L$) ou réseau glutineux insuffisamment développé. Causes probables : sur-pétrissage en 2e vitesse ou arrêt trop précoce en V1 sur pâte froide, farine trop tenace ($P/L > 0,90$), sur-oxydation (> 3,0 % d'améliorant S500 Kimo ou cumul avec E300 meunier hors Décret 93), ou absence de relaxation sur tapis (snapback).
 * **Action corrective** :
-  1. Abaisser l'améliorant à 2,0 % strict.
+  1. Vérifier que le S500 Kimo Short reste dans la plage officielle Puratos (1 à 3 %, standard PAC v3.1 : 3,0 % couplé au V1 15 min) sans E300 meunier ; si la déchirure reste nette en surface avec réseau bien développé, tester 2,5 %.
   2. Couper le gruau avec 30 % de T65 Tradition pure sans additifs.
   3. Laisser flotter la bande 60 secondes libres sur le tapis avant découpe.
 
