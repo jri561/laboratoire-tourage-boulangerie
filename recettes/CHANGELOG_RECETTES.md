@@ -12,7 +12,22 @@ Ce registre trace chaque évolution des recettes validées du laboratoire afin d
 
 ## Gamme Viennoiserie PAC (`PLF` + `Viennoises` + `Brioches`)
 
-### `Gamme Viennoiserie PAC — v3.2` (2026-11-29) — 🟢 Active
+### `PLF Commune — v3.3` (2026-12-01) — 🟢 Active
+* **Tag Git** : `recette-plf-v3.3`
+* **Fichiers concernés** :
+  * Fiche opérateur : `01-recette-maitresse-plf-commune.md`
+  * Catalogue R&D : `croissant-pac-excellence.md` (`V-PLF-01`) à `cruffin-atelier-pac.md` (`V-PLF-07`)
+  * Scripts & Index : `scripts/calculateur_fournee.py`, `INDEX_RECETTES.md`
+* **Changements exacts par rapport à la `v3.2`** :
+  * **Levure fraîche *L'Hirondelle Or*** : `4,2 %` (`187 g`/bac) $\rightarrow$ **`5,0 %`** (`50 g`/1 000 g farine, **`222 g`/bac**, `2 220 g`/10 bacs, `4 440 g`/20 bacs).
+  * **Recalibrage exact base farine** : `4 450 g` $\rightarrow$ **`4 430 g`/bac** (`44 300 g`/10 bacs, `88 600 g`/20 bacs) pour conserver exactement **`8 000 g` pile** de détrempe/bac (`180,6 %`, soit `10 000 g` pile touré avec `2 000 g` beurre).
+  * **Chargement complet & Pétrissage Bongard 200 kg (cuve 300 L)** : tous les ingrédients de la détrempe mis dès le départ (y compris **margarine OPAL** passée en phase `[1]`, tout en conservant les strates anti-choc eau/sel au fond $\rightarrow$ farines $\rightarrow$ levure sur dôme de farine sèche) ; pétrissage **`25 min en 1ʳᵉ vitesse (V1)`** (sens normal de cuve, au lieu de `15 min V1 + 2–3 min V2`), arrêt sur pâte lisse et extensible, sortie **`20 °C à 21 °C`** à la sonde.
+  * **Mise au froid rapide J-1** : division immédiate en bacs Paneo `8 000 g` (galette `3 cm`) et entrée en cellule flash `-35 °C` **en moins de 15 minutes après l'arrêt du pétrin**.
+  * **Tout le reste inchangé** (tourage `1D + 1S`, abaisse `3,5 mm`, Croissomat SCM50, décongélation `+4 °C` + rampe `18 °C` + pousse `25–26 °C / 75 % HR` arrêt `75–80 %`, blocage PAC `-10 °C`, cuisson ventilation faible 5 min + ouras ouverts).
+* **Motif métier** : Recalibrage mécanique validé sur le nouveau pétrin spirale **Bongard 200 kg** (25 min V1 supprime la ténacité/sous-pétrissage) couplé à une relance à 5,0 % de levure pour compenser la mortalité au cycle gel/décongélation.
+* **Archive v3.2** : [PLF_v3.2_2026-12-01/](archives/historique_versions/PLF_v3.2_2026-12-01/).
+
+### `Gamme Viennoiserie PAC — v3.2` (2026-11-29) — 📦 Archivée pour PLF (Active pour `Viennoises`/`Brioches`)
 * **Tag Git** : `recette-plf-v3.2`
 * **Fichiers concernés** :
   * Fiches opérateurs : `01-recette-maitresse-plf-commune.md`, `03-fiche-atelier-pain-viennois-nature-et-chocolat-pac.md`, `04-fiche-atelier-petite-brioche-sucre-pac.md`, `17-fiche-atelier-dorures-sirops-et-cuissons.md`

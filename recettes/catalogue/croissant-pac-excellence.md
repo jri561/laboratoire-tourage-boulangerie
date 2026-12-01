@@ -3,9 +3,9 @@
 * **Code Produit** : `V-PLF-01`
 * **Famille** : Viennoiserie Feuilletée & Pâtes Tourées (PLF Semi-Industrielle d'Élite)
 * **Procédé** : Double Congélation Hub & Spoke (Cru Surgelé -35 °C $\rightarrow$ Décongélation lente $\rightarrow$ Pousse Étuvée 70–75 % $\rightarrow$ Blocage PAC Sonde -10 °C à cœur $\rightarrow$ Stockage -18 °C $\rightarrow$ Cuisson Directe Congelée en Boutique)
-* **Équipements Clés** : Pétrin spirale 160 kg (bacs de 8 kg), Laminoir Rondo Compas, Ligne Rondo Polyline, Enrouleur Rondo Croissomat SCM50 (rampe & matrice fixe, 3 manettes), Cellules flash -35 °C, Bacs Paneo
+* **Équipements Clés** : Pétrin spirale Bongard 200 kg (cuve 300 L, bacs de 8 kg), Laminoir Rondo Compas, Ligne Rondo Polyline, Enrouleur Rondo Croissomat SCM50 (rampe & matrice fixe, 3 manettes), Cellules flash -35 °C, Bacs Paneo
 * **Format d'Atelier** : Double Page Vis-à-Vis (Page Gauche : Formulation & Pesées | Page Droite : Conduite Laminoir, SCM50, Cryogénie & Cuisson Directe)
-* **Version** : `v3.2-OPTIMISATION-VOLUME-PAC` (2026-11-29) | **Statut** : 🟢 Standard Maître Tourrier Actif (v3.2)
+* **Version** : `v3.3` (2026-12-01) | **Statut** : 🟢 Standard Maître Tourrier Actif (v3.3)
 
 ---
 
@@ -15,9 +15,9 @@
 | Repère Flash | Paramètre Clé | Spécification Atelier | Justification Biochimique & Rhéologique |
 | :---: | :--- | :--- | :--- |
 | 🟢 **Détrempe / Bac** | **8,00 kg pile / bac** | Format Paneo pré-laminé sur **3 cm d'épaisseur** | Loi de Fourier ($t \propto e^2/\alpha$) : division par 11 du temps de descente à cœur sous 6 °C |
-| 🟠 **Pétrissage & Sortie** | **15 min V1 + 2–3 min V2 max** | Température sortie pétrin : **20 °C à 21 °C** (sonde) | Margarine incorporée en V1 ; arrêt sur pâte lisse et extensible (PAS au 1er décollement précoce) |
+| 🟠 **Pétrissage & Sortie** | **25 min V1 (Bongard 200 kg)** | Tous ingrédients dès le départ ; sortie **20–21 °C** | Arrêt pâte lisse et extensible (PAS au 1er décollement précoce) $\rightarrow$ cellule `< 15 min` |
 | 🔵 **Coupage Meunier** | **70 % Gruau / 30 % T65 Trad** | T65 Tradition pure (zéro E300 meunier) | Équilibre $P/L \approx 0,58\text{--}0,62$, $W \approx 280\text{--}300$ : armature cryo + souplesse anti-snapback |
-| 🔴 **Cryoprotection & Sel** | **4,2 % Levure Or / 2,0 % Sel** | Trimoline 3,5 % + S500 Kimo Short **3,0 %** | Couple V1 long + 3,0 % Kimo sur farine Décret 93 (zéro E300 meunier) : anti-déchirure pousse |
+| 🔴 **Cryoprotection & Sel** | **5,0 % Levure Or / 2,0 % Sel** | Trimoline 3,5 % + S500 Kimo Short **3,0 %** | Couple V1 25 min + 3,0 % Kimo sur farine Décret 93 + levure 5,0 % post-décongélation |
 
 ---
 
@@ -27,20 +27,20 @@
 
 | Phase & Ordre | Ingrédient d'Atelier | % Meunier | Base 1 000 g Farine | 1 Bac (8 000 g détrempe) | 10 Bacs (80 000 g détrempe) | 20 Bacs (160 000 g cuve pleine) | Spécification & Rôle Biochimique Critique |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **`[1]` Bleu** | **Farine Gruau Rouge T45 (Cadillac)** | **70,0 %** | **700 g** | **3 115 g** | **31 150 g** | **62 300 g** | $W \ge 330$, protéines 13,8–14,2 % : armature gluténique HMW cryorésistante |
-| **`[1]` Bleu** | **Farine Tradition pure (Décret 93)** | **30,0 %** | **300 g** | **1 335 g** | **13 350 g** | **26 700 g** | Zéro E300, zéro fève/soja : apporte gliadines fluides ($L$), abaisse le $P/L$ |
-| **`[1]` Bleu** | **Eau glacée (+1 °C) / Glace écaille** | **45,0 %** | **450 g** | **2 000 g** | **20 000 g** | **40 000 g** | Hydratation basse : minimise l'eau libre congelable ($a_w$), anti-Ostwald |
-| **`[1]` Bleu** | **Sucre cristal blanc** | **8,8 %** | **88 g** | **392 g** | **3 920 g** | **7 840 g** | Carburant fermentaire étuve, osmolarité régulée, couleur Maillard |
-| **`[1]` Bleu** | **Trimoline (Sucre inverti)** | **3,5 %** | **35 g** | **156 g** | **1 560 g** | **3 120 g** | Monosaccharides ($180\text{ g/mol}$) : abaissement cryoscopique $\Delta T_f$, anti-staling |
-| **`[1]` Bleu** | **Levure fraîche L'Hirondelle Or** | **4,2 %** | **42 g** | **187 g** | **1 870 g** | **3 740 g** | Souche osmotolérante : stocke tréhalose intracellulaire cryoprotecteur |
-| **`[1]` Bleu** | **Poudre de lait entier 26 % MG** | **4,0 %** | **40 g** | **178 g** | **1 780 g** | **3 560 g** | Caséines fixatrices d'eau libre, lactose non fermentescible (brunissement) |
-| **`[1]` Bleu** | **Améliorant S500 Kimo Short** | **3,0 %** | **30 g** | **134 g** | **1 340 g** | **2 680 g** | **Haut de plage officielle Puratos (1–3 %, réf. 4101033)** : limite les cristaux d'eau en double gel PAC, piège GSH, renforce parois |
+| **`[1]` Bleu** | **Farine Gruau Rouge T45 (Cadillac)** | **70,0 %** | **700 g** | **3 100 g** | **31 000 g** | **62 000 g** | $W \ge 330$, protéines 13,8–14,2 % : armature gluténique HMW cryorésistante |
+| **`[1]` Bleu** | **Farine Tradition pure (Décret 93)** | **30,0 %** | **300 g** | **1 330 g** | **13 300 g** | **26 600 g** | Zéro E300, zéro fève/soja : apporte gliadines fluides ($L$), abaisse le $P/L$ |
+| **`[1]` Bleu** | **Eau glacée (+1 °C) / Glace écaille** | **45,0 %** | **450 g** | **1 990 g** | **19 900 g** | **39 800 g** | Hydratation basse : minimise l'eau libre congelable ($a_w$), anti-Ostwald |
+| **`[1]` Bleu** | **Sucre cristal blanc** | **8,8 %** | **88 g** | **390 g** | **3 900 g** | **7 800 g** | Carburant fermentaire étuve, osmolarité régulée, couleur Maillard |
+| **`[1]` Bleu** | **Trimoline (Sucre inverti)** | **3,5 %** | **35 g** | **155 g** | **1 550 g** | **3 100 g** | Monosaccharides ($180\text{ g/mol}$) : abaissement cryoscopique $\Delta T_f$, anti-staling |
+| **`[1]` Bleu** | **Levure fraîche L'Hirondelle Or** | **5,0 %** | **50 g** | **222 g** | **2 220 g** | **4 440 g** | Souche osmotolérante : compense la mortalité au gel / décongélation |
+| **`[1]` Bleu** | **Poudre de lait entier 26 % MG** | **4,0 %** | **40 g** | **177 g** | **1 770 g** | **3 540 g** | Caséines fixatrices d'eau libre, lactose non fermentescible (brunissement) |
+| **`[1]` Bleu** | **Améliorant S500 Kimo Short** | **3,0 %** | **30 g** | **133 g** | **1 330 g** | **2 660 g** | **Haut de plage officielle Puratos (1–3 %, réf. 4101033)** : limite les cristaux d'eau en double gel PAC, piège GSH, renforce parois |
 | **`[1]` Bleu** | **Sel fin de panification** | **2,0 %** | **20 g** | **89 g** | **890 g** | **1 780 g** | Resserrement ionique des chaînes de gluten, frein enzymatique |
 | **`[1]` Bleu** | **Vinaigre blanc d'alcool (8°)** | **0,8 %** | **8 g** | **36 g** | **360 g** | **720 g** | Tampon pH 5,0–5,2 : bloque polyphénol oxydase (anti-grisement) & amylases |
-| **`[2]` Ambre** | **Margarine Opal cuve (Michard 3825)** | **8,5 %** | **85 g** | **378 g** | **3 780 g** | **7 560 g** | Incorporé en cours de V1 (morceaux 500 g) : plastifiant cryo et souplesse |
-| **TOTAL** | **SOUS-TOTAL DÉTREMPE NETTE** | **179,8 %** | **1 798 g** | **8 000 g pile** | **80 000 g pile** | **160 000 g pile** | **Poids calibré à 8 000 g net / bac Paneo (Base farine : 4 450 g/bac)** |
-| **`[3]` Vert** | **Beurre Debic Croissant 82 % (Michard 6191)**| **25,0 % dét.** | **450 g** | **2 000 g** | **20 000 g** | **40 000 g** | **1 plaque étalon de 2 000 g pile / bac** (PF 34–36 °C, conditionné à 12–14 °C) |
-| **TOTAL** | **POIDS TOTAL PÂTON TOURÉ** | **224,8 %** | **2 248 g** | **10 000 g pile** | **100 000 g pile** | **200 000 g pile** | **Pâton touré 10 000 g net prêt au détaillage / bac** |
+| **`[1]` Bleu** | **Margarine Opal cuve (Michard 3825)** | **8,5 %** | **85 g** | **378 g** | **3 780 g** | **7 560 g** | Incorporé dès le départ (morceaux 500 g) : plastifiant cryo et souplesse |
+| **TOTAL** | **SOUS-TOTAL DÉTREMPE NETTE** | **180,6 %** | **1 806 g** | **8 000 g pile** | **80 000 g pile** | **160 000 g pile** | **Poids calibré à 8 000 g net / bac Paneo (Base farine : 4 430 g/bac)** |
+| **`[3]` Vert** | **Beurre Debic Croissant 82 % (Michard 6191)**| **25,0 % dét.** | **452 g** | **2 000 g** | **20 000 g** | **40 000 g** | **1 plaque étalon de 2 000 g pile / bac** (PF 34–36 °C, conditionné à 12–14 °C) |
+| **TOTAL** | **POIDS TOTAL PÂTON TOURÉ** | **225,8 %** | **2 258 g** | **10 000 g pile** | **100 000 g pile** | **200 000 g pile** | **Pâton touré 10 000 g net prêt au détaillage / bac** |
 | **`[4]` Finition**| **Dorure Végétale au pistolet** | PM | PM | 50 g / plaque | 500 g | 1 000 g | Pulvérisation fine uniforme à froid (+4 °C) après ressuyage étuve |
 
 ---
@@ -57,7 +57,7 @@
 
 ```mermaid
 flowchart TD
-    A["Pétrin Spirale 160 kg\n15 min V1 (margarine en V1) + 2–3 min V2 max\nSortie : 20–21 °C sonde (Pâte lisse extensible)"] --> B["Division 8,00 kg / bac Paneo\nPré-laminage Galette 3 cm\n(Loi de Fourier e² / alpha)"]
+    A["Pétrin Spirale Bongard 200 kg\nTous ingrédients dès le départ — 25 min V1\nSortie : 20–21 °C sonde -> cellule < 15 min"] --> B["Division 8,00 kg / bac Paneo\nPré-laminage Galette 3 cm\n(Loi de Fourier e² / alpha)"]
     B --> C["Cellule Flash -35 °C (30–35 min)\nSurface 0 °C / Cœur < 6 °C"]
     C --> D["Pointage Retardé Nuit (12–15 h)\nChambre froide régulée 0 °C à +1,5 °C"]
     D --> E["Tourage Rondo Compas\n1 Tour Double (90 cm) PUIS 1 Tour Simple (65 cm)\n(12 films beurre / 25–30 µm)"]
@@ -76,14 +76,13 @@ flowchart TD
 ### Protocole Opératoire Détaillé en 4 Étapes
 
 #### 1. Pétrissage & Conduite Thermique J-1 (10h55 – 12h30)
-1. **Chargement Cuve Séparé & Pétrissage Contrôlé (V1 long + V2 courte)** :
-   - **Chargement anti-oubli dès le départ (160 kg)** : verser l'eau glacée (`+1 °C` / glace calculée selon `scripts/calculateur_fournee.py`), le sel et les autres ingrédients `[1]` au fond, recouvrir de toutes les farines, puis **émietter la levure fraîche *L'Hirondelle Or* tout en haut sur le dôme de farine sèche à l'opposé du sel** (aucun contact direct glace/sel avant démarrage mécanique).
-   - Incorporer la margarine cuve `[2]` Ambre en morceaux de 500 g en cours de **1ʳᵉ vitesse (V1)** et tourner **15 minutes en V1** pour développer un réseau de gluten souple sans échauffer la masse.
-   - Passer en **2ᵉ vitesse (V2)** pendant **2 à 3 minutes maximum**.
-   - **Arrêt sur pâte lisse et extensible** : Vérifier qu'un morceau s'étire sans rompre. Ne jamais arrêter au 1ᵉʳ décollement précoce (piège sur pâte froide/raide à 45 % d'hydratation).
+1. **Chargement Complet dès le Départ & Pétrissage V1 (Bongard 200 kg / cuve 300 L)** :
+   - **Chargement anti-oubli dès le départ (160 kg)** : mettre **tous les ingrédients `[1]` dès le départ** en séparant les couches : eau glacée (`+1 °C` / glace calculée selon `scripts/calculateur_fournee.py`) + sel et liquides au fond, recouvrir de toutes les farines, puis **émietter la levure fraîche *L'Hirondelle Or* tout en haut sur le dôme de farine sèche à l'opposé du sel** et ajouter la **margarine OPAL** en morceaux de 500 g dès le départ.
+   - Tourner **25 minutes en 1ʳᵉ vitesse (V1)** (sens normal de cuve) pour hydrater pleinement le mix Gruau/T65 à 45 % et développer un réseau de gluten lisse, souple et extensible sans cisaillement brutal.
+   - **Arrêt sur pâte lisse et extensible** : Vérifier qu'un morceau s'étire sans rompre. Ne jamais arrêter au 1ᵉʳ décollement précoce (piège sur pâte froide/raide à 45 % d'hydratation sur cuve 300 L).
    - **Température réelle de sortie (sonde obligatoire)** : **20 °C à 21 °C** (Sweet spot : 20,5 °C).
-2. **Pré-laminage en Galette de 3 cm (Loi de Fourier)** :
-   - Diviser immédiatement la pâte en pâtons de **8,00 kg pile** par bac Paneo (délai pétrin $\rightarrow$ cellule $< 15\text{ min}$).
+2. **Pré-laminage en Galette de 3 cm & Mise au Froid Rapide (< 15 min)** :
+   - Diviser immédiatement la pâte en pâtons de **8,00 kg pile** par bac Paneo et **entrer en cellule flash `-35 °C` en moins de 15 minutes après l'arrêt du pétrin** (indispensable avec 5,0 % de levure à 20–21 °C).
    - Abaisser au rouleau ou laminoir en une galette rectangulaire uniforme de **3 cm d'épaisseur**.
    - *Règle physique ($t \propto e^2/\alpha$)* : Diviser l'épaisseur par 3,3 divise par 11 le temps requis pour atteindre la zone de sécurité thermique sous 6 °C.
 3. **Descente Flash & Pointage Retardé de Nuit** :
@@ -155,6 +154,7 @@ flowchart TD
 
 | Version | Date | Paramètres clés | Statut & Référence |
 | :--- | :---: | :--- | :--- |
-| **`v3.2`** | 2026-11-29 | Chargement séparé cuve 160 kg (levure sur dôme de farine), rampe chambre programmée (`35–45 min -> 18 °C sans vapeur` puis `25–26 °C / 75 % HR`, arrêt `75–80 %`), cuisson **ventilation faible 5 min** puis normale | 🟢 Active (`recette-plf-v3.2`) — Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) |
+| **`v3.3`** | 2026-12-01 | Recalibrage **Bongard 200 kg** : **25 min V1** (tous ingrédients dès le départ, margarine incluse `[1]`), **levure Or 5,0 %** (`222 g`/bac), base farine `4 430 g`/bac (`8 000 g` pile), cellule `-35 °C` `< 15 min` | 🟢 Active (`recette-plf-v3.3`) — Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) |
+| `v3.2` | 2026-11-29 | Chargement séparé cuve 160 kg (levure sur dôme de farine), rampe chambre programmée (`35–45 min -> 18 °C sans vapeur` puis `25–26 °C / 75 % HR`, arrêt `75–80 %`), cuisson **ventilation faible 5 min** puis normale | 📦 Archivée (`recette-plf-v3.2`) — [PLF_v3.2_2026-12-01/](../archives/historique_versions/PLF_v3.2_2026-12-01/) |
 | `v3.1` | 2026-11-29 | Kimo Short **3,0 %** (`134 g`/bac), **15 min V1** (margarine en V1) + **2–3 min V2 max**, arrêt pâte lisse & extensible, base farine `4 450 g`/bac (`8 000 g` pile) | 📦 Archivée (`recette-plf-v3.1`) — [PAC_v3.1_2026-11-29/](../archives/historique_versions/PAC_v3.1_2026-11-29/) |
 | `v3.0` | 2026-11-08 | Kimo Short 2,0 % (`90 g`/bac), 5 min V1 + 4 min 30 V2 (arrêt 1ᵉʳ décollement), base farine `4 470 g`/bac | 📦 Archivée (`recette-plf-v3.0`) — [PLF_v3.0_2026-11-29/](../archives/historique_versions/PLF_v3.0_2026-11-29/) |

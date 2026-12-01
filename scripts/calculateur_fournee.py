@@ -3,12 +3,12 @@
 Calculateur de Fournée & Balance Thermique (TB)
 Laboratoire R&D Tourage, Boulangerie & Viennoiserie
 
-Standard Usine PLF Semi-Industrielle (PLF v3.2 — 2026-11-29) :
+Standard Usine PLF Semi-Industrielle (PLF v3.3 — 2026-12-01) :
 - Coupage Meunier 70 % Gruau T45 / 30 % T65 Tradition (sans E300)
-- Cryoprotection : Trimoline 3,5 %, Levure Or 4,2 %, S500 Kimo Short 3,0 %
-- Chargement cuve séparé (anti-oubli) : eau/glace + sel au fond -> farines -> levure sur dôme de farine sèche
-- Pétrissage : 15 min V1 (margarine OPAL ajoutée en V1) + 2–3 min V2 max, sortie 20–21 °C sonde
-- Calibrage : 8,00 kg net de détrempe / bac Paneo (base farine 4 450 g/bac, galette 3 cm) + 2,00 kg beurre tourage = 10,00 kg pâton touré
+- Cryoprotection : Trimoline 3,5 %, Levure Or 5,0 %, S500 Kimo Short 3,0 %
+- Chargement complet dès le départ (anti-oubli) : eau/glace + sel au fond -> farines -> levure sur dôme de farine sèche + margarine OPAL dès le départ
+- Pétrissage (Bongard 200 kg / cuve 300 L) : 25 min V1 (sens normal de cuve), sortie 20–21 °C sonde -> cellule -35 °C < 15 min
+- Calibrage : 8,00 kg net de détrempe / bac Paneo (base farine 4 430 g/bac, galette 3 cm) + 2,00 kg beurre tourage = 10,00 kg pâton touré
 """
 
 import sys
@@ -55,19 +55,19 @@ def main():
     
     args = parser.parse_args()
 
-    # Formule Étalon Atelier PLF v3.2 :
-    # 20 bacs = 89,00 kg farine totale (62,30 kg Gruau + 26,70 kg T65 Trad) -> 160,00 kg détrempe pile
+    # Formule Étalon Atelier PLF v3.3 :
+    # 20 bacs = 88,60 kg farine totale (62,00 kg Gruau + 26,60 kg T65 Trad) -> 160,00 kg détrempe pile
     coef = args.bacs / 20.0
-    gruau_t45_kg = coef * 62.300
-    trad_t65_kg = coef * 26.700
+    gruau_t45_kg = coef * 62.000
+    trad_t65_kg = coef * 26.600
     farine_totale_kg = gruau_t45_kg + trad_t65_kg
 
-    eau_totale_kg = coef * 40.000
-    sucre_kg = coef * 7.840
-    trimoline_kg = coef * 3.120
-    levure_or_kg = coef * 3.740
-    poudre_lait_kg = coef * 3.560
-    kimo_short_kg = coef * 2.680
+    eau_totale_kg = coef * 39.800
+    sucre_kg = coef * 7.800
+    trimoline_kg = coef * 3.100
+    levure_or_kg = coef * 4.440
+    poudre_lait_kg = coef * 3.540
+    kimo_short_kg = coef * 2.660
     sel_kg = coef * 1.780
     vinaigre_kg = coef * 0.720
     mg_cuve_kg = coef * 7.560
@@ -89,9 +89,9 @@ def main():
 
     print("=" * 72)
     print(f"LABORATOIRE TOURAGE & BOULANGERIE : FEUILLE DE PESÉE — {args.bacs} BAC(S) PANEO")
-    print(f"Standard Étalon : PLF PAC Semi-Industrielle v3.2 (1 Bac = 8,00 kg net / galette 3 cm)")
+    print(f"Standard Étalon : PLF PAC Semi-Industrielle v3.3 (1 Bac = 8,00 kg net / galette 3 cm)")
     print("=" * 72)
-    print("PHASE 1 • CHARGEMENT SÉPARÉ (eau+sel fond -> farines -> levure sur farine sèche) & V1 15 min :")
+    print("PHASE 1 • CHARGEMENT COMPLET DÈS LE DÉPART (Bongard 200 kg — 25 min V1, cellule < 15 min) :")
     print(f"  - Farine Gruau Rouge T45 (Moulin Cadillac - 70%) : {gruau_t45_kg:7.2f} kg ({gruau_t45_kg*1000:6.0f} g)")
     print(f"  - Farine Tradition pure Décret 93 (30,0 %)       : {trad_t65_kg:7.2f} kg ({trad_t65_kg*1000:6.0f} g) [Zéro E300]")
     print(f"  >>> TOTAL FARINE (100,0 %)              : {farine_totale_kg:7.2f} kg ({farine_totale_kg*1000:6.0f} g)")
@@ -100,14 +100,14 @@ def main():
     print(f"      > Dont Glace paillette              : {bilan_froid['glace_kg']:7.2f} kg")
     print(f"  - Sucre cristal semoule (8,8 %)         : {sucre_kg:7.2f} kg ({sucre_kg*1000:6.0f} g)")
     print(f"  - Trimoline / Sucre inverti (3,5 %)     : {trimoline_kg:7.2f} kg ({trimoline_kg*1000:6.0f} g)")
-    print(f"  - Levure fraîche L'Hirondelle Or (4,2 %): {levure_or_kg:7.2f} kg ({levure_or_kg*1000:6.0f} g) [Osmotolérante]")
+    print(f"  - Levure fraîche L'Hirondelle Or (5,0 %): {levure_or_kg:7.2f} kg ({levure_or_kg*1000:6.0f} g) [Osmotolérante]")
     print(f"  - Poudre de lait entier 26% MG (4,0 %)  : {poudre_lait_kg:7.2f} kg ({poudre_lait_kg*1000:6.0f} g)")
-    print(f"  - Améliorant S500 Kimo Short (3,0 %)    : {kimo_short_kg:7.2f} kg ({kimo_short_kg*1000:6.0f} g) [v3.1 avec V1 15 min]")
+    print(f"  - Améliorant S500 Kimo Short (3,0 %)    : {kimo_short_kg:7.2f} kg ({kimo_short_kg*1000:6.0f} g) [Avec 25 min V1]")
     print(f"  - Sel fin d'atelier (2,0 %)             : {sel_kg:7.2f} kg ({sel_kg*1000:6.0f} g) [Balance isolée]")
     print(f"  - Vinaigre blanc d'alcool 8° (0,8 %)    : {vinaigre_kg:7.2f} kg ({vinaigre_kg*1000:6.0f} g) [Anti-PPO]")
+    print(f"  - Margarine Opal cuve (Michard 3825 - 8,5% / dès départ) : {mg_cuve_kg:7.2f} kg ({mg_cuve_kg*1000:6.0f} g)")
     print("-" * 72)
-    print("PHASE 2 • FINITION V2 (2 à 3 min max — arrêt pâte lisse & extensible, sortie 20–21 °C sonde) :")
-    print(f"  - Margarine Opal cuve (Michard 3825 - 8,5% / ajout V1) : {mg_cuve_kg:7.2f} kg ({mg_cuve_kg*1000:6.0f} g)")
+    print("CONTRÔLE FIN PÉTRISSAGE (Arrêt pâte lisse & extensible, sortie 20–21 °C sonde -> cellule < 15 min)")
     print("-" * 72)
     print(f"SOUS-TOTAL DÉTREMPE ({args.bacs} bac(s) x 8,00 kg)   : {detrempe_totale_kg:7.2f} kg")
     print("-" * 72)

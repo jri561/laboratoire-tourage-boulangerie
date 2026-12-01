@@ -5,7 +5,7 @@
 * **Procédé** : Double Congélation PAC (Cru Surgelé -35 °C $\rightarrow$ Pousse Étuvée en Caissette $\rightarrow$ Blocage PAC Sonde -10 °C à cœur)
 * **Ligne de Façonnage** : Ligne Rondo Polyline (Doseuse d'appareil cannelle + Racleur + Enrouleur automatique boudin + Guillotine + Dépose en Caissettes)
 * **Format d'Atelier** : Double Page Vis-à-Vis (Page Gauche : Poste Pesée & Appareil Cannelle | Page Droite : Conduite Polyline, Caissettes & Cuisson)
-* **Version** : `v2.0-STANDARD-USINE` (Base PLF `v3.2` — 2026-11-29) | **Statut** : 🟢 Validé Production & Standard Atelier
+* **Version** : `v2.0-STANDARD-USINE` (Base PLF `v3.3` — 2026-12-01) | **Statut** : 🟢 Validé Production & Standard Atelier
 
 ---
 
@@ -23,24 +23,24 @@
 ---
 
 ### Tableau Chronologique des Pesées en 4 Phases
-*Détrempe Étalon PLF Universelle v3.2 (Base Farine 100,0 % = 4 450 g/bac : 70 % Gruau T45 + 30 % T65 Tradition pure) | Chargement séparé (levure sur dôme de farine sèche), 15 min V1 + 2–3 min V2 max | Tolérance : ± 1 g ingrédients critiques.*
+*Détrempe Étalon PLF Universelle v3.3 (Base Farine 100,0 % = 4 430 g/bac : 70 % Gruau T45 + 30 % T65 Tradition pure) | Tous ingrédients dès le départ (levure sur dôme de farine sèche, margarine incluse), 25 min V1 (Bongard 200 kg), cellule < 15 min | Tolérance : ± 1 g ingrédients critiques.*
 
 | Phase & Ordre | Ingrédient d'Atelier | % Meunier | Base 1 kg Farine | 1 Bac (8 000 g) | 10 Bacs (80 000 g) | 20 Bacs (160 000 g) | Spécification & Rôle Biochimique |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **`[1]` Bleu** | **Farine de Gruau T45** | **70,0 %** | **700 g** | **3 115 g** | **31 150 g** | **62 300 g** | $W > 330$, protéines 14 %, armature cryorésistante |
-| **`[1]` Bleu** | **Farine T65 Tradition (Décret 93)** | **30,0 %** | **300 g** | **1 335 g** | **13 350 g** | **26 700 g** | Sans E300 au moulin ; extensibilité ($L$), $P/L \approx 0,60$ |
-| **`[1]` Bleu** | **Eau glacée (+1 °C) / Glace** | **45,0 %** | **450 g** | **2 000 g** | **20 000 g** | **40 000 g** | $a_w$ maîtrisée, fraction d'eau libre minimisée |
-| **`[1]` Bleu** | **Sucre cristal semoule** | **8,8 %** | **88 g** | **392 g** | **3 920 g** | **7 840 g** | Substrat fermentaire et réactions de Maillard |
-| **`[1]` Bleu** | **Trimoline (Sucre inverti)** | **3,5 %** | **35 g** | **156 g** | **1 560 g** | **3 120 g** | $180\text{ g/mol}$ : abaisse $\Delta T_f$, anti-rétrogradation mie |
-| **`[1]` Bleu** | **Levure fraîche L'Hirondelle Or** | **4,2 %** | **42 g** | **187 g** | **1 870 g** | **3 740 g** | Osmotolérante, 40 min de latence à 21 °C, anti-lyse GSH |
-| **`[1]` Bleu** | **Poudre de lait entier 26 %** | **4,0 %** | **40 g** | **178 g** | **1 780 g** | **3 560 g** | Fixation de l'eau libre par les caséines, moelleux |
-| **`[1]` Bleu** | **Améliorant S500 Kimo Short** | **3,0 %** | **30 g** | **134 g** | **1 340 g** | **2 680 g** | **Dosage v3.1 (avec V1 long 15 min)** : piège GSH, renforce parois |
+| **`[1]` Bleu** | **Farine de Gruau T45** | **70,0 %** | **700 g** | **3 100 g** | **31 000 g** | **62 000 g** | $W > 330$, protéines 14 %, armature cryorésistante |
+| **`[1]` Bleu** | **Farine T65 Tradition (Décret 93)** | **30,0 %** | **300 g** | **1 330 g** | **13 300 g** | **26 600 g** | Sans E300 au moulin ; extensibilité ($L$), $P/L \approx 0,60$ |
+| **`[1]` Bleu** | **Eau glacée (+1 °C) / Glace** | **45,0 %** | **450 g** | **1 990 g** | **19 900 g** | **39 800 g** | $a_w$ maîtrisée, fraction d'eau libre minimisée |
+| **`[1]` Bleu** | **Sucre cristal semoule** | **8,8 %** | **88 g** | **390 g** | **3 900 g** | **7 800 g** | Substrat fermentaire et réactions de Maillard |
+| **`[1]` Bleu** | **Trimoline (Sucre inverti)** | **3,5 %** | **35 g** | **155 g** | **1 550 g** | **3 100 g** | $180\text{ g/mol}$ : abaisse $\Delta T_f$, anti-rétrogradation mie |
+| **`[1]` Bleu** | **Levure fraîche L'Hirondelle Or** | **5,0 %** | **50 g** | **222 g** | **2 220 g** | **4 440 g** | Osmotolérante, compense la mortalité au gel / décongélation |
+| **`[1]` Bleu** | **Poudre de lait entier 26 %** | **4,0 %** | **40 g** | **177 g** | **1 770 g** | **3 540 g** | Fixation de l'eau libre par les caséines, moelleux |
+| **`[1]` Bleu** | **Améliorant S500 Kimo Short** | **3,0 %** | **30 g** | **133 g** | **1 330 g** | **2 660 g** | **Haut de plage Puratos (avec 25 min V1)** : piège GSH, renforce parois |
 | **`[1]` Bleu** | **Sel fin d'atelier** | **2,0 %** | **20 g** | **89 g** | **890 g** | **1 780 g** | Ligne isolée : renforcement ionique du réseau |
 | **`[1]` Bleu** | **Vinaigre blanc d'alcool 8°** | **0,8 %** | **8 g** | **36 g** | **360 g** | **720 g** | Tampon pH 5,1–5,3 : inhibe polyphénol oxydase (anti-grisement) |
-| **`[2]` Ambre** | **Matière grasse cuve (Opale/Beurre)** | **8,5 %** | **85 g** | **378 g** | **3 780 g** | **7 560 g** | Incorporé en cours de V1 : plastifiant et fondant de mie |
-| **TOTAL** | **SOUS-TOTAL DÉTREMPE NET** | **179,8 %** | **1 798 g** | **8 000 g pile** | **80 000 g pile** | **160 000 g pile** | **Poids net calibré à 8 000 g pile / bac Paneo** |
-| **`[3]` Vert** | **Beurre sec tourage 84 % (Plaques 2 kg)** | **25,0 % dét.** | **450 g** | **2 000 g** | **20 000 g** | **40 000 g** | 1 plaque de 2 000 g / bac (PF 34–36 °C, 12 films) |
-| **TOTAL** | **POIDS TOTAL PÂTON TOURÉ** | **224,8 %** | **2 248 g** | **10 000 g pile** | **100 000 g pile** | **200 000 g pile** | **10 000 g net de pâte prête au façonnage / bac** |
+| **`[1]` Bleu** | **Matière grasse cuve (Opale/Beurre)** | **8,5 %** | **85 g** | **378 g** | **3 780 g** | **7 560 g** | Incorporé dès le départ : plastifiant et fondant de mie |
+| **TOTAL** | **SOUS-TOTAL DÉTREMPE NET** | **180,6 %** | **1 806 g** | **8 000 g pile** | **80 000 g pile** | **160 000 g pile** | **Poids net calibré à 8 000 g pile / bac Paneo** |
+| **`[3]` Vert** | **Beurre sec tourage 84 % (Plaques 2 kg)** | **25,0 % dét.** | **452 g** | **2 000 g** | **20 000 g** | **40 000 g** | 1 plaque de 2 000 g / bac (PF 34–36 °C, 12 films) |
+| **TOTAL** | **POIDS TOTAL PÂTON TOURÉ** | **225,8 %** | **2 258 g** | **10 000 g pile** | **100 000 g pile** | **200 000 g pile** | **10 000 g net de pâte prête au façonnage / bac** |
 
 ---
 
@@ -143,5 +143,6 @@ flowchart TD
 ---
 
 ### Historique des versions
-* **Base PLF `v3.2` (2026-11-29)** : Chargement séparé cuve (levure sur dôme de farine), rampe chambre programmée, arrêt `75–80 %`, cuisson **ventilation faible 5 min**. Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.1` : [PAC_v3.1_2026-11-29/](../archives/historique_versions/PAC_v3.1_2026-11-29/).
+* **Base PLF `v3.3` (2026-12-01)** : Recalibrage **Bongard 200 kg** (`25 min V1`, tous ingrédients dès le départ margarine incluse `[1]`), **levure Or 5,0 %** (`222 g`/bac), base farine `4 430 g`/bac (`8 000 g` pile), cellule `-35 °C` `< 15 min`. Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.2` : [PLF_v3.2_2026-12-01/](../archives/historique_versions/PLF_v3.2_2026-12-01/).
+* **Base PLF `v3.2` (2026-11-29)** : Chargement séparé cuve (levure sur dôme de farine), rampe chambre programmée, arrêt `75–80 %`, cuisson **ventilation faible 5 min**. Archive `v3.1` : [PAC_v3.1_2026-11-29/](../archives/historique_versions/PAC_v3.1_2026-11-29/).
 * **Base PLF `v3.1` (2026-11-29)** : Kimo Short `3,0 %` (`134 g`/bac), `15 min V1 (margarine en V1) + 2–3 min V2 max`, base farine `4 450 g`/bac (`8 000 g` pile). Archive `v3.0` : [PLF_v3.0_2026-11-29/](../archives/historique_versions/PLF_v3.0_2026-11-29/).
