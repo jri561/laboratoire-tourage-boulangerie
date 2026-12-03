@@ -1,244 +1,156 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Script de Synchronisation Google Drive Global pour le Laboratoire de Tourage & Boulangerie.
+Script de Synchronisation Google Drive Global pour le Laboratoire de Production.
+Utilise la CLI officielle `gdrive` (connectée en OAuth2).
 
 Synchronise :
 1. Le Cahier d'Atelier complet (PDF) dans '01_A_IMPRIMER (Cahier & Affiches)'
-2. Les fiches individuelles d'atelier (PDFs) dans '02_FICHES_INDIVIDUELLES'
-3. Toutes les recettes du catalogue (Markdown) dans '03_CATALOGUE_RECETTES' (dossier Recette)
-4. L'Index Global, Index Recettes et Audits dans 'Boulangerie/Recherche'
-
-Auteur : Équipe Laboratoire & Antigravity
+2. Toutes les fiches individuelles d'atelier (PDFs 01 à 18) dans '02_FICHES_INDIVIDUELLES'
+3. Les fiches opérateurs Markdown (00 à 18) dans '04_FICHES_OPERATEURS_MD'
+4. Le catalogue Markdown dans '03_CATALOGUE_RECETTES' (option --all)
 """
 
 import argparse
 import json
-import os
-import sys
-import urllib.parse
-import urllib.request
-import uuid
+import re
+import subprocess
+import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_CREDENTIALS = Path("/home/toto/.google_workspace_mcp/credentials/lanoetheau56@gmail.com.json")
 
-# IDs Google Drive connus
+# IDs Google Drive du laboratoire
 FOLDER_RECETTE_ID = "17gF1hv2FQcARh8lEuiCVoaj-HS0dyHhH"
 FOLDER_A_IMPRIMER_ID = "1BPX3UJTUmJE9hh-uQudk1i3p2A5O_z5m"
 FOLDER_FICHES_INDIV_ID = "1GG8M8BQuF2a3m0-mIQcCJJkC8ZNbKS4K"
-FOLDER_RECHERCHE_ID = "1Gxlcude0ev17NjRAxhHInPpERbsW3MHW"
+FOLDER_CATALOGUE_ID = "1O3NfrsfFmLdELDKYAXuCxTQKbHaoA-90"
 
 
-def get_authenticated_token(creds_path: Path = DEFAULT_CREDENTIALS) -> str:
-    """Récupère et rafraîchit automatiquement le jeton OAuth Google Drive."""
-    if not creds_path.exists():
-        raise FileNotFoundError(f"Fichier de credentials introuvable : {creds_path}")
-
-    with open(creds_path, "r", encoding="utf-8") as f:
-        creds = json.load(f)
-
-    token = creds.get("token")
-    if token:
-        req = urllib.request.Request(
-            "https://www.googleapis.com/drive/v3/about?fields=user",
-            headers={"Authorization": f"Bearer {token}"}
-        )
-        try:
-            with urllib.request.urlopen(req):
-                return token
-        except urllib.error.HTTPError as e:
-            if e.code != 401:
-                raise
-
-    # Rafraîchissement du jeton expiré
-    refresh_token = creds.get("refresh_token")
-    client_id = creds.get("client_id")
-    client_secret = creds.get("client_secret")
-    token_uri = creds.get("token_uri", "https://oauth2.googleapis.com/token")
-
-    if not (refresh_token and client_id and client_secret):
-        raise ValueError("Credentials incomplets pour rafraîchir le jeton OAuth.")
-
-    data = urllib.parse.urlencode({
-        "client_id": client_id,
-        "client_secret": client_secret,
-        "refresh_token": refresh_token,
-        "grant_type": "refresh_token"
-    }).encode("utf-8")
-
-    req_refresh = urllib.request.Request(token_uri, data=data)
-    with urllib.request.urlopen(req_refresh) as resp:
-        res = json.loads(resp.read().decode("utf-8"))
-        new_token = res["access_token"]
-        creds["token"] = new_token
-        with open(creds_path, "w", encoding="utf-8") as f_out:
-            json.dump(creds, f_out, indent=2)
-        return new_token
+def run_gdrive(args: list[str], retries: int = 3) -> dict | list:
+    cmd = ["gdrive", "--json", *args]
+    last_err = None
+    for attempt in range(1, retries + 1):
+        res = subprocess.run(cmd, capture_output=True, text=True)
+        if res.returncode == 0:
+            out = res.stdout.strip()
+            if not out:
+                return {}
+            try:
+                return json.loads(out)
+            except json.JSONDecodeError:
+                for idx, ch in enumerate(out):
+                    if ch in "{[":
+                        try:
+                            return json.loads(out[idx:])
+                        except json.JSONDecodeError:
+                            pass
+                m = re.search(r'\(ID:\s*([^)]+)\)', out)
+                return {"id": m.group(1).strip() if m else "?", "raw": out}
+        last_err = (res.returncode, res.stderr.strip() or res.stdout.strip())
+        if attempt < retries:
+            time.sleep(2 * attempt)
+    raise RuntimeError(f"Échec gdrive ({' '.join(args)}): code={last_err[0]} msg={last_err[1]}")
 
 
-def drive_api(endpoint: str, method: str = "GET", data: bytes = None, headers: dict = None, token: str = "") -> dict:
-    """Appel générique à l'API Google Drive v3."""
-    if headers is None:
-        headers = {}
-    headers["Authorization"] = f"Bearer {token}"
-    url = f"https://www.googleapis.com{endpoint}" if endpoint.startswith("/") else endpoint
-    req = urllib.request.Request(url, data=data, headers=headers, method=method)
-    with urllib.request.urlopen(req) as resp:
-        content = resp.read().decode("utf-8")
-        return json.loads(content) if content else {}
+def list_folder_map(folder_id: str) -> dict[str, dict]:
+    items = run_gdrive(["readonly", "ls", folder_id, "--max", "0"])
+    if isinstance(items, dict) and "files" in items:
+        items = items["files"]
+    return {it["name"]: it for it in (items or []) if "name" in it}
 
 
-def get_or_create_subfolder(parent_id: str, folder_name: str, token: str) -> str:
-    """Trouve un sous-dossier ou le crée dans le dossier parent."""
-    query = f"name = '{folder_name}' and '{parent_id}' in parents and mimeType = 'application/vnd.google-apps.folder' and trashed = false"
-    url = f"/drive/v3/files?q={urllib.parse.quote(query)}&fields=files(id,name)"
-    res = drive_api(url, token=token)
-    files = res.get("files", [])
-    if files:
-        return files[0]["id"]
-
-    # Création du dossier
-    meta = {
-        "name": folder_name,
-        "mimeType": "application/vnd.google-apps.folder",
-        "parents": [parent_id]
-    }
-    data = json.dumps(meta).encode("utf-8")
-    created = drive_api(
-        "/drive/v3/files",
-        method="POST",
-        data=data,
-        headers={"Content-Type": "application/json; charset=UTF-8"},
-        token=token
-    )
-    print(f"  [DOSSIER CRÉÉ] '{folder_name}' -> ID: {created['id']}")
-    return created["id"]
+def get_or_create_subfolder(parent_id: str, name: str) -> str:
+    existing = list_folder_map(parent_id)
+    if name in existing and existing[name].get("mimeType") == "application/vnd.google-apps.folder":
+        return existing[name]["id"]
+    created = run_gdrive(["mutate", "mkdir", name, "--parent", parent_id])
+    fid = created.get("id") if isinstance(created, dict) else None
+    if not fid or fid == "?":
+        refreshed = list_folder_map(parent_id)
+        fid = refreshed[name]["id"]
+    print(f"  [DOSSIER CRÉÉ] {name} -> ID: {fid}")
+    return fid
 
 
-def upload_or_update_file(local_path: Path, folder_id: str, mime_type: str, token: str, remote_name: str = None) -> dict:
-    """Met à jour un fichier existant par PATCH ou en téléverse un nouveau en multipart POST."""
-    file_name = remote_name or local_path.name
-    query = f"name = '{file_name}' and '{folder_id}' in parents and trashed = false"
-    search_url = f"/drive/v3/files?q={urllib.parse.quote(query)}&fields=files(id,name,size,modifiedTime)"
-    search_res = drive_api(search_url, token=token)
-    existing_files = search_res.get("files", [])
+def is_already_synced(local_path: Path, remote_item: dict) -> bool:
+    """Vérifie si le fichier distant a déjà exactement la même taille et une date >= au fichier local."""
+    try:
+        r_size = int(remote_item.get("size", -1))
+        l_size = local_path.stat().st_size
+        if r_size != l_size:
+            return False
+        r_time_str = remote_item.get("modifiedTime", "")
+        if not r_time_str:
+            return False
+        r_dt = datetime.fromisoformat(r_time_str.replace("Z", "+00:00"))
+        l_dt = datetime.fromtimestamp(local_path.stat().st_mtime, tz=timezone.utc)
+        return r_dt >= l_dt
+    except Exception:
+        return False
 
-    file_bytes = local_path.read_bytes()
 
-    if existing_files:
-        file_id = existing_files[0]["id"]
-        # Vérification si taille identique
-        url = f"https://www.googleapis.com/upload/drive/v3/files/{file_id}?uploadType=media"
-        req = urllib.request.Request(
-            url,
-            data=file_bytes,
-            headers={
-                "Authorization": f"Bearer {token}",
-                "Content-Type": mime_type,
-                "Content-Length": str(len(file_bytes))
-            },
-            method="PATCH"
-        )
-        with urllib.request.urlopen(req) as resp:
-            res = json.loads(resp.read().decode("utf-8"))
-            print(f"  [MÀJ] {file_name} -> ID: {res['id']} ({len(file_bytes):,} octets)")
-            return res
+def upload_or_update(local_path: Path, folder_id: str, existing_map: dict[str, dict], mime_type: str, force: bool = False):
+    name = local_path.name
+    size = local_path.stat().st_size
+    if name in existing_map:
+        item = existing_map[name]
+        fid = item["id"]
+        if not force and is_already_synced(local_path, item):
+            print(f"  [OK]   {name} (déjà à jour, {size:,} octets)")
+            return
+        run_gdrive(["mutate", "update", fid, str(local_path), "--mime-type", mime_type])
+        print(f"  [MÀJ]  {name} -> ID: {fid} ({size:,} octets)")
     else:
-        # Nouveau fichier
-        boundary = f"-------{uuid.uuid4().hex}"
-        metadata = {"name": file_name, "parents": [folder_id]}
-        body = [
-            f"--{boundary}\r\n".encode("utf-8"),
-            b"Content-Type: application/json; charset=UTF-8\r\n\r\n",
-            json.dumps(metadata).encode("utf-8"),
-            b"\r\n",
-            f"--{boundary}\r\n".encode("utf-8"),
-            f"Content-Type: {mime_type}\r\n\r\n".encode("utf-8"),
-            file_bytes,
-            b"\r\n",
-            f"--{boundary}--\r\n".encode("utf-8")
-        ]
-        data = b"".join(body)
-        url = "https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart"
-        req = urllib.request.Request(
-            url,
-            data=data,
-            headers={
-                "Authorization": f"Bearer {token}",
-                "Content-Type": f"multipart/related; boundary={boundary}",
-                "Content-Length": str(len(data))
-            },
-            method="POST"
-        )
-        with urllib.request.urlopen(req) as resp:
-            res = json.loads(resp.read().decode("utf-8"))
-            print(f"  [CRÉÉ] {file_name} -> ID: {res['id']} ({len(file_bytes):,} octets)")
-            return res
+        created = run_gdrive(["mutate", "upload", str(local_path), "--parent", folder_id, "--mime-type", mime_type])
+        fid = created.get("id", "?") if isinstance(created, dict) else "?"
+        print(f"  [CRÉÉ] {name} -> ID: {fid} ({size:,} octets)")
+    time.sleep(0.3)
 
 
-def sync_all(token: str, check_only: bool = False):
-    """Exécute la synchronisation complète de tous les pôles du laboratoire."""
-    print("=== DÉMARRAGE SYNCHRONISATION GOOGLE DRIVE ===")
+def sync_all(include_catalogue: bool = False, force: bool = False):
+    print("=== SYNCHRONISATION GOOGLE DRIVE (CLI gdrive) ===")
 
-    # 1. Pôle Cahier Complet dans 01_A_IMPRIMER
-    print("\n1. Pôle A Imprimer (Cahier Complet)...")
+    # 1. Cahier Complet dans 01_A_IMPRIMER
+    print("\n1. Cahier Complet (01_A_IMPRIMER)...")
     cahier_pdf = REPO_ROOT / "exports_pdf" / "Cahier_Recettes_Complet_Labo.pdf"
-    if not cahier_pdf.exists():
-        cahier_pdf = REPO_ROOT / "exports_pdf" / "cahier_atelier_equipe.pdf"
     if cahier_pdf.exists():
-        upload_or_update_file(cahier_pdf, FOLDER_A_IMPRIMER_ID, "application/pdf", token, remote_name="Cahier_Recettes_Complet_Labo.pdf")
+        aimprimer_map = list_folder_map(FOLDER_A_IMPRIMER_ID)
+        upload_or_update(cahier_pdf, FOLDER_A_IMPRIMER_ID, aimprimer_map, "application/pdf", force=force)
 
-    # 2. Pôle Fiches Individuelles dans 02_FICHES_INDIVIDUELLES (toutes les fiches PDF à jour)
-    print("\n2. Pôle Fiches Individuelles d'Atelier (PDFs)...")
+    # 2. Toutes les fiches PDF individuelles (01 à 18 + 01_02)
+    print("\n2. Fiches Individuelles PDF (02_FICHES_INDIVIDUELLES)...")
+    indiv_map = list_folder_map(FOLDER_FICHES_INDIV_ID)
     exports_dir = REPO_ROOT / "exports_pdf"
-    indiv_pdfs = sorted(
-        p for p in exports_dir.glob("*.pdf")
-        if p.name != "Cahier_Recettes_Complet_Labo.pdf"
-    )
+    indiv_pdfs = sorted(p for p in exports_dir.glob("*.pdf") if p.name != "Cahier_Recettes_Complet_Labo.pdf")
     for p in indiv_pdfs:
-        upload_or_update_file(p, FOLDER_FICHES_INDIV_ID, "application/pdf", token, remote_name=p.name)
+        upload_or_update(p, FOLDER_FICHES_INDIV_ID, indiv_map, "application/pdf", force=force)
 
-    # 2b. Fiches opérateurs Markdown (référentiel texte à jour)
-    print("\n2b. Fiches Opérateurs Markdown (01 à 18)...")
-    folder_ops_id = get_or_create_subfolder(FOLDER_RECETTE_ID, "04_FICHES_OPERATEURS_MD", token)
+    # 3. Fiches Opérateurs Markdown (00 à 18)
+    print("\n3. Fiches Opérateurs Markdown (04_FICHES_OPERATEURS_MD)...")
+    ops_folder_id = get_or_create_subfolder(FOLDER_RECETTE_ID, "04_FICHES_OPERATEURS_MD")
+    ops_map = list_folder_map(ops_folder_id)
     ops_dir = REPO_ROOT / "recettes" / "fiches_atelier_operateurs"
-    for md_file in sorted(ops_dir.glob("*.md")):
-        upload_or_update_file(md_file, folder_ops_id, "text/markdown; charset=utf-8", token)
+    for md in sorted(ops_dir.glob("*.md")):
+        upload_or_update(md, ops_folder_id, ops_map, "text/markdown", force=force)
 
-    # 3. Pôle Catalogue Markdown dans 03_CATALOGUE_RECETTES
-    print("\n3. Pôle Catalogue Recettes Markdown (Consultation mobile / plein texte)...")
-    folder_cat_id = get_or_create_subfolder(FOLDER_RECETTE_ID, "03_CATALOGUE_RECETTES", token)
-    catalogue_dir = REPO_ROOT / "recettes" / "catalogue"
-    md_files = sorted(list(catalogue_dir.glob("*.md")))
-    for md_file in md_files:
-        upload_or_update_file(md_file, folder_cat_id, "text/markdown; charset=utf-8", token)
-
-    # 4. Pôle Recherche et Audits dans Boulangerie/Recherche
-    print("\n4. Pôle Recherche, Index et Audits...")
-    docs_to_sync = [
-        REPO_ROOT / "INDEX_RECETTES.md",
-        REPO_ROOT / "docs" / "INDEX_GLOBAL_SOURCES_ET_RECHERCHE.md",
-        REPO_ROOT / "docs" / "AUDIT_COMPARATIF_POLE_1_PLF_TOURAGE.md",
-        REPO_ROOT / "docs" / "AUDIT_ET_BLINDAGE_POLE_2_VIENNOISERIE_BRIOCHES.md",
-        REPO_ROOT / "docs" / "fiche-controle-qualite-atelier.md",
-    ]
-    for doc in docs_to_sync:
-        if doc.exists():
-            upload_or_update_file(doc, FOLDER_RECHERCHE_ID, "text/markdown; charset=utf-8", token)
+    # 4. Optionnel : Catalogue R&D Markdown
+    if include_catalogue:
+        print("\n4. Catalogue Markdown (03_CATALOGUE_RECETTES)...")
+        cat_map = list_folder_map(FOLDER_CATALOGUE_ID)
+        for md in sorted((REPO_ROOT / "recettes" / "catalogue").glob("*.md")):
+            upload_or_update(md, FOLDER_CATALOGUE_ID, cat_map, "text/markdown", force=force)
 
     print("\n=== SYNCHRONISATION GOOGLE DRIVE TERMINÉE AVEC SUCCÈS ===")
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Synchronisation Google Drive Globale du Laboratoire")
-    parser.add_argument("--check", action="store_true", help="Vérifier le statut sans mettre à jour")
-    parser.add_argument("--credentials", type=Path, default=DEFAULT_CREDENTIALS, help="Chemin du fichier credentials OAuth")
+    parser = argparse.ArgumentParser(description="Synchronisation Google Drive du Laboratoire")
+    parser.add_argument("--all", action="store_true", help="Inclure aussi 03_CATALOGUE_RECETTES")
+    parser.add_argument("--force", action="store_true", help="Forcer la ré-écriture même si taille/date identiques")
     args = parser.parse_args()
-
-    token = get_authenticated_token(args.credentials)
-    sync_all(token, check_only=args.check)
+    sync_all(include_catalogue=args.all, force=args.force)
 
 
 if __name__ == "__main__":
