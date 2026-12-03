@@ -1,42 +1,41 @@
-# 14 — CRÊPES DE FROMENT SUR CARROUSEL GIROCRÊPES
-**Code :** `C-CRP-01` | **Tambour :** `215 °C ± 3 °C` | **Temps de passage :** `16 à 18 s` | **Repos :** `0 min`
+# 14 — CRÊPES DE FROMENT (GIROCRÊPES · PAR 6)
+**Tambour :** `215 °C ± 3 °C` | **Passage :** `16 à 18 s` | **Repos :** `0 min` (usage direct)
 
 ---
 
 ## PAGE GAUCHE — POSTE DE PESÉE (EN GRAMMES)
 
 ### Repères Flash Poste de Pesée
-| Paramètre | Consigne Atelier | Précision |
+| Paramètre | Consigne | Précision |
 | :--- | :--- | :--- |
-| **Farine Atelier** | **Farine T65 conventionnelle BM** | Pesée biphasique anti-grumeaux |
-| **Outil & Filtration** | **Fouet batteur 40L–80L** + **Chinois étamine inox (`0,5 mm`)** | Filtration obligatoire avant trémie |
-| **Temps de Repos** | **0 minute (Usage direct immédiat)** | Évite la sédimentation en trémie |
+| **Outil Batteur** | **Fouet 40L–80L** | 10 min V. max (zéro grumeau, sans chinois) |
+| **Repos** | **0 minute (Direct)** | Évite que la pâte tombe au fond |
+| **Paquets** | **Par 6 crêpes** | Sous gaz protecteur · DLC `21 jours` à `+4 °C` |
 
-### Pesées de l'Appareil Crêpes Froment (`C-CRP-01`)
-| Phase | Ingrédient d'Atelier | 12 Paquets (2 kg) | 25 Paquets (4 kg) | 50 Paquets (8 kg) | 75 Paquets (12 kg) | 100 Paquets (16 kg) |
+### Pesées Crêpes Froment (Paquets de 6 crêpes)
+| Phase | Ingrédient | 12 Paq. de 6 (2 kg) | 25 Paq. de 6 (4 kg) | 50 Paq. de 6 (8 kg) | 75 Paq. de 6 (12 kg) | 100 Paq. de 6 (16 kg) |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| **`1`** | **Eau (1ʳᵉ partie)** | **1 650 g** | **3 300 g** | **6 600 g** | **9 900 g** | **13 200 g** |
-| **`1`** | **Œufs entiers liquides** | **1 300 g** | **2 600 g** | **5 200 g** | **7 800 g** | **10 400 g** |
-| **`1`** | **Sucre semoule** | **600 g** | **1 200 g** | **2 400 g** | **3 600 g** | **4 800 g** |
-| **`1`** | **Poudre de lait entier 26 %** | **300 g** | **600 g** | **1 200 g** | **1 800 g** | **2 400 g** |
-| **`1`** | **Sel fin** | **30 g** | **60 g** | **120 g** | **180 g** | **240 g** |
-| **`1`** | **Farine T65 conventionnelle BM** | **2 000 g** | **4 000 g** | **8 000 g** | **12 000 g** | **16 000 g** |
+| `Phase 1 • Pâte mère (Fouet — V. max 10 min)` | **Eau (1ʳᵉ partie)** | **1 650 g** | **3 300 g** | **6 600 g** | **9 900 g** | **13 200 g** |
+| `Phase 1 • Pâte mère (Fouet — V. max 10 min)` | **Œufs entiers liquides** | **1 300 g** | **2 600 g** | **5 200 g** | **7 800 g** | **10 400 g** |
+| `Phase 1 • Pâte mère (Fouet — V. max 10 min)` | **Sucre semoule** | **600 g** | **1 200 g** | **2 400 g** | **3 600 g** | **4 800 g** |
+| `Phase 1 • Pâte mère (Fouet — V. max 10 min)` | **Poudre de lait entier 26 %** | **300 g** | **600 g** | **1 200 g** | **1 800 g** | **2 400 g** |
+| `Phase 1 • Pâte mère (Fouet — V. max 10 min)` | **Sel fin** | **30 g** | **60 g** | **120 g** | **180 g** | **240 g** |
+| `Phase 1 • Pâte mère (Fouet — V. max 10 min)` | **Farine T65 BM** | **2 000 g** | **4 000 g** | **8 000 g** | **12 000 g** | **16 000 g** |
 | *S-TOT* | *SOUS-TOTAL PHASE 1 (PÂTE MÈRE)* | *5 880 g* | *11 760 g* | *23 520 g* | *35 280 g* | *47 040 g* |
-| **`2`** | **Eau (2ᵉ partie — allongement)** | **1 050 g** | **2 100 g** | **4 200 g** | **6 300 g** | **8 400 g** |
-| **`2`** | **Huile de colza raffinée** | **210 g** | **420 g** | **840 g** | **1 260 g** | **1 680 g** |
-| **TOTAL** | **MASSE TOTALE APPAREIL** | **7 140 g** | **14 280 g** | **28 560 g** | **42 840 g** | **57 120 g** |
+| `Phase 2 • Allongement (Fouet — V1 5 min)` | **Eau (2ᵉ partie — allongement)** | **950 g** | **1 900 g** | **3 800 g** | **5 700 g** | **7 600 g** |
+| `Phase 2 • Allongement (Fouet — V1 5 min)` | **Huile de colza raffinée** | **210 g** | **420 g** | **840 g** | **1 260 g** | **1 680 g** |
+| **TOTAL** | **MASSE TOTALE APPAREIL** | **7 040 g** | **14 080 g** | **28 160 g** | **42 240 g** | **56 320 g** |
 
 <!-- PAGE_BREAK -->
 
-## PAGE DROITE — CONDUITE BATTEUR & TAMBOUR GIROCRÊPES
+## PAGE DROITE — BATTEUR & CARROUSEL GIROCRÊPES
 
-### 1. Préparation en 2 fois au batteur (fouet)
-1. **Phase 1 — Pâte mère épaisse (Anti-grumeaux) :** Dans la cuve munie du **fouet**, verser dans l'ordre : Eau 1, œufs, sucre, poudre de lait, sel et Farine T65 BM. Tourner **1 min en V1** puis **2 min 30 s en V2** jusqu'à pâte épaisse et lisse.
-2. **Phase 2 — Allongement :** Revenir en **V1**, verser en filet l'Eau 2 puis l'huile de colza. Passer **1 min en V2** pour bien lisser.
-3. **Filtration obligatoire :** Passer l'appareil à la **passoire fine (chinois)** avant remplissage de la trémie (protège la rampe et la lame de raclage).
+### 1. Préparation en 2 Temps au Batteur (Fouet)
+1. **Phase 1 — Pâte mère (`10 min V. max`) :** Au **fouet**, verser dans l'ordre : Eau 1, œufs, sucre, poudre de lait, sel et Farine T65 BM. Tourner **10 min en vitesse maximum** jusqu'à pâte bien lisse (pas besoin de chinois).
+2. **Phase 2 — Allongement (`5 min V1`) :** Repasser en **V1**, ajouter l'Eau 2 puis l'huile de colza et mélanger **5 min en V1**. Charger directement la trémie.
 
-### 2. Conduite Tambour Rotatif & Conditionnement
-- **Température tambour :** **`215 °C` régulée** (`± 3 °C`).
+### 2. Conduite Tambour & Conditionnement
+- **Température tambour :** **`215 °C`** (`± 3 °C`).
 - **Temps de passage :** **`16 secondes`** (`16 à 18 s` max).
-- **En cours de production :** Utilisation **immédiate sans repos**. Si arrêt machine `> 10 min`, brasser la pâte en trémie au fouet manuel.
-- **Pliage & DLC :** Plier en demi-lune puis triangle, refroidir sous flux d'air filtré, ensacher sous gaz protecteur — DLC `21 jours` à `+4 °C`.
+- **En cours de production :** usage immédiat sans repos. Si arrêt machine `> 10 min`, brasser la pâte en trémie au fouet manuel.
+- **Pliage & Paquets :** plier en demi-lune puis triangle, refroidir sous flux d'air filtré, **ensacher par 6 crêpes** sous gaz protecteur — DLC `21 jours` à `+4 °C`.

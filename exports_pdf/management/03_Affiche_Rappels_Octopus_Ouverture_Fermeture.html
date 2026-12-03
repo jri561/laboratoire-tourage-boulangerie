@@ -1,0 +1,294 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Rappels Traçabilité &amp; Températures Octopus</title><style>
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #0f172a;
+  font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  padding: 11mm 12mm 10mm 12mm;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ffffff;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0f172a;
+  color: #ffffff;
+  padding: 4mm 5.5mm;
+  border-radius: 5px;
+  gap: 5mm;
+}
+
+.topbar-title {
+  font-size: 16pt;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  line-height: 1.15;
+}
+
+.topbar-sub {
+  font-size: 9pt;
+  color: #cbd5e1;
+  margin-top: 1mm;
+  font-weight: 500;
+}
+
+.topbar-badge {
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 8.5pt;
+  font-weight: 700;
+  padding: 1.8mm 3.5mm;
+  border-radius: 4px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #cbd5e1;
+  padding-top: 2.2mm;
+  font-size: 7.8pt;
+  color: #475569;
+  font-weight: 600;
+}
+
+
+    .octo-wrap {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin: 4.5mm 0 3.5mm 0;
+      gap: 4.2mm;
+    }
+
+    .octo-banner {
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 5px;
+      padding: 3mm 4mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4mm;
+    }
+
+    .octo-banner-text {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.35;
+    }
+
+    .team-row {
+      display: flex;
+      gap: 2mm;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .team-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.5mm;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 999px;
+      padding: 1mm 2.6mm;
+      font-size: 8.3pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .dot {
+      width: 2.3mm;
+      height: 2.3mm;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .octo-card {
+      border: 1.5px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 4.2mm 5mm;
+      background: #ffffff;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .octo-head {
+      display: flex;
+      align-items: center;
+      gap: 3.5mm;
+      margin-bottom: 3mm;
+      padding-bottom: 2.2mm;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .octo-step {
+      width: 9mm;
+      height: 9mm;
+      border-radius: 5px;
+      color: #ffffff;
+      font-size: 13pt;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .octo-titles {
+      flex: 1;
+    }
+
+    .octo-title {
+      font-size: 13pt;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.15;
+    }
+
+    .octo-sub {
+      font-size: 9.2pt;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-top: 0.6mm;
+    }
+
+    .octo-tag {
+      font-size: 7.8pt;
+      font-weight: 800;
+      border: 1.5px solid;
+      border-radius: 4px;
+      padding: 1mm 2.5mm;
+      white-space: nowrap;
+    }
+
+    .octo-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2.2mm;
+    }
+
+    .octo-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 2.5mm;
+      font-size: 10.2pt;
+      line-height: 1.38;
+      font-weight: 600;
+      color: #1e293b;
+    }
+
+    .chk {
+      font-size: 12pt;
+      line-height: 1.1;
+      color: #475569;
+      flex-shrink: 0;
+    }
+    </style></head><body>
+    <div class="page">
+      <div class="topbar">
+        <div>
+          <div class="topbar-title">RAPPELS TRAÇABILITÉ & TEMPÉRATURES</div>
+          <div class="topbar-sub">Laboratoire Tourage &amp; Boulangerie • Fiche réflexe équipe — Application Octopus HACCP</div>
+        </div>
+        <div class="topbar-badge">AFFICHE MURALE</div>
+      </div>
+
+      <div class="octo-wrap">
+        <div class="octo-banner">
+          <div class="octo-banner-text">
+            Le <strong>1er arrivé (poste du four à 04h00)</strong> fait les relevés d'ouverture,
+            le <strong>dernier parti</strong> fait les relevés et la clôture de fin de journée sur <strong>Octopus</strong>.
+          </div>
+          <div class="team-row"><span class="team-chip" style="border-color:#0f172a;"><span class="dot" style="background:#0f172a;"></span>Théau</span><span class="team-chip" style="border-color:#2563eb;"><span class="dot" style="background:#2563eb;"></span>Pascal</span><span class="team-chip" style="border-color:#0f766e;"><span class="dot" style="background:#0f766e;"></span>Lucas</span><span class="team-chip" style="border-color:#b45309;"><span class="dot" style="background:#b45309;"></span>Adrien</span></div>
+        </div>
+
+        
+            <div class="octo-card" style="border-left: 6px solid #2563eb;">
+              <div class="octo-head">
+                <div class="octo-step" style="background:#2563eb;">1</div>
+                <div class="octo-titles">
+                  <div class="octo-title">OUVERTURE LABO</div>
+                  <div class="octo-sub" style="color:#2563eb;">PREMIER ARRIVÉ</div>
+                </div>
+                <div class="octo-tag" style="border-color:#2563eb;color:#2563eb;">APPLICATION OCTOPUS</div>
+              </div>
+              <ul class="octo-list">
+                <li><span class="chk">☐</span><span>Ouvrir l&#x27;application Octopus HACCP dès l&#x27;arrivée au laboratoire.</span></li><li><span class="chk">☐</span><span>Effectuer tous les relevés de températures dès 04h00 (poste du four / 1er arrivé) : chambres froides positives (+0/+2 °C), négatives (-18 °C) et cellule flash.</span></li><li><span class="chk">☐</span><span>Vérifier l&#x27;absence d&#x27;alerte ou de dérive de température avant de démarrer la production.</span></li><li><span class="chk">☐</span><span>En cas d&#x27;anomalie thermique : noter l&#x27;action corrective dans Octopus et prévenir l&#x27;équipe.</span></li>
+              </ul>
+            </div>
+            
+            <div class="octo-card" style="border-left: 6px solid #0f766e;">
+              <div class="octo-head">
+                <div class="octo-step" style="background:#0f766e;">2</div>
+                <div class="octo-titles">
+                  <div class="octo-title">EN PRODUCTION</div>
+                  <div class="octo-sub" style="color:#0f766e;">TOUTE L&#x27;ÉQUIPE</div>
+                </div>
+                <div class="octo-tag" style="border-color:#0f766e;color:#0f766e;">APPLICATION OCTOPUS</div>
+              </div>
+              <ul class="octo-list">
+                <li><span class="chk">☐</span><span>Saisir la traçabilité sur Octopus à chaque ouverture de lot ou matière première (beurre, farine, œufs, crèmes, garnitures).</span></li><li><span class="chk">☐</span><span>Scanner ou photographier les étiquettes fournisseurs au fil de l&#x27;eau (ne pas attendre la fin de journée).</span></li><li><span class="chk">☐</span><span>Renseigner les DLC secondaires et l&#x27;étiquetage de chaque préparation ou bac stocké.</span></li><li><span class="chk">☐</span><span>Valider les tâches planifiées du jour dans Octopus dès qu&#x27;elles sont réalisées.</span></li>
+              </ul>
+            </div>
+            
+            <div class="octo-card" style="border-left: 6px solid #b45309;">
+              <div class="octo-head">
+                <div class="octo-step" style="background:#b45309;">3</div>
+                <div class="octo-titles">
+                  <div class="octo-title">FERMETURE LABO</div>
+                  <div class="octo-sub" style="color:#b45309;">DERNIER PARTI</div>
+                </div>
+                <div class="octo-tag" style="border-color:#b45309;color:#b45309;">APPLICATION OCTOPUS</div>
+              </div>
+              <ul class="octo-list">
+                <li><span class="chk">☐</span><span>Effectuer les relevés de températures en partant sur Octopus avant de quitter le labo.</span></li><li><span class="chk">☐</span><span>Contrôler que toutes les saisies de traçabilité et tâches du jour sont bien clôturées dans Octopus.</span></li><li><span class="chk">☐</span><span>Valider les opérations du Plan de Nettoyage réalisées dans la journée sur Octopus.</span></li><li><span class="chk">☐</span><span>Vérifier la fermeture des portes des chambres froides, l&#x27;arrêt des machines et l&#x27;évacuation des déchets.</span></li>
+              </ul>
+            </div>
+            
+      </div>
+
+      <div class="footer">
+        <span>Toute la traçabilité (lots, DLC, températures, PND) est enregistrée dans Octopus HACCP</span>
+        <span>Affiche Atelier • Format A4 Portrait</span>
+      </div>
+    </div>
+    </body></html>

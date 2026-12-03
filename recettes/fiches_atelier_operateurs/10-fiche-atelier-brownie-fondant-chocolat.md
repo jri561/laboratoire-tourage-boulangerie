@@ -1,53 +1,45 @@
-# 10 — BROWNIE FONDANT CHOCOLAT, TRIMOLINE & CERNEAUX DE NOIX
-**Code :** `B-BRW-01` | **Cadre inox :** `56 × 36 cm` (`3 000 g` net/cadre) | **Découpe :** `35 carrés` (`8,0 × 7,2 cm` — `85 g` nature / `97 g` noix)
+# 10 — BROWNIE FONDANT CHOCOLAT & NOIX
+**Cadre inox :** `56 × 36 cm` (`3 000 g` / cadre) | **Découpe :** `35 carrés` (`8,0 × 7,2 cm` — `85 g` nature / `97 g` noix)
 
 ---
 
 ## PAGE GAUCHE — POSTE DE PESÉE (EN GRAMMES)
 
-### Repères Flash Poste de Pesée
-| Paramètre | Consigne Atelier | Précision |
-| :--- | :--- | :--- |
-| **Farine Atelier** | **Farine T65 conventionnelle BM** | Mélange court 45–60 s en V1 |
-| **Trimoline & Trablit** | **50 g Trimoline** + **5 g Trablit** / cadre | Fondant longue durée & signature cacao |
-| **Masse Coulée / Cadre** | **3 000 g net** (`56 × 36 cm` sur Silpat) | Épaisseur `20–22 mm` |
-
-### Pesées du Brownie (Base Cadres `56 × 36 cm`)
-| Phase | Ingrédient d'Atelier | 1 Cadre (35 pcs) | 5 Cadres (175 pcs) | 10 Cadres (350 pcs) | 15 Cadres (525 pcs) |
+### Pesées par Cadre `56 × 36 cm` (35 parts / cadre)
+| Phase | Ingrédient | 1 Cadre (35 pcs) | 5 Cadres (175 pcs) | 10 Cadres (350 pcs) | 15 Cadres (525 pcs) |
 | :---: | :--- | :---: | :---: | :---: | :---: |
-| **`[1]`** | **Chocolat noir 55 % de couverture** | **600 g** | **3 000 g** | **6 000 g** | **9 000 g** |
-| **`[1]`** | **Huile de colza raffinée** | **600 g** | **3 000 g** | **6 000 g** | **9 000 g** |
-| **`[2]`** | **Œufs entiers liquides** | **660 g** | **3 300 g** | **6 600 g** | **9 900 g** |
-| **`[2]`** | **Extrait de café pur Trablit** | **5 g** | **25 g** | **50 g** | **75 g** |
-| **`[2]`** | **Sucre cristal semoule** | **750 g** | **3 750 g** | **7 500 g** | **11 250 g** |
-| **`[2]`** | **Trimoline** | **50 g** | **250 g** | **500 g** | **750 g** |
-| **`[3]`** | **Farine T65 conventionnelle BM** | **235 g** | **1 175 g** | **2 350 g** | **3 525 g** |
-| **`[3]`** | **Cacao pur 100 % en poudre** | **90 g** | **450 g** | **900 g** | **1 350 g** |
-| **`[3]`** | **Sel fin** | **5 g** | **25 g** | **50 g** | **75 g** |
-| **`[3]`** | **Levure chimique** | **5 g** | **25 g** | **50 g** | **75 g** |
+| `1 • Chocolat & huile (fondus ensemble)` | **Chocolat noir 55 % de couverture** | **600 g** | **3 000 g** | **6 000 g** | **9 000 g** |
+| `1 • Chocolat & huile (fondus ensemble)` | **Huile de colza raffinée** | **600 g** | **3 000 g** | **6 000 g** | **9 000 g** |
+| `2 • Appareil en cuve (Feuille V1)` | **Œufs entiers liquides** | **660 g** | **3 300 g** | **6 600 g** | **9 900 g** |
+| `2 • Appareil en cuve (Feuille V1)` | **Extrait de café Trablit** | **5 g** | **25 g** | **50 g** | **75 g** |
+| `2 • Appareil en cuve (Feuille V1)` | **Sucre cristal semoule** | **750 g** | **3 750 g** | **7 500 g** | **11 250 g** |
+| `2 • Appareil en cuve (Feuille V1)` | **Trimoline** | **50 g** | **250 g** | **500 g** | **750 g** |
+| `2 • Appareil en cuve (Feuille V1)` | **Farine T65 BM** | **235 g** | **1 175 g** | **2 350 g** | **3 525 g** |
+| `2 • Appareil en cuve (Feuille V1)` | **Cacao pur 100 % en poudre** | **90 g** | **450 g** | **900 g** | **1 350 g** |
+| `2 • Appareil en cuve (Feuille V1)` | **Sel fin** | **5 g** | **25 g** | **50 g** | **75 g** |
+| `2 • Appareil en cuve (Feuille V1)` | **Levure chimique** | **5 g** | **25 g** | **50 g** | **75 g** |
 | **SOUS-TOTAL** | **BROWNIE NATURE COULÉ** | **3 000 g** | **15 000 g** | **30 000 g** | **45 000 g** |
-| **`[4]` Option** | **Cerneaux de noix brisures** | **+ 400 g** | **+ 2 000 g** | **+ 4 000 g** | **+ 6 000 g** |
-| **TOTAL NOIX** | **VERSION AVEC CERNEAUX DE NOIX** | **3 400 g** | **17 000 g** | **34 000 g** | **51 000 g** |
+| `Option • Décor dessus avant four` | **Cerneaux de noix brisures** *(torréfiés)* | **+ 400 g** | **+ 2 000 g** | **+ 4 000 g** | **+ 6 000 g** |
+| **TOTAL NOIX** | **VERSION AVEC NOIX** | **3 400 g** | **17 000 g** | **34 000 g** | **51 000 g** |
 
 <!-- PAGE_BREAK -->
 
-## PAGE DROITE — CONDUITE, CUISSON OURAS FERMÉS & DÉCOUPE 35 PARTS
+## PAGE DROITE — FABRICATION, CUISSON & DÉCOUPE (35 PARTS)
 
-### 1. Fabrication & Coulage en Cadres (`56 × 36 cm`)
-1. **Mélange Chocolat-Huile (`[1]`) :** Fondre le chocolat à **45–50 °C**, verser l'huile de colza à température ambiante et fouetter vivement jusqu'à obtenir un mélange lisse et tiède (`~35 °C`).
-2. **Mélange sans Mousser (`[2]`) :** Mettre œufs, sucre semoule, **Trimoline** et **Trablit** dans la cuve avec la **feuille**. Tourner **1 à 2 min en V1** (**ne jamais fouetter ni blanchir**).
-3. **Poudres (`[3]`) :** Verser le mélange chocolat/huile, puis les poudres tamisées (Farine T65 BM, cacao, sel, levure chimique). Tourner **45 s à 1 min en V1** seulement.
-4. **Coulage :** Poser le cadre inox `56 × 36 cm` sur plaque `60×40` + Silpat, couler **3 000 g net** et lisser à la spatule (`20–22 mm`). Pour la version Noix, parsemer **`400 g` de cerneaux de noix brisures** (torréfiés `10 min à 150 °C` et refroidis) et enfoncer très légèrement.
+### 1. Fabrication & Coulage
+1. **Chocolat & huile (`45–50 °C`) :** Fondre le chocolat à **45–50 °C**, ajouter l'huile de colza et mélanger au fouet jusqu'à obtenir un mélange lisse et tiède (~35 °C).
+2. **Œufs & sucres (`Feuille V1`) :** Mettre œufs, sucre, **Trimoline** et **Trablit** dans la cuve avec la **feuille**. Mélanger **quelques minutes en V1** (**sans mousser ni blanchir**).
+3. **Chocolat & poudres (`Feuille V1`) :** Verser le mélange chocolat/huile, puis les poudres tamisées (Farine T65 BM, cacao, sel, levure chimique). Mélanger en **V1** jusqu'à pâte lisse.
+4. **Coulage en cadre (`3 000 g / cadre`) :** Poser le cadre `56 × 36 cm` sur plaque `60×40` + Silpat, couler **3 000 g** et lisser (20–22 mm). Pour la version Noix, parsemer **`400 g` de noix par cadre** (torréfiées 10 min à 150 °C et refroidies) et appuyer légèrement.
 
 ### 2. Cuisson Douce (Ouras Fermés)
-- **Préchauffage four ventilé :** `170 °C` → **Consigne : `160 °C` régulé**.
-- **Durée :** **`22 à 25 minutes`**.
-- **Ouras :** **RIGOREUSEMENT FERMÉS** pendant toute la cuisson (cœur légèrement tremblotant sous le doigt à la sortie).
+- **Four ventilé :** préchauffage `170 °C` → cuisson **`160 °C`** pendant **`22 à 25 minutes`**.
+- **Ouras :** **STRICTEMENT FERMÉS** toute la cuisson (le cœur reste légèrement souple à la sortie).
 
-### 3. Décadrage, Refroidissement & Découpe Sans Chutes (`35 Carrés`)
-1. **Décadrage :** Laisser reposer **10 min** sortie four, passer un couteau fin sur les parois intérieures et lever le cadre.
-2. **Refroidissement obligatoire :** Passer **`1 h` min (idéal `2 h`) à `+4 °C`** avant découpe.
-3. **Grille de découpe (lame chaude essuyée) :**
-   - Longueur (`56 cm`) : **6 traits** espacés de `8,0 cm` (= 7 bandes).
-   - Largeur (`36 cm`) : **4 traits** espacés de `7,2 cm` (= 5 bandes).
-   - **Résultat :** **35 carrés de `8,0 × 7,2 cm`** (`85 g` nature / `97 g` noix), zéro chute.
+### 3. Décadrage, Découpe & Stockage
+1. **Décadrage (`10 min`) :** Attendre **10 min** sortie four, passer un couteau fin le long du cadre et le lever.
+2. **Refroidissement (`1–2 h · +4 °C`) :** Mettre au frais **`1 h` min (idéal `2 h`) à `+4 °C`** avant de couper.
+3. **Découpe sans chutes (`35 carrés`) :** À la lame chaude essuyée :
+   - **Longueur (`56 cm`) :** 6 traits tous les `8,0 cm` (7 bandes).
+   - **Largeur (`36 cm`) :** 4 traits tous les `7,2 cm` (5 bandes) → **35 carrés de `8,0 × 7,2 cm`**.
+4. **Conditionnement (`-18 °C`) :** Ranger les parts en caisse et stocker à **`-18 °C`**.

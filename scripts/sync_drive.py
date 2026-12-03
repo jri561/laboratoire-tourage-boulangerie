@@ -190,24 +190,22 @@ def sync_all(token: str, check_only: bool = False):
     if cahier_pdf.exists():
         upload_or_update_file(cahier_pdf, FOLDER_A_IMPRIMER_ID, "application/pdf", token, remote_name="Cahier_Recettes_Complet_Labo.pdf")
 
-    # 2. Pôle Fiches Individuelles dans 02_FICHES_INDIVIDUELLES
+    # 2. Pôle Fiches Individuelles dans 02_FICHES_INDIVIDUELLES (toutes les fiches PDF à jour)
     print("\n2. Pôle Fiches Individuelles d'Atelier (PDFs)...")
     exports_dir = REPO_ROOT / "exports_pdf"
-    fiches_sync = [
-        ("06_PLF_Pret_A_Cuire_PAC.pdf", "06_PLF_Pret_A_Cuire_PAC.pdf"),
-        ("03_Kouign_Amann_Cru_Surgele.pdf", "03_Kouign_Amann_Cru_Surgele.pdf"),
-        ("04_Viennoise_Nature_Chocolat_PAC.pdf", "04_Viennoise_Nature_Chocolat_PAC.pdf"),
-        ("05_Feuilletage_Inverse.pdf", "05_Feuilletage_Inverse.pdf"),
-        ("06_Brioche_Fine_Nanterre.pdf", "06_Brioche_Fine_Nanterre.pdf"),
-        ("15_Brioches_Individuelles_Sucre_PAC.pdf", "15_Brioches_Individuelles_Sucre_PAC.pdf"),
-        ("09_fiche_atelier_galettes_rois_epiphanie.pdf", "09_Galettes_Rois_Epiphanie.pdf"),
-        ("10_Frangipane_Galette_Rois.pdf", "10_Frangipane_Gateau_Nantais.pdf"),
-        ("16_Registre_General_Cuissons_Atelier.pdf", "16_Registre_General_Cuissons_Atelier.pdf"),
-    ]
-    for local_name, remote_name in fiches_sync:
-        p = exports_dir / local_name
-        if p.exists():
-            upload_or_update_file(p, FOLDER_FICHES_INDIV_ID, "application/pdf", token, remote_name=remote_name)
+    indiv_pdfs = sorted(
+        p for p in exports_dir.glob("*.pdf")
+        if p.name != "Cahier_Recettes_Complet_Labo.pdf"
+    )
+    for p in indiv_pdfs:
+        upload_or_update_file(p, FOLDER_FICHES_INDIV_ID, "application/pdf", token, remote_name=p.name)
+
+    # 2b. Fiches opérateurs Markdown (référentiel texte à jour)
+    print("\n2b. Fiches Opérateurs Markdown (01 à 18)...")
+    folder_ops_id = get_or_create_subfolder(FOLDER_RECETTE_ID, "04_FICHES_OPERATEURS_MD", token)
+    ops_dir = REPO_ROOT / "recettes" / "fiches_atelier_operateurs"
+    for md_file in sorted(ops_dir.glob("*.md")):
+        upload_or_update_file(md_file, folder_ops_id, "text/markdown; charset=utf-8", token)
 
     # 3. Pôle Catalogue Markdown dans 03_CATALOGUE_RECETTES
     print("\n3. Pôle Catalogue Recettes Markdown (Consultation mobile / plein texte)...")

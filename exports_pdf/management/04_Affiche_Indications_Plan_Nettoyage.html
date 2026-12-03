@@ -1,0 +1,357 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Plan de Nettoyage et Désinfection</title><style>
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #0f172a;
+  font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  padding: 11mm 12mm 10mm 12mm;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ffffff;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0f172a;
+  color: #ffffff;
+  padding: 4mm 5.5mm;
+  border-radius: 5px;
+  gap: 5mm;
+}
+
+.topbar-title {
+  font-size: 16pt;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  line-height: 1.15;
+}
+
+.topbar-sub {
+  font-size: 9pt;
+  color: #cbd5e1;
+  margin-top: 1mm;
+  font-weight: 500;
+}
+
+.topbar-badge {
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 8.5pt;
+  font-weight: 700;
+  padding: 1.8mm 3.5mm;
+  border-radius: 4px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #cbd5e1;
+  padding-top: 2.2mm;
+  font-size: 7.8pt;
+  color: #475569;
+  font-weight: 600;
+}
+
+
+    .pnd-wrap {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      margin: 3.5mm 0 2.5mm 0;
+      gap: 3mm;
+    }
+
+    .steps-bar {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1.8mm;
+    }
+
+    .step-pill {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-top: 3px solid #0f172a;
+      border-radius: 4px;
+      padding: 1.6mm 1.8mm;
+      font-size: 7.4pt;
+      font-weight: 800;
+      color: #0f172a;
+      text-align: center;
+      line-height: 1.2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pnd-section {
+      border: 1.2px solid #cbd5e1;
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    .pnd-sec-head {
+      color: #ffffff;
+      padding: 1.6mm 3.5mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 9.2pt;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+    }
+
+    .pnd-sec-sub {
+      font-size: 7.8pt;
+      font-weight: 600;
+      opacity: 0.95;
+    }
+
+    .pnd-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    .pnd-table th {
+      background: #f8fafc;
+      color: #475569;
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      text-align: left;
+      padding: 1.3mm 2.2mm;
+      border-bottom: 1px solid #cbd5e1;
+    }
+
+    .pnd-table td {
+      font-size: 7.7pt;
+      line-height: 1.28;
+      padding: 1.4mm 2.2mm;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+      color: #1e293b;
+    }
+
+    .pnd-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .col-zone {
+      font-weight: 800;
+      color: #0f172a !important;
+    }
+
+    .col-vig {
+      color: #991b1b !important;
+      font-weight: 600;
+      background: #fffafa;
+    }
+
+    .sec-box {
+      background: #fef2f2;
+      border: 1.5px solid #fca5a5;
+      border-radius: 5px;
+      padding: 2.3mm 3.5mm;
+    }
+
+    .sec-title {
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: #991b1b;
+      text-transform: uppercase;
+      margin-bottom: 1mm;
+    }
+
+    .sec-list {
+      padding-left: 4mm;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1mm 5mm;
+    }
+
+    .sec-list li {
+      font-size: 7.5pt;
+      line-height: 1.25;
+      color: #7f1d1d;
+      font-weight: 600;
+    }
+    </style></head><body>
+    <div class="page">
+      <div class="topbar">
+        <div>
+          <div class="topbar-title">PLAN DE NETTOYAGE & DÉSINFECTION</div>
+          <div class="topbar-sub">Laboratoire Tourage &amp; Boulangerie • Indications par fréquence & points de vigilance</div>
+        </div>
+        <div class="topbar-badge" style="background:#0f766e;">VALIDATION OCTOPUS</div>
+      </div>
+
+      <div class="pnd-wrap">
+        <div class="steps-bar"><div class="step-pill">1. Débarrasser / Dépoussiérer à sec</div><div class="step-pill">2. Nettoyer / Dégraisser</div><div class="step-pill">3. Rincer à l&#x27;eau potable</div><div class="step-pill">4. Désinfecter (temps de contact)</div><div class="step-pill">5. Rincer si contact alim. &amp; Sécher</div></div>
+        
+            <div class="pnd-section">
+              <div class="pnd-sec-head" style="background:#2563eb;">
+                <span>QUOTIDIEN</span>
+                <span class="pnd-sec-sub">Chaque fin de production</span>
+              </div>
+              <table class="pnd-table">
+                <thead>
+                  <tr>
+                    <th style="width:28%;">Zone / Équipement</th>
+                    <th style="width:42%;">Indications opératoires</th>
+                    <th style="width:30%;">Point de vigilance</th>
+                  </tr>
+                </thead>
+                <tbody>
+            <tr>
+              <td class="col-zone">Plans de travail, tours &amp; balances</td>
+              <td class="col-ind">Raclage des pâtes et farines à sec, lavage au détergent alimentaire, rinçage puis désinfection en fin de poste.</td>
+              <td class="col-vig">Ne jamais mouiller les afficheurs des balances ; essuyer avec lavette humide dédiée.</td>
+            </tr>
+            
+            <tr>
+              <td class="col-zone">Pétrins spirale &amp; cuves</td>
+              <td class="col-ind">Grattage complet de la cuve, spirale et brise-pâte, lavage eau chaude + détergent, rinçage et séchage soigné.</td>
+              <td class="col-vig">Couper l&#x27;alimentation avant intervention ; sécher le fond de cuve pour éviter l&#x27;oxydation.</td>
+            </tr>
+            
+            <tr>
+              <td class="col-zone">Laminoir Rondo, Polyline &amp; Croissomat</td>
+              <td class="col-ind">Nettoyage à sec prioritaire (brosses, racloirs, aspiration farines), dégraissage alimentaire des tapis et guides.</td>
+              <td class="col-vig">Zéro jet d&#x27;eau sur les moteurs, capteurs et armoires électriques ; séchage complet des bandes.</td>
+            </tr>
+            
+            <tr>
+              <td class="col-zone">Sols, siphons &amp; zone déchets</td>
+              <td class="col-ind">Balayage humide/raclage des farines, lavage détergent-désinfectant, vidage et nettoyage des poubelles et siphons.</td>
+              <td class="col-vig">Évacuer les cartons hors zone de production ; nettoyer les grilles de siphons chaque jour.</td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+            
+            <div class="pnd-section">
+              <div class="pnd-sec-head" style="background:#0f766e;">
+                <span>HEBDOMADAIRE</span>
+                <span class="pnd-sec-sub">1 fois par semaine</span>
+              </div>
+              <table class="pnd-table">
+                <thead>
+                  <tr>
+                    <th style="width:28%;">Zone / Équipement</th>
+                    <th style="width:42%;">Indications opératoires</th>
+                    <th style="width:30%;">Point de vigilance</th>
+                  </tr>
+                </thead>
+                <tbody>
+            <tr>
+              <td class="col-zone">Chambres froides (positive &amp; négative)</td>
+              <td class="col-ind">Nettoyage et désinfection des étagères, sols, poignées et joints de portes ; contrôle du rangement FIFO / DLC.</td>
+              <td class="col-vig">Vérifier l&#x27;étanchéité des joints et l&#x27;absence de givre excessif ou de condensation.</td>
+            </tr>
+            
+            <tr>
+              <td class="col-zone">Bacs Paneo, grilles 60×40 &amp; échelles</td>
+              <td class="col-ind">Dégraissage complet en plonge ou lave-batterie, désinfection et séchage complet avant remise en rotation.</td>
+              <td class="col-vig">Ne jamais empiler de bacs ou plaques encore humides.</td>
+            </tr>
+            
+            <tr>
+              <td class="col-zone">Cellule de surgélation flash</td>
+              <td class="col-ind">Dégivrage programmé si nécessaire, essuyage des parois intérieures, glissières et joint de porte.</td>
+              <td class="col-vig">Travailler porte ouverte hors cycle et attendre la remise en température avant chargement.</td>
+            </tr>
+            
+            <tr>
+              <td class="col-zone">Points de contact &amp; Tablette Octopus</td>
+              <td class="col-ind">Désinfection des poignées, interrupteurs, robinetterie, poignées de fours et écran de la tablette Octopus.</td>
+              <td class="col-vig">Utiliser une lingette désinfectante adaptée sans excès de liquide sur les écrans.</td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+            
+            <div class="pnd-section">
+              <div class="pnd-sec-head" style="background:#b45309;">
+                <span>MENSUEL</span>
+                <span class="pnd-sec-sub">1 fois par mois</span>
+              </div>
+              <table class="pnd-table">
+                <thead>
+                  <tr>
+                    <th style="width:28%;">Zone / Équipement</th>
+                    <th style="width:42%;">Indications opératoires</th>
+                    <th style="width:30%;">Point de vigilance</th>
+                  </tr>
+                </thead>
+                <tbody>
+            <tr>
+              <td class="col-zone">Hottes, filtres &amp; extractions</td>
+              <td class="col-ind">Démontage des filtres à graisses, trempage dégraissant intensif, rinçage, séchage et nettoyage des parois de hotte.</td>
+              <td class="col-vig">Vérifier l&#x27;évacuation des condensats et l&#x27;absence d&#x27;accumulation grasse.</td>
+            </tr>
+            
+            <tr>
+              <td class="col-zone">Arrière &amp; dessous des machines sur roulettes</td>
+              <td class="col-ind">Déplacement sécurisé du matériel (laminoir, tables, échelles), aspiration complète, dégraissage et désinfection du sol.</td>
+              <td class="col-vig">Débrancher les équipements mobiles avant déplacement ; contrôler l&#x27;état des câbles.</td>
+            </tr>
+            
+            <tr>
+              <td class="col-zone">Réserve sèche &amp; stockage emballages</td>
+              <td class="col-ind">Dépoussiérage complet des rayonnages, nettoyage du sol, contrôle de l&#x27;intégrité des sacs et absence de nuisibles.</td>
+              <td class="col-vig">Respecter la règle zéro palette/sac posé directement au sol (surélévation minimale).</td>
+            </tr>
+            
+            <tr>
+              <td class="col-zone">Contrôle visuel évaporateurs &amp; murs</td>
+              <td class="col-ind">Lessivage des murs lavables éclaboussés, contrôle visuel de la propreté des grilles de ventilation froid.</td>
+              <td class="col-vig">Signaler immédiatement au responsable toute anomalie mécanique ou fuite détectée.</td>
+            </tr>
+            </tbody>
+              </table>
+            </div>
+            
+        <div class="sec-box">
+          <div class="sec-title">Sécurité chimique, EPI & validation Octopus</div>
+          <ul class="sec-list"><li>Respecter strictement les dosages et temps de contact indiqués sur les fiches techniques des produits (agréés contact alimentaire).</li><li>Porter les EPI adaptés lors des opérations chimiques ou haute température (gants, lunettes si transvasement).</li><li>Ne jamais mélanger deux produits chimiques (risque de dégagement toxique).</li><li>Toute opération hebdomadaire ou mensuelle réalisée doit être cochée et validée dans Octopus.</li></ul>
+        </div>
+      </div>
+
+      <div class="footer">
+        <span>Respecter les dosages et temps de contact des fiches produits • Validation dans Octopus HACCP</span>
+        <span>Affiche Atelier • Format A4 Portrait</span>
+      </div>
+    </div>
+    </body></html>

@@ -1,0 +1,1541 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #0f172a;
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  position: relative;
+  overflow: hidden;
+  page-break-after: always;
+}
+
+.page:last-child {
+  page-break-after: auto;
+}
+
+.page-left {
+  padding: 15mm 18mm 14mm 14mm;
+}
+
+.page-right {
+  padding: 15mm 14mm 14mm 18mm;
+}
+
+.m3 {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #0f172a;
+  background: #ffffff;
+}
+
+.m3-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0f172a;
+  color: #ffffff;
+  padding: 4.2mm 5.5mm;
+  border-radius: 3px;
+  margin-bottom: 6mm;
+  gap: 4mm;
+}
+
+.m3-title {
+  font-size: 15.5pt;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  line-height: 1.15;
+}
+
+.m3-badge {
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 8.2pt;
+  font-weight: 700;
+  padding: 1.5mm 3.2mm;
+  border-radius: 2px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.m3-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 6.5mm;
+}
+
+.m3-table th {
+  font-size: 7.8pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #475569;
+  border-bottom: 2px solid #0f172a;
+  padding: 1.8mm 2mm;
+  text-align: left;
+}
+
+.m3-table th.num, .m3-table td.num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.m3-table td {
+  font-size: 9.5pt;
+  padding: 2.0mm 2mm;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.m3-table td.num {
+  font-weight: 700;
+  font-size: 10pt;
+}
+
+.m3-table.compact td {
+  font-size: 8.7pt;
+  padding: 1.45mm 1.8mm;
+}
+
+.m3-table.compact td.num {
+  font-size: 9.2pt;
+}
+
+.m3-dot {
+  display: inline-block;
+  width: 2.4mm;
+  height: 2.4mm;
+  border-radius: 50%;
+  margin-right: 2mm;
+  vertical-align: middle;
+}
+
+.dot-1 { background: #2563eb; }
+.dot-2 { background: #d97706; }
+.dot-3 { background: #16a34a; }
+
+.m3-table tr.subtotal td {
+  background: #f1f5f9;
+  font-weight: 700;
+  border-top: 1.5px solid #64748b;
+  border-bottom: 1.5px solid #64748b;
+}
+
+.m3-table tr.total td {
+  background: #eff6ff;
+  color: #1e3a8a;
+  font-weight: 800;
+  font-size: 10.2pt;
+  border-top: 2px solid #2563eb;
+  border-bottom: 2px solid #2563eb;
+}
+
+.m3-table.compact tr.total td {
+  font-size: 9.5pt;
+}
+
+.m3-h2 {
+  font-size: 9.8pt;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #0f172a;
+  margin-bottom: 3mm;
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+}
+
+.m3-chrono {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3mm;
+  margin-bottom: 5.5mm;
+}
+
+.m3-chrono-item {
+  border: 1px solid #cbd5e1;
+  border-radius: 3px;
+  padding: 3mm 4mm;
+}
+
+.m3-chrono-item .m3-step-head {
+  display: block;
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 0.8mm;
+}
+
+.m3-chrono-item span {
+  font-size: 8.6pt;
+  color: #475569;
+  line-height: 1.32;
+}
+
+.m3-big-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3.5mm;
+  margin-bottom: 5.5mm;
+}
+
+.m3-big-box {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 3px;
+  padding: 3mm 3.5mm;
+  text-align: center;
+}
+
+.m3-big-box .val {
+  font-size: 13pt;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.m3-big-box .lbl {
+  font-size: 7.2pt;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-top: 0.8mm;
+}
+
+.m3-alert {
+  background: #fef2f2;
+  border: 1.5px solid #ef4444;
+  color: #991b1b;
+  border-radius: 3px;
+  padding: 3.2mm 4.5mm;
+  font-size: 9.2pt;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 3mm;
+}
+
+.m3-footer {
+  position: absolute;
+  bottom: 9mm;
+  left: 14mm;
+  right: 14mm;
+  display: flex;
+  justify-content: space-between;
+  font-size: 7.5pt;
+  color: #94a3b8;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 2mm;
+}
+
+/* Couverture & Sommaire */
+.m3-cover {
+  padding: 22mm 20mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.m3-cover-kicker {
+  font-size: 9.5pt;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #60a5fa;
+  margin-bottom: 6mm;
+}
+
+.m3-cover-title {
+  font-size: 34pt;
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.8px;
+  margin-bottom: 6mm;
+}
+
+.m3-cover-sub {
+  font-size: 13pt;
+  color: #cbd5e1;
+  line-height: 1.45;
+  max-width: 140mm;
+}
+
+.m3-cover-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5mm;
+  margin-top: 14mm;
+}
+
+.m3-cover-card {
+  border: 1px solid #334155;
+  background: #1e293b;
+  border-radius: 4px;
+  padding: 5mm;
+}
+
+.m3-cover-card .num {
+  font-size: 18pt;
+  font-weight: 800;
+  color: #60a5fa;
+  margin-bottom: 1.5mm;
+}
+
+.m3-cover-card .txt {
+  font-size: 9.5pt;
+  color: #e2e8f0;
+  line-height: 1.35;
+}
+
+.m3-cover-foot {
+  border-top: 1px solid #334155;
+  padding-top: 6mm;
+  display: flex;
+  justify-content: space-between;
+  font-size: 8.5pt;
+  color: #94a3b8;
+}
+
+.toc-pole {
+  margin-bottom: 6mm;
+}
+
+.toc-pole-title {
+  font-size: 9.5pt;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #0f172a;
+  background: #f1f5f9;
+  border-left: 3.5px solid #2563eb;
+  padding: 2mm 3mm;
+  margin-bottom: 2.5mm;
+}
+
+.toc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 1.8mm 2mm;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 9.3pt;
+}
+
+.toc-code {
+  font-weight: 700;
+  color: #2563eb;
+  width: 24mm;
+  flex-shrink: 0;
+  font-size: 8.5pt;
+}
+
+.toc-name {
+  font-weight: 600;
+  color: #0f172a;
+  flex: 1;
+}
+
+.toc-pages {
+  font-weight: 700;
+  color: #475569;
+  width: 22mm;
+  text-align: right;
+  font-size: 8.8pt;
+}
+
+.legend-box {
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  border-radius: 3px;
+  padding: 4mm 5mm;
+  margin-top: 8mm;
+}
+
+.legend-title {
+  font-size: 9pt;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 2.5mm;
+  color: #0f172a;
+}
+
+.legend-item {
+  font-size: 8.6pt;
+  color: #334155;
+  margin-bottom: 1.5mm;
+  line-height: 1.35;
+}
+</style></head><body>
+    <div class="page m3-cover">
+      <div>
+        <div class="m3-cover-kicker">Laboratoire Central • Production Boulangerie & Pâtisserie</div>
+        <h1 class="m3-cover-title">CAHIER DE RECETTES<br>D'ATELIER</h1>
+        <p class="m3-cover-sub">
+          Fiches techniques standardisées en double page face-à-face.<br>
+          Page de gauche : pesées en grammes et préparation.<br>
+          Page de droite : tourage, façonnage, calibres et cuisson.
+        </p>
+
+        <div class="m3-cover-grid">
+          <div class="m3-cover-card">
+            <div class="num">24 FICHES</div>
+            <div class="txt">5 pôles de production couvrant viennoiserie, pâtisserie, biscuiterie, crêperie et traiteur.</div>
+          </div>
+          <div class="m3-cover-card">
+            <div class="num">100 % GRAMMES</div>
+            <div class="txt">Zéro virgule sur les balances. Échelles directes par bac, moule, cadre ou caisse.</div>
+          </div>
+          <div class="m3-cover-card">
+            <div class="num">DOUBLE PAGE A4</div>
+            <div class="txt">Ouverture à plat au poste de travail : toute la recette sous les yeux sans tourner la page.</div>
+          </div>
+          <div class="m3-cover-card">
+            <div class="num">REPÈRES VISUELS</div>
+            <div class="txt">Pastilles d'ordre d'incorporation et alertes ouras critiques pour zéro erreur en fournil.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="m3-cover-foot">
+        <span>STYLE ATELIER DIRECT • LECTURE RAPIDE</span>
+        <span>51 PAGES • FORMAT IMPRESSION RECTO-VERSO</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">SOMMAIRE GÉNÉRAL (1/2)</div>
+        <div class="m3-badge">PÔLES 1 & 2</div>
+      </div>
+
+      <div class="toc-pole"><div class="toc-pole-title">1. VIENNOISERIES FEUILLETÉES & TOURAGE</div><div class="toc-row"><span class="toc-code">V-PLF-01</span><span class="toc-name">CROISSANT PUR BEURRE PAC</span><span class="toc-pages">p. 4–5</span></div><div class="toc-row"><span class="toc-code">V-PLF-02</span><span class="toc-name">PAIN AU CHOCOLAT ÉQUERRE PAC</span><span class="toc-pages">p. 6–7</span></div><div class="toc-row"><span class="toc-code">V-PLF-03</span><span class="toc-name">PAIN AUX RAISINS ESCARGOT PAC</span><span class="toc-pages">p. 8–9</span></div><div class="toc-row"><span class="toc-code">V-PLF-04</span><span class="toc-name">PAIN SUISSE CHOCOLATINE PAC</span><span class="toc-pages">p. 10–11</span></div><div class="toc-row"><span class="toc-code">V-PLF-05</span><span class="toc-name">ORANAIS AUX ABRICOTS PAC</span><span class="toc-pages">p. 12–13</span></div><div class="toc-row"><span class="toc-code">V-PLF-06</span><span class="toc-name">CINNAMON ROLL FEUILLETÉ PAC</span><span class="toc-pages">p. 14–15</span></div><div class="toc-row"><span class="toc-code">V-PLF-07</span><span class="toc-name">CRUFFIN FEUILLETÉ D'ATELIER PAC</span><span class="toc-pages">p. 16–17</span></div><div class="toc-row"><span class="toc-code">V-KOU-01</span><span class="toc-name">KOUIGN-AMANN BRETON PAC</span><span class="toc-pages">p. 18–19</span></div><div class="toc-row"><span class="toc-code">P-FEU-01</span><span class="toc-name">FEUILLETAGE INVERSÉ UNIVERSEL</span><span class="toc-pages">p. 20–21</span></div></div><div class="toc-pole"><div class="toc-pole-title">2. VIENNOISERIE GÉNÉRALE & PÂTES LEVÉES</div><div class="toc-row"><span class="toc-code">V-VIE-01</span><span class="toc-name">PAIN VIENNOIS NATURE PAC</span><span class="toc-pages">p. 22–23</span></div><div class="toc-row"><span class="toc-code">V-VIE-02</span><span class="toc-name">PAIN VIENNOIS CHOCOLAT PAC</span><span class="toc-pages">p. 24–25</span></div><div class="toc-row"><span class="toc-code">V-BRI-01</span><span class="toc-name">BRIOCHE INDIVIDUELLE SUCRE PAC</span><span class="toc-pages">p. 26–27</span></div></div>
+
+      <div class="legend-box">
+        <div class="legend-title">Code Couleur des Balances & Règles d'Atelier</div>
+        <div class="legend-item"><span class="m3-dot dot-1"></span><strong>Pastille Bleue :</strong> Phase 1 (Poudres, liquides, base détrempe ou appareil principal).</div>
+        <div class="legend-item"><span class="m3-dot dot-2"></span><strong>Pastille Ambre :</strong> Phase 2 (Matière grasse cuve, inclusions, garnitures ou 2e vitesse).</div>
+        <div class="legend-item"><span class="m3-dot dot-3"></span><strong>Pastille Verte :</strong> Phase 3 (Beurre de tourage, montage final ou finition four).</div>
+        <div class="legend-item" style="margin-top:2mm; color:#991b1b;"><strong>Règle d'Or :</strong> Toujours tarer la balance avant chaque ajout. Respecter les températures de sortie cuve et l'ouverture des ouras.</div>
+      </div>
+
+      <div class="m3-footer">
+        <span>Cahier Complet d'Atelier • Sommaire</span>
+        <span>2 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title">SOMMAIRE GÉNÉRAL (2/2)</div>
+        <div class="m3-badge" style="background:#16a34a;">PÔLES 3, 4 & 5</div>
+      </div>
+
+      <div class="toc-pole"><div class="toc-pole-title">3. PÂTISSERIE BOULANGÈRE & ÉPIPHANIE</div><div class="toc-row"><span class="toc-code">P-FRA-01</span><span class="toc-name">FRANGIPANE 80/20 & GALETTES PAC</span><span class="toc-pages">p. 28–29</span></div><div class="toc-row"><span class="toc-code">P-GAL-02</span><span class="toc-name">GALETTES POMME & TRIO POIRE-NUTOLADE</span><span class="toc-pages">p. 30–31</span></div><div class="toc-row"><span class="toc-code">P-NAN-01</span><span class="toc-name">GÂTEAU NANTAIS DE VOYAGE</span><span class="toc-pages">p. 32–33</span></div></div><div class="toc-pole"><div class="toc-pole-title">4. BISCUITERIE, CAKES & SNACKING</div><div class="toc-row"><span class="toc-code">B-BRK-01</span><span class="toc-name">BROOKIE EN CADRES 56×36 CM</span><span class="toc-pages">p. 34–35</span></div><div class="toc-row"><span class="toc-code">B-BRW-01</span><span class="toc-name">BROWNIE FONDANT INTENSE CHOCOLAT</span><span class="toc-pages">p. 36–37</span></div><div class="toc-row"><span class="toc-code">B-CKI-01</span><span class="toc-name">COOKIES CLASSIQUES & NOISETTE</span><span class="toc-pages">p. 38–39</span></div><div class="toc-row"><span class="toc-code">B-MUF-01</span><span class="toc-name">MUFFINS ATELIER PÉPITES & CŒUR</span><span class="toc-pages">p. 40–41</span></div><div class="toc-row"><span class="toc-code">B-CAK-01</span><span class="toc-name">CAKES DE VOYAGE FORMAT 3 KG</span><span class="toc-pages">p. 42–43</span></div></div><div class="toc-pole"><div class="toc-pole-title">5. CRÊPERIE, TRAITEUR & RÉFÉRENTIELS</div><div class="toc-row"><span class="toc-code">C-CRP-01</span><span class="toc-name">CRÊPES DE FROMENT GIROCRÊPES</span><span class="toc-pages">p. 44–45</span></div><div class="toc-row"><span class="toc-code">C-GAL-01</span><span class="toc-name">GALETTES BLÉ NOIR GIROCRÊPES</span><span class="toc-pages">p. 46–47</span></div><div class="toc-row"><span class="toc-code">T-QCH-01</span><span class="toc-name">GAMME QUICHES TRAITEUR (Ø 100 MM)</span><span class="toc-pages">p. 48–49</span></div><div class="toc-row"><span class="toc-code">R-DOR-01</span><span class="toc-name">DORURES D'ATELIER & SIROP 44° BRIX</span><span class="toc-pages">p. 50–51</span></div></div>
+
+      <div class="m3-footer">
+        <span>Cahier Complet d'Atelier • Sommaire</span>
+        <span>3 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">CROISSANT PUR BEURRE PAC</div>
+        <div class="m3-badge">V-PLF-01 • 130 PCS / BAC</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table compact">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Bac (8 000 g détrempe)</th><th class="num">10 Bacs (80 000 g détrempe)</th><th class="num">20 Bacs (160 000 g cuve pleine)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Farine Gruau Rouge T45 (Cadillac)</td><td class="num">3 130 g</td><td class="num">31 300 g</td><td class="num">62 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine Tradition pure (Décret 93)</td><td class="num">1 340 g</td><td class="num">13 400 g</td><td class="num">26 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Eau glacée (+1 °C) / Glace écaille</td><td class="num">2 015 g</td><td class="num">20 150 g</td><td class="num">40 300 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre cristal blanc</td><td class="num">394 g</td><td class="num">3 940 g</td><td class="num">7 880 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Trimoline (Sucre inverti)</td><td class="num">157 g</td><td class="num">1 570 g</td><td class="num">3 140 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Levure fraîche L'Hirondelle Or</td><td class="num">188 g</td><td class="num">1 880 g</td><td class="num">3 760 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26 % MG</td><td class="num">180 g</td><td class="num">1 800 g</td><td class="num">3 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant S500 Kimo Short</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin de panification</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Vinaigre blanc d'alcool (8°)</td><td class="num">36 g</td><td class="num">360 g</td><td class="num">720 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Margarine Opal cuve (Michard 3825)</td><td class="num">380 g</td><td class="num">3 800 g</td><td class="num">7 600 g</td></tr><tr class="subtotal"><td>SOUS-TOTAL DÉTREMPE NETTE</td><td class="num">8 000 g pile</td><td class="num">80 000 g pile</td><td class="num">160 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Beurre Debic Croissant 82 % (Michard 6191)</td><td class="num">2 000 g</td><td class="num">20 000 g</td><td class="num">40 000 g</td></tr><tr class="total"><td>POIDS TOTAL PÂTON TOURÉ</td><td class="num">10 000 g pile</td><td class="num">100 000 g pile</td><td class="num">200 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Dorure Végétale au pistolet</td><td class="num">50 g / plaque</td><td class="num">500 g</td><td class="num">1 000 g</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Pétrissage & Froid (J-1)</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Frasage : 5 min V1</span><span>Verser poudres et liquides bleus en cuve. Éloigner la levure du sel.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Pétrissage : 4 min 30 s V2</span><span>Ajouter margarine Opal. Stop impératif au 1er décollement.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sortie cuve : 20–21 °C</span><span>Diviser à <strong>8 000 g</strong> par bac. Étaler en galette de 3 cm.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Flash : 30–35 min à -35 °C</span><span>Puis stocker 12 à 15 h à <strong>0 / +1,5 °C</strong>.</span></div></div>
+
+      <div class="m3-footer">
+        <span>1. VIENNOISERIES FEUILLETÉES & TOURAGE</span>
+        <span>4 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">12 FILMS</div>
+      </div>
+
+      <div class="m3-h2">3. Tourage Laminoir (Jour J)</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Enchâssement</span><span>Pâte +2/+4 °C • Beurre +12/+14 °C. Rabattre bord à bord.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Tour Double (4 plis)</span><span>Allonger 85–90 cm, plier en 4. Repos <strong>15 min à +2 °C</strong>.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Tour Simple (3 plis)</span><span>Pivot 90°, allonger 60–65 cm, plier en 3.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Drossage & Détente</span><span>Rogner 4 bords sur 5 mm. Repos <strong>45 min à +2 °C</strong>.</span></div></div>
+
+      <div class="m3-h2">4. Découpe & Croissomat SCM50</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">3,5 mm</div><div class="lbl">Épaisseur bande</div></div><div class="m3-big-box"><div class="val">120 × 190</div><div class="lbl">Triangle (mm)</div></div><div class="m3-big-box"><div class="val">75 g ± 1 g</div><div class="lbl">Poids cru</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Manettes SCM50</span><span>Droite : <strong>2,2–2,5</strong> • Gauche : <strong>3,0–3,2</strong> • Bas : <strong>7,5–8,0</strong></span></div><div class="m3-chrono-item"><span class="m3-step-head">Farinage & Clé</span><span>Face farinée contre le tapis. Clé posée <strong>en dessous à 6 h</strong>.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Directe Congelé (-18 °C)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">160–165 °C</div><div class="lbl">Four ventilé</div></div><div class="m3-big-box"><div class="val">3 s</div><div class="lbl">Buée départ</div></div><div class="m3-big-box"><div class="val">16–18 min</div><div class="lbl">Temps total</div></div></div>
+
+      <div class="m3-alert">ZÉRO DÉCONGÉLATION • OUVRIR L'OURA À 14 MINUTES • RESSUAGE 15 MIN SUR GRILLE</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • V-PLF-01</span>
+        <span>5 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">PAIN AU CHOCOLAT ÉQUERRE PAC</div>
+        <div class="m3-badge">V-PLF-02 • 130 PCS / BAC</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table compact">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Bac (8 000 g)</th><th class="num">10 Bacs (80 000 g)</th><th class="num">20 Bacs (160 000 g)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Farine Gruau Rouge T45 (Moulin de Cadillac)</td><td class="num">3 130 g</td><td class="num">31 300 g</td><td class="num">62 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine Tradition pure (Décret 93)</td><td class="num">1 340 g</td><td class="num">13 400 g</td><td class="num">26 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Eau glacée (+1 °C) / Glace</td><td class="num">2 015 g</td><td class="num">20 150 g</td><td class="num">40 300 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre cristal semoule</td><td class="num">394 g</td><td class="num">3 940 g</td><td class="num">7 880 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Trimoline (Sucre inverti)</td><td class="num">157 g</td><td class="num">1 570 g</td><td class="num">3 140 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Levure fraîche L'Hirondelle Or</td><td class="num">188 g</td><td class="num">1 880 g</td><td class="num">3 760 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26 %</td><td class="num">180 g</td><td class="num">1 800 g</td><td class="num">3 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant S500 Kimo Short</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin d'atelier</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Vinaigre blanc d'alcool 8°</td><td class="num">36 g</td><td class="num">360 g</td><td class="num">720 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Margarine Opal cuve (Michard 3825)</td><td class="num">380 g</td><td class="num">3 800 g</td><td class="num">7 600 g</td></tr><tr class="subtotal"><td>SOUS-TOTAL DÉTREMPE NET</td><td class="num">8 000 g pile</td><td class="num">80 000 g pile</td><td class="num">160 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Beurre Debic Croissant tourage (Michard 6191)</td><td class="num">2 000 g</td><td class="num">20 000 g</td><td class="num">40 000 g</td></tr><tr class="total"><td>POIDS TOTAL PÂTON TOURÉ</td><td class="num">10 000 g pile</td><td class="num">100 000 g pile</td><td class="num">200 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Barres chocolat 44 % (Calibre 160)</td><td class="num">~130 barres</td><td class="num">~1 300 barres</td><td class="num">~2 600 barres</td></tr><tr><td><span class="m3-dot dot-3"></span>Dorure Végétale au pistolet</td><td class="num">50 g / plaque</td><td class="num">500 g</td><td class="num">1 000 g</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Pétrissage & Froid (J-1)</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Frasage : 5 min V1</span><span>Poudres et liquides bleus. Levure séparée du sel.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Pétrissage : 4 min 30 s V2</span><span>Ajouter margarine Opal. Stop au 1er décollement.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sortie cuve : 20–21 °C</span><span>Diviser à <strong>8 000 g</strong> par bac. Étaler sur 3 cm.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Flash : 30–35 min à -35 °C</span><span>Puis stocker 12 à 15 h à <strong>0 / +1,5 °C</strong>.</span></div></div>
+
+      <div class="m3-footer">
+        <span>1. VIENNOISERIES FEUILLETÉES & TOURAGE</span>
+        <span>6 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">12 FILMS</div>
+      </div>
+
+      <div class="m3-h2">3. Tourage Unifié (1D + 1S)</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Enchâssement</span><span>Pâte +2/+4 °C • Beurre +12/+14 °C. Rabattre bord à bord.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Tour Double (4 plis)</span><span>Allonger 85–90 cm, plier en 4. Repos <strong>15 min à +2 °C</strong>.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Tour Simple (3 plis)</span><span>Pivot 90°, allonger 60–65 cm, plier en 3.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Drossage & Détente</span><span>Rogner 4 bords. Repos <strong>45 min à +2 °C</strong> sous film.</span></div></div>
+
+      <div class="m3-h2">4. Façonnage & Barre Chocolat</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">3,5 mm</div><div class="lbl">Abaisse bande</div></div><div class="m3-big-box"><div class="val">10 g (160)</div><div class="lbl">Barre chocolat</div></div><div class="m3-big-box"><div class="val">85 g brut</div><div class="lbl">75 g pâte + 10 g</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Pose barre 10 g</span><span>Bande ~42–44 cm. Poser 1 barre à 2–3 cm du bord d'attaque.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Roulage & Clé</span><span>Enrouler sans serrer. Clé calée <strong>en dessous</strong> sur plaque.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Directe Congelé (-18 °C)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">160–165 °C</div><div class="lbl">Four ventilé</div></div><div class="m3-big-box"><div class="val">3 s</div><div class="lbl">Buée départ</div></div><div class="m3-big-box"><div class="val">18–20 min</div><div class="lbl">Temps total</div></div></div>
+
+      <div class="m3-alert">ZÉRO DÉCONGÉLATION • OUVRIR LES OURAS À 14 MINUTES • RESSUAGE SUR GRILLE</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • V-PLF-02</span>
+        <span>7 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">PAIN AUX RAISINS ESCARGOT PAC</div>
+        <div class="m3-badge">V-PLF-03 • 175 PCS / BAC</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Bac (8 000 g)</th><th class="num">10 Bacs (80 000 g)</th><th class="num">20 Bacs (160 000 g)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Farine Gruau Rouge T45 (Moulin de Cadillac)</td><td class="num">3 130 g</td><td class="num">31 300 g</td><td class="num">62 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine Tradition pure (Décret 93)</td><td class="num">1 340 g</td><td class="num">13 400 g</td><td class="num">26 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Eau glacée (+1 °C) / Glace</td><td class="num">2 015 g</td><td class="num">20 150 g</td><td class="num">40 300 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre cristal semoule</td><td class="num">394 g</td><td class="num">3 940 g</td><td class="num">7 880 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Trimoline (Sucre inverti)</td><td class="num">157 g</td><td class="num">1 570 g</td><td class="num">3 140 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Levure fraîche L'Hirondelle Or</td><td class="num">188 g</td><td class="num">1 880 g</td><td class="num">3 760 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26 %</td><td class="num">180 g</td><td class="num">1 800 g</td><td class="num">3 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant S500 Kimo Short</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin d'atelier</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Vinaigre blanc d'alcool 8°</td><td class="num">36 g</td><td class="num">360 g</td><td class="num">720 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Margarine Opal cuve (Michard 3825)</td><td class="num">380 g</td><td class="num">3 800 g</td><td class="num">7 600 g</td></tr><tr class="subtotal"><td>SOUS-TOTAL DÉTREMPE NET</td><td class="num">8 000 g pile</td><td class="num">80 000 g pile</td><td class="num">160 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Beurre Debic Croissant tourage (Michard 6191)</td><td class="num">2 000 g</td><td class="num">20 000 g</td><td class="num">40 000 g</td></tr><tr class="total"><td>POIDS TOTAL PÂTON TOURÉ</td><td class="num">10 000 g pile</td><td class="num">100 000 g pile</td><td class="num">200 000 g pile</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Pétrissage & Crème Pâtissière</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Pâte : 5 min V1 + 4,5 min V2</span><span>Sortie 20–21 °C. Flash 30 min à -35 °C puis +1 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Crème à froid</span><span>Mixer eau + lait froid + préparation crème <strong>3 min V2</strong>.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Raisins sultanines</span><span>Égoutter ou peser nets, sans cristaux ni rafles.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sirop 44° Brix</span><span>1 000 g eau + 800 g sucre : bouillir <strong>1 min</strong>, refroidir.</span></div></div>
+
+      <div class="m3-footer">
+        <span>1. VIENNOISERIES FEUILLETÉES & TOURAGE</span>
+        <span>8 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">12 FILMS</div>
+      </div>
+
+      <div class="m3-h2">3. Tourage & Garnissage Polyline</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Tourage 1D + 1S</span><span>Même conduite que croissant (12 films). Détente 45 min +2 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Abaisse fine : 3,0 mm</span><span>Largeur bande 40–42 cm. Température bande 10–12 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Étaler crème & raisins</span><span>Crème souple sur bande (laisser 2 cm de bord nu mouillé).</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Roulage & Tranchage</span><span>Rouler en boudin serré, bloquer au froid puis trancher.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Mise en Plaque</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">3,0 mm</div><div class="lbl">Abaisse bande</div></div><div class="m3-big-box"><div class="val">90 g brut</div><div class="lbl">55+20+15 g</div></div><div class="m3-big-box"><div class="val">175–178 pcs</div><div class="lbl">Par bac</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Queue sous la pièce</span><span>Replier la queue finale <strong>sous l'escargot</strong> pour éviter l'ouverture.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Lustrage sortie four</span><span>Passer le sirop 44° Brix <strong>froid</strong> dès la sortie sur pièces chaudes.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Directe Congelé (-18 °C)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">160–165 °C</div><div class="lbl">Four ventilé</div></div><div class="m3-big-box"><div class="val">3 s</div><div class="lbl">Buée départ</div></div><div class="m3-big-box"><div class="val">16–18 min</div><div class="lbl">Temps total</div></div></div>
+
+      <div class="m3-alert">OUVRIR LES OURAS À 13–14 MINUTES • LUSTRAGE AU SIROP FROID SUR PIÈCES CHAUDES</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • V-PLF-03</span>
+        <span>9 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">PAIN SUISSE CHOCOLATINE PAC</div>
+        <div class="m3-badge">V-PLF-04 • 130 PCS / BAC</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Bac (8 000 g)</th><th class="num">10 Bacs (80 000 g)</th><th class="num">20 Bacs (160 000 g)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Farine Gruau Rouge T45 (Moulin de Cadillac)</td><td class="num">3 130 g</td><td class="num">31 300 g</td><td class="num">62 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine Tradition pure (Décret 93)</td><td class="num">1 340 g</td><td class="num">13 400 g</td><td class="num">26 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Eau glacée (+1 °C) / Glace</td><td class="num">2 015 g</td><td class="num">20 150 g</td><td class="num">40 300 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre cristal semoule</td><td class="num">394 g</td><td class="num">3 940 g</td><td class="num">7 880 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Trimoline (Sucre inverti)</td><td class="num">157 g</td><td class="num">1 570 g</td><td class="num">3 140 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Levure fraîche L'Hirondelle Or</td><td class="num">188 g</td><td class="num">1 880 g</td><td class="num">3 760 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26 %</td><td class="num">180 g</td><td class="num">1 800 g</td><td class="num">3 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant S500 Kimo Short</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin d'atelier</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Vinaigre blanc d'alcool 8°</td><td class="num">36 g</td><td class="num">360 g</td><td class="num">720 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Margarine Opal cuve (Michard 3825)</td><td class="num">380 g</td><td class="num">3 800 g</td><td class="num">7 600 g</td></tr><tr class="subtotal"><td>SOUS-TOTAL DÉTREMPE NET</td><td class="num">8 000 g pile</td><td class="num">80 000 g pile</td><td class="num">160 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Beurre Debic Croissant tourage (Michard 6191)</td><td class="num">2 000 g</td><td class="num">20 000 g</td><td class="num">40 000 g</td></tr><tr class="total"><td>POIDS TOTAL PÂTON TOURÉ</td><td class="num">10 000 g pile</td><td class="num">100 000 g pile</td><td class="num">200 000 g pile</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Pétrissage & Crème Pépites</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Pâte : 5 min V1 + 4,5 min V2</span><span>Sortie 20–21 °C. Flash 30 min à -35 °C puis +1 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Crème pâtissière</span><span>Eau + poudre lait + mix crème : <strong>3 min V2</strong>. Filmer à +4 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Pépites cuisson</span><span>Calibre 500–600 pcs/100 g, réparties régulièrement sur crème.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Stockage détrempe</span><span>8 000 g/bac en plaque 3 cm, repos 12–15 h à +1 °C.</span></div></div>
+
+      <div class="m3-footer">
+        <span>1. VIENNOISERIES FEUILLETÉES & TOURAGE</span>
+        <span>10 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">12 FILMS</div>
+      </div>
+
+      <div class="m3-h2">3. Tourage & Montage</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Tourage 1D + 1S</span><span>12 films identiques au croissant. Repos 45 min à +2 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Abaisse : 3,0 mm</span><span>Bande large 46–48 cm. Laisser détendre 60 s sur tapis.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Garniture centrale</span><span>Étaler la crème sur une moitié + parsemer les pépites.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Pliage & Découpe</span><span>Rabattre la pâte sur la crème, dorer/souder, découper net.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Pose Plaque</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">3,0 mm</div><div class="lbl">Abaisse bande</div></div><div class="m3-big-box"><div class="val">110 g brut</div><div class="lbl">75+25+10 g</div></div><div class="m3-big-box"><div class="val">130 pcs</div><div class="lbl">Par bac</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Soudure ferme</span><span>Souder la bordure au pinceau humide avant découpe guillotine.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Espacement plaque</span><span>Poser soudure dessous, espacer pour la pousse et le feuilletage.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Directe Congelé (-18 °C)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">160–165 °C</div><div class="lbl">Four ventilé</div></div><div class="m3-big-box"><div class="val">3 s</div><div class="lbl">Buée départ</div></div><div class="m3-big-box"><div class="val">15–17 min</div><div class="lbl">Temps total</div></div></div>
+
+      <div class="m3-alert">OUVRIR LES OURAS À 13 MINUTES POUR SÉCHER ET CROUSTILLER LA CROÛTE</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • V-PLF-04</span>
+        <span>11 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">ORANAIS AUX ABRICOTS PAC</div>
+        <div class="m3-badge">V-PLF-05 • 140 PCS / BAC</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Bac (8 000 g)</th><th class="num">10 Bacs (80 000 g)</th><th class="num">20 Bacs (160 000 g)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Farine Gruau Rouge T45 (Moulin de Cadillac)</td><td class="num">3 130 g</td><td class="num">31 300 g</td><td class="num">62 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine Tradition pure (Décret 93)</td><td class="num">1 340 g</td><td class="num">13 400 g</td><td class="num">26 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Eau glacée (+1 °C) / Glace</td><td class="num">2 015 g</td><td class="num">20 150 g</td><td class="num">40 300 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre cristal semoule</td><td class="num">394 g</td><td class="num">3 940 g</td><td class="num">7 880 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Trimoline (Sucre inverti)</td><td class="num">157 g</td><td class="num">1 570 g</td><td class="num">3 140 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Levure fraîche L'Hirondelle Or</td><td class="num">188 g</td><td class="num">1 880 g</td><td class="num">3 760 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26 %</td><td class="num">180 g</td><td class="num">1 800 g</td><td class="num">3 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant S500 Kimo Short</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin d'atelier</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Vinaigre blanc d'alcool 8°</td><td class="num">36 g</td><td class="num">360 g</td><td class="num">720 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Margarine Opal cuve (Michard 3825)</td><td class="num">380 g</td><td class="num">3 800 g</td><td class="num">7 600 g</td></tr><tr class="subtotal"><td>SOUS-TOTAL DÉTREMPE NET</td><td class="num">8 000 g pile</td><td class="num">80 000 g pile</td><td class="num">160 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Beurre Debic Croissant tourage (Michard 6191)</td><td class="num">2 000 g</td><td class="num">20 000 g</td><td class="num">40 000 g</td></tr><tr class="total"><td>POIDS TOTAL PÂTON TOURÉ</td><td class="num">10 000 g pile</td><td class="num">100 000 g pile</td><td class="num">200 000 g pile</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Pétrissage & Préparation</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Pâte : 5 min V1 + 4,5 min V2</span><span>Sortie 20–21 °C. Flash 30 min à -35 °C puis +1 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Crème pâtissière</span><span>Mélanger au fouet 3 min V2. Maintenir fraîche à +4 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Abricots oreillons</span><span>Égoutter soigneusement sur grille avant la dépose.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sirop de lustrage</span><span>Préparer sirop 44° Brix froid pour la finition sortie four.</span></div></div>
+
+      <div class="m3-footer">
+        <span>1. VIENNOISERIES FEUILLETÉES & TOURAGE</span>
+        <span>12 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">12 FILMS</div>
+      </div>
+
+      <div class="m3-h2">3. Tourage & Façonnage Carré</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Tourage 1D + 1S</span><span>12 films (1 Tour Double + 1 Tour Simple). Repos 45 min +2 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Abaisse : 3,0 mm</span><span>Largeur bande ~48 cm. Détente sur tapis avant découpe.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Carrés + Crème</span><span>Découper des carrés réguliers. Dresser la crème en diagonale.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Oreillons & Pliage</span><span>Poser 2 demi-abricots, rabattre les 2 pointes opposées au centre.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Finition</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">3,0 mm</div><div class="lbl">Abaisse bande</div></div><div class="m3-big-box"><div class="val">2 oreillons</div><div class="lbl">Abricots / pce</div></div><div class="m3-big-box"><div class="val">140 pcs</div><div class="lbl">Par bac</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Soudure centrale</span><span>Humidifier légèrement les 2 pointes et presser ferme au centre.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Lustrage brillant</span><span>Lustrer les abricots au sirop froid dès la sortie du four.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Directe Congelé (-18 °C)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">160–165 °C</div><div class="lbl">Four ventilé</div></div><div class="m3-big-box"><div class="val">3 s</div><div class="lbl">Buée départ</div></div><div class="m3-big-box"><div class="val">15–17 min</div><div class="lbl">Temps total</div></div></div>
+
+      <div class="m3-alert">OUVRIR LES OURAS À 13 MINUTES POUR ÉVACUER LA VAPEUR DE L'ABRICOT</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • V-PLF-05</span>
+        <span>13 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">CINNAMON ROLL FEUILLETÉ PAC</div>
+        <div class="m3-badge">V-PLF-06 • 140 PCS / BAC</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Bac (8 000 g)</th><th class="num">10 Bacs (80 000 g)</th><th class="num">20 Bacs (160 000 g)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Farine de Gruau T45</td><td class="num">3 130 g</td><td class="num">31 300 g</td><td class="num">62 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine T65 Tradition (Décret 93)</td><td class="num">1 340 g</td><td class="num">13 400 g</td><td class="num">26 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Eau glacée (+1 °C) / Glace</td><td class="num">2 015 g</td><td class="num">20 150 g</td><td class="num">40 300 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre cristal semoule</td><td class="num">394 g</td><td class="num">3 940 g</td><td class="num">7 880 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Trimoline (Sucre inverti)</td><td class="num">157 g</td><td class="num">1 570 g</td><td class="num">3 140 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Levure fraîche L'Hirondelle Or</td><td class="num">188 g</td><td class="num">1 880 g</td><td class="num">3 760 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26 %</td><td class="num">180 g</td><td class="num">1 800 g</td><td class="num">3 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant S500 Kimo Short</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin d'atelier</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Vinaigre blanc d'alcool 8°</td><td class="num">36 g</td><td class="num">360 g</td><td class="num">720 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Matière grasse cuve (Opale/Beurre)</td><td class="num">380 g</td><td class="num">3 800 g</td><td class="num">7 600 g</td></tr><tr class="subtotal"><td>SOUS-TOTAL DÉTREMPE NET</td><td class="num">8 000 g pile</td><td class="num">80 000 g pile</td><td class="num">160 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Beurre sec tourage 84 % (Plaques 2 kg)</td><td class="num">2 000 g</td><td class="num">20 000 g</td><td class="num">40 000 g</td></tr><tr class="total"><td>POIDS TOTAL PÂTON TOURÉ</td><td class="num">10 000 g pile</td><td class="num">100 000 g pile</td><td class="num">200 000 g pile</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Pétrissage & Mélange Cannelle</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Pâte : 5 min V1 + 4,5 min V2</span><span>Sortie 20–21 °C. Flash 30 min à -35 °C puis +1 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Beurre pommade</span><span>Assouplir le beurre d'appareil à 18–20 °C (texture crémeuse).</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sucre cannelle</span><span>Mélanger cassonade + cannelle moulue à sec avant étalage.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Glaçage / Sirop</span><span>Sirop 44° Brix dès sortie four ou glaçage royal à tiède.</span></div></div>
+
+      <div class="m3-footer">
+        <span>1. VIENNOISERIES FEUILLETÉES & TOURAGE</span>
+        <span>14 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">12 FILMS</div>
+      </div>
+
+      <div class="m3-h2">3. Tourage & Roulage</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Tourage 1D + 1S</span><span>12 films (1 Tour Double + 1 Tour Simple). Repos 45 min +2 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Abaisse : 2,8–3,0 mm</span><span>Bande ~40 cm. Température de bande 10–12 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Tartinage & Sucre</span><span>Étaler beurre pommade, saupoudrer le mélange sucre-cannelle.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Roulage & Moules</span><span>Rouler serré, trancher net et déposer en cercles ou moules.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Pose</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">2,8–3,0 mm</div><div class="lbl">Abaisse bande</div></div><div class="m3-big-box"><div class="val">~40 cm</div><div class="lbl">Largeur bande</div></div><div class="m3-big-box"><div class="val">140 pcs</div><div class="lbl">Par bac</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Tranchage net</span><span>Bloquer le boudin au froid avant découpe pour des spires nettes.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Finition tiède</span><span>Napper au sirop 44° Brix ou glacer dès tiédissement.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Directe Congelé (-18 °C)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">160–165 °C</div><div class="lbl">Four ventilé</div></div><div class="m3-big-box"><div class="val">2–3 s</div><div class="lbl">Buée départ</div></div><div class="m3-big-box"><div class="val">15–17 min</div><div class="lbl">Temps total</div></div></div>
+
+      <div class="m3-alert">OUVRIR LES OURAS À 12–13 MINUTES POUR CARAMÉLISER SANS BRÛLER LE SUCRE</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • V-PLF-06</span>
+        <span>15 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">CRUFFIN FEUILLETÉ D'ATELIER PAC</div>
+        <div class="m3-badge">V-PLF-07 • 122 PCS / BAC</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Bac (8 000 g)</th><th class="num">10 Bacs (80 000 g)</th><th class="num">20 Bacs (160 000 g)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Farine de Gruau T45</td><td class="num">3 130 g</td><td class="num">31 300 g</td><td class="num">62 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine T65 Tradition (Décret 93)</td><td class="num">1 340 g</td><td class="num">13 400 g</td><td class="num">26 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Eau glacée (+1 °C) / Glace</td><td class="num">2 015 g</td><td class="num">20 150 g</td><td class="num">40 300 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre cristal semoule</td><td class="num">394 g</td><td class="num">3 940 g</td><td class="num">7 880 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Trimoline (Sucre inverti)</td><td class="num">157 g</td><td class="num">1 570 g</td><td class="num">3 140 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Levure fraîche L'Hirondelle Or</td><td class="num">188 g</td><td class="num">1 880 g</td><td class="num">3 760 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26 %</td><td class="num">180 g</td><td class="num">1 800 g</td><td class="num">3 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant S500 Kimo Short</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin d'atelier</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Vinaigre blanc d'alcool 8°</td><td class="num">36 g</td><td class="num">360 g</td><td class="num">720 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Matière grasse cuve (Opale/Beurre)</td><td class="num">380 g</td><td class="num">3 800 g</td><td class="num">7 600 g</td></tr><tr class="subtotal"><td>SOUS-TOTAL DÉTREMPE NET</td><td class="num">8 000 g pile</td><td class="num">80 000 g pile</td><td class="num">160 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Beurre sec tourage 84 % (Plaques 2 kg)</td><td class="num">2 000 g</td><td class="num">20 000 g</td><td class="num">40 000 g</td></tr><tr class="total"><td>POIDS TOTAL PÂTON TOURÉ</td><td class="num">10 000 g pile</td><td class="num">100 000 g pile</td><td class="num">200 000 g pile</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Pétrissage & Froid (J-1)</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Frasage : 5 min V1</span><span>Ingrédients bleus en cuve, levure éloignée du sel.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Pétrissage : 4 min 30 s V2</span><span>Ajouter margarine Opal. Stop au 1er décollement.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sortie cuve : 20–21 °C</span><span>Diviser à <strong>8 000 g</strong> par bac. Étaler sur 3 cm.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Flash : 30–35 min à -35 °C</span><span>Puis stocker 12 à 15 h à <strong>0 / +1,5 °C</strong>.</span></div></div>
+
+      <div class="m3-footer">
+        <span>1. VIENNOISERIES FEUILLETÉES & TOURAGE</span>
+        <span>16 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">12 FILMS</div>
+      </div>
+
+      <div class="m3-h2">3. Tourage & Façonnage Nœud</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Tourage 1D + 1S</span><span>12 films (1 Tour Double + 1 Tour Simple). Repos 45 min +2 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Abaisse fine : 2,5 mm</span><span>Bande ~48–50 cm pour éviter tout point lourd en alvéole.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Bandelettes & Fente</span><span>Découper bandelettes, fendre axialement sans couper le bout.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Roulage en turban</span><span>Enrouler feuillets tranchés vers l'extérieur en moules graissés.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Moules</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">2,5 mm</div><div class="lbl">Abaisse fine</div></div><div class="m3-big-box"><div class="val">80 g brut</div><div class="lbl">Poids cru</div></div><div class="m3-big-box"><div class="val">122–125 pcs</div><div class="lbl">Par bac</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Orientation feuillets</span><span>Feuilletage tranché orienté <strong>vers le haut</strong> dans l'alvéole.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Enrobage à chaud</span><span>Démouler brûlant sur grille et rouler au sucre vanillé.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Directe (Silicone / Métal)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">165–170 °C</div><div class="lbl">Four ventilé</div></div><div class="m3-big-box"><div class="val">3 s</div><div class="lbl">Buée départ</div></div><div class="m3-big-box"><div class="val">20–22 min</div><div class="lbl">Silicone (17–19 métal)</div></div></div>
+
+      <div class="m3-alert">OUVRIR LES OURAS À 16–17 MIN (14 MIN MÉTAL) • DÉMOULER BRÛLANT DÈS SORTIE</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • V-PLF-07</span>
+        <span>17 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">KOUIGN-AMANN BRETON PAC</div>
+        <div class="m3-badge">V-KOU-01 • 88 INDIV / BAC</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table compact">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Bac (5 000 g dét.)</th><th class="num">5 Bacs (25 000 g dét.)</th><th class="num">10 Bacs (50 000 g dét.)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Farine T65 Tradition pure</td><td class="num">2 750 g</td><td class="num">13 750 g</td><td class="num">27 500 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Eau glacée (+0,5 °C) / Glace</td><td class="num">1 420 g</td><td class="num">7 100 g</td><td class="num">14 200 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre semoule cuve</td><td class="num">50 g</td><td class="num">250 g</td><td class="num">500 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26 %</td><td class="num">70 g</td><td class="num">350 g</td><td class="num">700 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant S500 Kimo Short</td><td class="num">70 g</td><td class="num">350 g</td><td class="num">700 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Vinaigre blanc d'alcool (8°)</td><td class="num">15 g</td><td class="num">75 g</td><td class="num">150 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin d'atelier</td><td class="num">50 g</td><td class="num">250 g</td><td class="num">500 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Levure fraîche L'Hirondelle Or</td><td class="num">165 g</td><td class="num">825 g</td><td class="num">1 650 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Margarine Opal cuve (ou beurre)</td><td class="num">410 g</td><td class="num">2 050 g</td><td class="num">4 100 g</td></tr><tr class="subtotal"><td>DÉTREMPE CRYO AU BAC</td><td class="num">5 000 g pile</td><td class="num">25 000 g pile</td><td class="num">50 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Beurre Tourage Debic (plaques 2 kg)</td><td class="num">2 000 g</td><td class="num">10 000 g</td><td class="num">20 000 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Sucre semoule (Ratio d'Or)</td><td class="num">1 800 g</td><td class="num">9 000 g</td><td class="num">18 000 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Fleur de sel de Guérande</td><td class="num">20 g</td><td class="num">100 g</td><td class="num">200 g</td></tr><tr><td><span class="m3-dot "></span>BLOC BEURRE MANIÉ SUCRÉ</td><td class="num">3 820 g pile</td><td class="num">19 100 g pile</td><td class="num">38 200 g pile</td></tr><tr><td><span class="m3-dot "></span>PÂTON COMPLET PRÊT AU TOURAGE</td><td class="num">8 820 g pile</td><td class="num">44 100 g pile</td><td class="num">88 200 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Cassonade (fond de moule)</td><td class="num">PM</td><td class="num">PM</td><td class="num">PM</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Pétrissage & Masse Sucre-Beurre</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Frasage : 7 min V1</span><span>Ingrédients bleus, eau glacée. Zéro pointage.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Pétrissage : 3–4 min V2</span><span>Sortie cuve <strong>20–21 °C</strong>. Galette 3 cm.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Flash : 20 min à -35 °C</span><span>Bloquer à cœur sous +4 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Plaque Sucre-Beurre</span><span>2 000 g beurre 84 % + 1 800 g sucre + 20 g fleur de sel (+4 °C).</span></div></div>
+
+      <div class="m3-footer">
+        <span>1. VIENNOISERIES FEUILLETÉES & TOURAGE</span>
+        <span>18 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">9 FILMS</div>
+      </div>
+
+      <div class="m3-h2">3. Tourage : 2 Tours Simples</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Enchâssement</span><span>Envelopper la plaque sucre-beurre (3 820 g) dans la détrempe.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. 1er Tour Simple (10 mm)</span><span>Plier en 3. Repos <strong>15 min à +2 °C</strong>.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. 2e Tour Simple (8 mm)</span><span>Pivot 90°, plier en 3. Drossage des chants.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Flash Moules : 45 min -35 °C</span><span>Démouler gelé, stocker -18 °C. Décongeler 12 h à +4 °C.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Pousse Douce</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">6 mm / 4 mm</div><div class="lbl">Indiv / Partage</div></div><div class="m3-big-box"><div class="val">100 g / 400 g</div><div class="lbl">Indiv / 4 pers.</div></div><div class="m3-big-box"><div class="val">88 / 22 pcs</div><div class="lbl">Par bac 8,82 kg</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Pousse 23–24 °C max</span><span>2 h à 2 h 30 (75 % HR) en moule silicone avec cassonade au fond.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Grille permanente</span><span>Feuille sulfurisée + grille inox posée dessus avant enfournement.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Sous Grille Permanente</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">200 -> 175 °C</div><div class="lbl">Flash 1 min -> 175 °C</div></div><div class="m3-big-box"><div class="val">Oura fermé</div><div class="lbl">Puis ouvert 5–6 min</div></div><div class="m3-big-box"><div class="val">24–30 min</div><div class="lbl">Selon format</div></div></div>
+
+      <div class="m3-alert">OURAS À FOND LES 5–6 DERNIÈRES MIN • RETOURNER SUR GRILLE APRÈS 4–6 MIN DE REPOS</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • V-KOU-01</span>
+        <span>19 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">FEUILLETAGE INVERSÉ UNIVERSEL</div>
+        <div class="m3-badge">P-FEU-01 • 4 PÂTONS (29,14 KG)</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Pâton (7 285 g net)</th><th class="num">2 Pâtons (14 570 g net)</th><th class="num">4 Pâtons / 1 Carton (29 140 g)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Beurre Tourage Debic 82 % (Michard 6191)</td><td class="num">2 500 g</td><td class="num">5 000 g</td><td class="num">10 000 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine T65 Tradition pure</td><td class="num">750 g</td><td class="num">1 500 g</td><td class="num">3 000 g</td></tr><tr><td><span class="m3-dot "></span>BLOC 1 • BEURRE MANIÉ (EXTÉRIEUR)</td><td class="num">3 250 g pile</td><td class="num">6 500 g pile</td><td class="num">13 000 g pile</td></tr><tr><td><span class="m3-dot dot-2"></span>Farine T65 Tradition pure</td><td class="num">2 500 g</td><td class="num">5 000 g</td><td class="num">10 000 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Margarine OPAL cuve (Michard 3825) en dés</td><td class="num">250 g</td><td class="num">500 g</td><td class="num">1 000 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Eau purifiée glacée (+2 °C)</td><td class="num">1 200 g</td><td class="num">2 400 g</td><td class="num">4 800 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Fleur de sel de Guérande (ou sel fin)</td><td class="num">65 g</td><td class="num">130 g</td><td class="num">260 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Vinaigre blanc d'alcool 8°</td><td class="num">20 g</td><td class="num">40 g</td><td class="num">80 g</td></tr><tr class="subtotal"><td>BLOC 2 • DÉTREMPE (INTÉRIEUR)</td><td class="num">4 035 g pile</td><td class="num">8 070 g pile</td><td class="num">16 140 g pile</td></tr><tr><td><span class="m3-dot "></span>PÂTON FEUILLETÉ COMPLET (48 STRATES)</td><td class="num">7 285 g pile</td><td class="num">14 570 g pile</td><td class="num">29 140 g pile</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Beurre Manié & Détrempe (J-1)</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Beurre Manié (13 000 g)</span><span>Beurre Debic 82 % (+12/+14 °C) + farine. Cadrer 4 × 3 250 g à +4 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Margarine OPAL cuve</span><span>Dés froids (+16/+18 °C) en détrempe. Zéro fonte.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Détrempe (16 140 g)</span><span>Frasage court sans élasticité. Cadrer 4 × 4 035 g à +4 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Règle thermique</span><span>Jamais de froid négatif entre tours : garder pâton à +10/+12 °C.</span></div></div>
+
+      <div class="m3-footer">
+        <span>1. VIENNOISERIES FEUILLETÉES & TOURAGE</span>
+        <span>20 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">48 STRATES</div>
+      </div>
+
+      <div class="m3-h2">3. Conduite 3 Tours (1S + 2D)</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Enchâssement inversé</span><span>Détrempe (4 035 g) enfermée dans le beurre manié (3 250 g).</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. 1er Tour Simple (3 plis)</span><span>Allonger à 8 mm par passes ≤ 20 %. Pivoter 90°.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. 2e Tour Double (4 plis)</span><span>Plier en portefeuille. Repos <strong>1 h 30–2 h à +4 °C</strong>.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. 3e Tour Double (4 plis)</span><span>Pivot 90°, allonger 8 mm, plier en 4. Maturation 12–24 h à +4 °C.</span></div></div>
+
+      <div class="m3-h2">4. Abaisse en Croix & Rognures</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">3,0 mm</div><div class="lbl">Galettes / Tartes</div></div><div class="m3-big-box"><div class="val">7 285 g</div><div class="lbl">Poids 1 pâton</div></div><div class="m3-big-box"><div class="val">48 strates</div><div class="lbl">Feuilletage pur</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Laminage en croix</span><span>Passes ≤ 20 %. Laisser flotter <strong>15 min sur tapis</strong> avant découpe.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Rognures zéro déchet</span><span>Réunir à plat, repos 2 h à +4 °C, abaisser à 2,5–3,0 mm.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Référence (Feuilletage)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">185 °C</div><div class="lbl">Four ventilé / sole</div></div><div class="m3-big-box"><div class="val">Oura ouvert</div><div class="lbl">Fin de cuisson</div></div><div class="m3-big-box"><div class="val">25–45 min</div><div class="lbl">Selon garniture</div></div></div>
+
+      <div class="m3-alert">ZÉRO FROID NÉGATIF ENTRE TOURS • REPOS 15 MIN SUR TAPIS AVANT DÉCOUPE</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • P-FEU-01</span>
+        <span>21 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">PAIN VIENNOIS NATURE PAC</div>
+        <div class="m3-badge">V-VIE-01 • 20 PCS / BAC</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table compact">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Bac (20 pcs / 5 600 g)</th><th class="num">10 Bacs (200 pcs / 56 000 g)</th><th class="num">20 Bacs (400 pcs / 112 000 g)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Farine Gruau Rouge T45</td><td class="num">1 760 g</td><td class="num">17 600 g</td><td class="num">35 200 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine T65 Tradition pure</td><td class="num">754 g</td><td class="num">7 540 g</td><td class="num">15 090 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Eau très froide (+1 °C)</td><td class="num">955 g</td><td class="num">9 550 g</td><td class="num">19 110 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Œufs entiers liquides past.</td><td class="num">453 g</td><td class="num">4 530 g</td><td class="num">9 050 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Pâte Fermentée Viennoise (PFV)</td><td class="num">503 g</td><td class="num">5 030 g</td><td class="num">10 060 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre cristal semoule</td><td class="num">302 g</td><td class="num">3 020 g</td><td class="num">6 040 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Trimoline (Sucre inverti)</td><td class="num">101 g</td><td class="num">1 010 g</td><td class="num">2 010 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26 %</td><td class="num">75 g</td><td class="num">750 g</td><td class="num">1 510 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin d'atelier</td><td class="num">50 g</td><td class="num">500 g</td><td class="num">1 010 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Levure fraîche L'Hirondelle Or</td><td class="num">113 g</td><td class="num">1 130 g</td><td class="num">2 260 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant S500 Kimo Short</td><td class="num">38 g</td><td class="num">380 g</td><td class="num">750 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant Puratos Soft'r</td><td class="num">38 g</td><td class="num">380 g</td><td class="num">750 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Extrait de vanille liquide</td><td class="num">5 g</td><td class="num">50 g</td><td class="num">100 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Margarine OPALE cuve</td><td class="num">453 g</td><td class="num">4 530 g</td><td class="num">9 060 g</td></tr><tr class="subtotal"><td>PÂTE AU BAC (280 G CRU)</td><td class="num">5 600 g pile</td><td class="num">56 000 g pile</td><td class="num">112 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Dorure Végétale au pistolet</td><td class="num">50 g</td><td class="num">500 g</td><td class="num">1 000 g</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Pétrissage Haute Rétention</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Frasage : 5 min V1</span><span>Ingrédients bleus en cuve avec couple Soft'r / Kimo.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Pétrissage : 7–8 min V2</span><span>4 min lissage + 3–4 min jusqu'au <strong>voile complet</strong>.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sortie cuve : 19–21 °C</span><span>Pointage en cuve filmée : <strong>15–20 min</strong> à 20–22 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Division : 5 600 g / bac</span><span>Diviser 20 parts de 280 g. Détente 8–10 min sous bâche.</span></div></div>
+
+      <div class="m3-footer">
+        <span>2. VIENNOISERIE GÉNÉRALE & PÂTES LEVÉES</span>
+        <span>22 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">MÉTHODE DIRECTE</div>
+      </div>
+
+      <div class="m3-h2">3. Façonnage & Stocks PAC</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Façonnage & Scarification</span><span>Façonner en baguettes 22–24 cm. Dorer avant cellule/étuve.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Stock 1 (Cru non poussé)</span><span>Flash <strong>35 min à -35 °C</strong> -> stockage à -18 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Pousse (26 °C / 80 % HR)</span><span><strong>1 h 45 à 2 h 00</strong>. Puis 10 min à +4 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Stock 2 PAC (Prêt-à-cuire)</span><span>Flash -35 °C jusqu'à <strong>-10 °C à cœur</strong> -> -18 °C.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Rendement</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">280 g cru</div><div class="lbl">~266 g cuit</div></div><div class="m3-big-box"><div class="val">22–24 cm</div><div class="lbl">Longueur pièce</div></div><div class="m3-big-box"><div class="val">20 pcs / bac</div><div class="lbl">10 / plaque</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1re Dorure Végétale</span><span>Appliquer au pinceau avant mise en cellule ou en étuve.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Décongélation Stock 1</span><span>Si départ cru gelé : 8–10 h à +2/+4 °C avant étuve.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Directe Congelé (-18 °C)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">180 -> 165 °C</div><div class="lbl">Préchauffage -> Régul.</div></div><div class="m3-big-box"><div class="val">Oura fermé</div><div class="lbl">11 min strictes</div></div><div class="m3-big-box"><div class="val">11 min</div><div class="lbl">Temps exact</div></div></div>
+
+      <div class="m3-alert">ZÉRO DÉCONGÉLATION • OURAS STRICTEMENT FERMÉS PENDANT LES 11 MINUTES</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • V-VIE-01</span>
+        <span>23 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">PAIN VIENNOIS CHOCOLAT PAC</div>
+        <div class="m3-badge">V-VIE-02 • 40 PCS / BAC</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table compact">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Bac (40 pcs / 5 600 g)</th><th class="num">10 Bacs (400 pcs / 56 000 g)</th><th class="num">20 Bacs (800 pcs / 112 000 g)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Farine Gruau Rouge T45</td><td class="num">1 576 g</td><td class="num">15 760 g</td><td class="num">31 520 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine T65 Tradition pure</td><td class="num">676 g</td><td class="num">6 760 g</td><td class="num">13 510 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Eau très froide (+1 °C)</td><td class="num">856 g</td><td class="num">8 560 g</td><td class="num">17 110 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Œufs entiers liquides past.</td><td class="num">405 g</td><td class="num">4 050 g</td><td class="num">8 110 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Pâte Fermentée Viennoise (PFV)</td><td class="num">450 g</td><td class="num">4 500 g</td><td class="num">9 010 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre cristal semoule</td><td class="num">270 g</td><td class="num">2 700 g</td><td class="num">5 400 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Trimoline (Sucre inverti)</td><td class="num">90 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26 %</td><td class="num">68 g</td><td class="num">680 g</td><td class="num">1 350 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin d'atelier</td><td class="num">45 g</td><td class="num">450 g</td><td class="num">900 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Levure fraîche L'Hirondelle Or</td><td class="num">101 g</td><td class="num">1 010 g</td><td class="num">2 030 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant S500 Kimo Short</td><td class="num">34 g</td><td class="num">340 g</td><td class="num">670 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant Puratos Soft'r</td><td class="num">34 g</td><td class="num">340 g</td><td class="num">680 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Extrait de vanille liquide</td><td class="num">5 g</td><td class="num">50 g</td><td class="num">90 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Margarine OPALE cuve</td><td class="num">405 g</td><td class="num">4 050 g</td><td class="num">8 110 g</td></tr><tr><td><span class="m3-dot "></span>PÂTE NATURE BASE</td><td class="num">5 015 g</td><td class="num">50 150 g</td><td class="num">100 290 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Pépites chocolat noir 50 % (+4 °C)</td><td class="num">585 g</td><td class="num">5 850 g</td><td class="num">11 710 g</td></tr><tr><td><span class="m3-dot "></span>PÂTE CHOCOLATÉE AU BAC</td><td class="num">5 600 g pile</td><td class="num">56 000 g pile</td><td class="num">112 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Dorure Végétale au pistolet</td><td class="num">50 g</td><td class="num">500 g</td><td class="num">1 000 g</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Pétrissage Anti-Marbrage</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Frasage : 5 min V1</span><span>Ingrédients bleus en cuve. Température cible stricte.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Pétrissage : 4 min V2</span><span>Ajouter margarine Opale tempérée à 14–16 °C en petits dés.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Pépites : 45–60 s en V1</span><span>Repasser en <strong>1re vitesse lente</strong> pour zéro marbrage.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sortie : 19–21 °C</span><span>Pointage cuve filmée 15–20 min. Bacs de 5 600 g.</span></div></div>
+
+      <div class="m3-footer">
+        <span>2. VIENNOISERIE GÉNÉRALE & PÂTES LEVÉES</span>
+        <span>24 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">MÉTHODE DIRECTE</div>
+      </div>
+
+      <div class="m3-h2">3. Division 20×2 & Stocks PAC</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Division 20×2</span><span>Couper 20 pâtons de 280 g en 2 -> <strong>40 pièces de 140 g</strong>.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Stock 1 (Cru non poussé)</span><span>Flash <strong>35 min à -35 °C</strong> -> stockage à -18 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Pousse (26 °C / 80 % HR)</span><span><strong>1 h 30 à 1 h 45</strong>. Puis 10 min à +4 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Stock 2 PAC (Prêt-à-cuire)</span><span>Flash -35 °C jusqu'à <strong>-10 °C à cœur</strong> -> -18 °C.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Rendement</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">140 g cru</div><div class="lbl">~133 g cuit</div></div><div class="m3-big-box"><div class="val">14–16 cm</div><div class="lbl">Longueur pièce</div></div><div class="m3-big-box"><div class="val">40 pcs / bac</div><div class="lbl">18 / plaque</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Détente avant façonnage</span><span>8–10 min sous bâche plastique étanche sur tour inox.</span></div><div class="m3-chrono-item"><span class="m3-step-head">1re Dorure Végétale</span><span>Passer au pinceau avant mise en cellule ou étuve.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Directe Congelé (-18 °C)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">180 -> 165 °C</div><div class="lbl">Préchauffage -> Régul.</div></div><div class="m3-big-box"><div class="val">Oura fermé</div><div class="lbl">9 min strictes</div></div><div class="m3-big-box"><div class="val">9 min</div><div class="lbl">Temps exact</div></div></div>
+
+      <div class="m3-alert">PÉPITES EN V1 LENTE 45–60 S MAX • OURAS STRICTEMENT FERMÉS PENDANT 9 MIN</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • V-VIE-02</span>
+        <span>25 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">BRIOCHE INDIVIDUELLE SUCRE PAC</div>
+        <div class="m3-badge">V-BRI-01 • 80 PCS / BAC</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table compact">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Bac (80 pcs 75g / 6 000 g)</th><th class="num">10 Bacs (800 pcs / 60 000 g)</th><th class="num">20 Bacs (1600 pcs / 120 000 g)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Farine Gruau Rouge T45</td><td class="num">2 953 g</td><td class="num">29 530 g</td><td class="num">59 050 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Eau très froide (+1 °C)</td><td class="num">768 g</td><td class="num">7 680 g</td><td class="num">15 350 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Œufs entiers liquides past.</td><td class="num">827 g</td><td class="num">8 270 g</td><td class="num">16 540 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre cristal semoule</td><td class="num">413 g</td><td class="num">4 130 g</td><td class="num">8 270 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Trimoline (Sucre inverti)</td><td class="num">89 g</td><td class="num">890 g</td><td class="num">1 770 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26 %</td><td class="num">118 g</td><td class="num">1 180 g</td><td class="num">2 360 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin d'atelier</td><td class="num">62 g</td><td class="num">620 g</td><td class="num">1 240 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Levure fraîche L'Hirondelle Or</td><td class="num">142 g</td><td class="num">1 420 g</td><td class="num">2 830 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant S500 Kimo Short</td><td class="num">44 g</td><td class="num">440 g</td><td class="num">890 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Améliorant Puratos Soft'r</td><td class="num">44 g</td><td class="num">440 g</td><td class="num">890 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Extrait de vanille liquide</td><td class="num">9 g</td><td class="num">90 g</td><td class="num">180 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Huile de colza neutre</td><td class="num">531 g</td><td class="num">5 310 g</td><td class="num">10 630 g</td></tr><tr class="subtotal"><td>PÂTE AU BAC (75 G CRU)</td><td class="num">6 000 g pile</td><td class="num">60 000 g pile</td><td class="num">120 000 g pile</td></tr><tr><td><span class="m3-dot dot-3"></span>Sucre Grain n°10 (Perlé)</td><td class="num">560 g</td><td class="num">5 600 g</td><td class="num">11 200 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Dorure Spéciale Bamix</td><td class="num">100 g</td><td class="num">1 000 g</td><td class="num">2 000 g</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Pétrissage & Pointage Froid</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Frasage : 5 min V1</span><span>Ingrédients bleus avec couple Kimo / Soft'r.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Pétrissage : 4 + 6–7 min V2</span><span>4 min V2 puis incorporer huile de colza, 6–7 min V2.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sortie cuve : 20–22 °C</span><span>Pointer <strong>20 min à 20–22 °C</strong> sous film étanche.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Froid division : 25 min +4 °C</span><span>Figer la pâte en bac 6 000 g pour coupe nette.</span></div></div>
+
+      <div class="m3-footer">
+        <span>2. VIENNOISERIE GÉNÉRALE & PÂTES LEVÉES</span>
+        <span>26 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">COLZA • 75 G</div>
+      </div>
+
+      <div class="m3-h2">3. Division 20×4 & Blocage PAC</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Division 20×4</span><span>20 pâtons de 300 g coupés en 4 -> <strong>80 boules de 75 g</strong>.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Boulage & Plaquage</span><span>Bouler serré, poser 24 pièces par plaque 60×40.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Pousse (26 °C / 80 % HR)</span><span><strong>1 h 45 à 2 h 00</strong>. Puis 10 min à +4 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Dorure, Grainage & PAC</span><span>Dorer (Bamix), sucrer gros grains. Flash <strong>-10 °C cœur</strong>.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Option Stock 1</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">75 g cru</div><div class="lbl">~75 g cuit sucré</div></div><div class="m3-big-box"><div class="val">24 pcs</div><div class="lbl">Par plaque 60×40</div></div><div class="m3-big-box"><div class="val">80 pcs / bac</div><div class="lbl">Bac 6 000 g</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Décongélation Stock 1</span><span>Si départ cru gelé : 8–10 h à +4 °C avant d'entrer en étuve.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sucre perlé</span><span>Déposer généreusement juste après dorure avant flash.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Directe Congelé (-18 °C)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">180 -> 165 °C</div><div class="lbl">Préchauffage -> Régul.</div></div><div class="m3-big-box"><div class="val">Oura ouvert</div><div class="lbl">En continu</div></div><div class="m3-big-box"><div class="val">11–13 min</div><div class="lbl">Temps total</div></div></div>
+
+      <div class="m3-alert">OURAS GRANDS OUVERTS EN CONTINU POUR SÉCHER LE DÔME ET GARDER LE SUCRE SEC</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • V-BRI-01</span>
+        <span>27 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">FRANGIPANE 80/20 & GALETTES PAC</div>
+        <div class="m3-badge">P-FRA-01 • INSERTS -18 °C</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">Lot Std (10 300 g)</th><th class="num">Double Lot (20 600 g)</th><th class="num">Quadruple Lot (41 200 g)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot "></span>Eau très froide (+10 °C)</td><td class="num">1 500 g</td><td class="num">3 000 g</td><td class="num">6 000 g</td></tr><tr><td><span class="m3-dot "></span>Poudre crème à froid Staufim</td><td class="num">600 g</td><td class="num">1 200 g</td><td class="num">2 400 g</td></tr><tr class="subtotal"><td>SOUS-TOTAL PÂTISSIÈRE (20,4 %)</td><td class="num">2 100 g pile</td><td class="num">4 200 g pile</td><td class="num">8 400 g pile</td></tr><tr><td><span class="m3-dot "></span>Margarine OPAL cuve (Michard 3825) souple (18 °C)</td><td class="num">2 000 g</td><td class="num">4 000 g</td><td class="num">8 000 g</td></tr><tr><td><span class="m3-dot "></span>Sucre glace tamisé (Poudre fine)</td><td class="num">2 000 g</td><td class="num">4 000 g</td><td class="num">8 000 g</td></tr><tr><td><span class="m3-dot "></span>Œufs entiers liquides pasteurisés</td><td class="num">1 600 g</td><td class="num">3 200 g</td><td class="num">6 400 g</td></tr><tr><td><span class="m3-dot "></span>Poudre d'amande blanche émondée (100 %)</td><td class="num">2 000 g</td><td class="num">4 000 g</td><td class="num">8 000 g</td></tr><tr><td><span class="m3-dot "></span>Farine T65 Tradition pure (Liant structure)</td><td class="num">420 g</td><td class="num">840 g</td><td class="num">1 680 g</td></tr><tr><td><span class="m3-dot "></span>Poudre à crème (Liant fondant & vanille)</td><td class="num">180 g</td><td class="num">360 g</td><td class="num">720 g</td></tr><tr class="subtotal"><td>SOUS-TOTAL CRÈME D'AMANDE (79,6 %)</td><td class="num">8 200 g pile</td><td class="num">16 400 g pile</td><td class="num">32 800 g pile</td></tr><tr><td><span class="m3-dot "></span>MASSE FRANGIPANE FINIE (100 % AMANDE)</td><td class="num">10 300 g pile</td><td class="num">20 600 g pile</td><td class="num">41 200 g pile</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Préparation Frangipane 80/20</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Crème d'amande (Feuille)</span><span>Beurre pommade + sucre + poudre d'amandes + farine T65 + œufs.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sans foisonnement</span><span>Mélanger en V1 lente pour éviter le gonflement excessif au four.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Assemblage 80 / 20</span><span>Incorporer la crème pâtissière froide lissée au mélange amande.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Inserts biseautés -18 °C</span><span>Pocher douille n°14, congeler à -18 °C sur Silpat.</span></div></div>
+
+      <div class="m3-footer">
+        <span>3. PÂTISSERIE BOULANGÈRE & ÉPIPHANIE</span>
+        <span>28 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">CYCLE J / J+1</div>
+      </div>
+
+      <div class="m3-h2">3. Montage Galettes (Cycle J / J+1)</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Montage sur Silpat</span><span>Disque feuilletage inversé 3 mm + insert gelé + fève.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Soudure à l'EAU PURE</span><span>Humidifier le pourtour à l'eau, poser le chapeau, chiqueter.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Repos nuit à +4 °C</span><span>Mettre en échelle <strong>12 à 15 h à +4 °C</strong> + 1re dorure.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Rayage & Flash -35 °C</span><span>Rayer à 45° (0,5 mm) + 4–5 cheminées. Flash 40 min (-10 °C cœur).</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Vitrification</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">3,0 mm</div><div class="lbl">Feuilletage inversé</div></div><div class="m3-big-box"><div class="val">4 cm</div><div class="lbl">Cales Felder four</div></div><div class="m3-big-box"><div class="val">30° Brix</div><div class="lbl">Sirop miroir</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Sirop vitrification</span><span>500 g eau + 600 g sucre + 100 g glucose : bouillir 1 min.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2e Dorure</span><span>Appliquer juste avant rayage après sortie d'échelle +4 °C.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Sous Cales Felder</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">190 -> 165–170 °C</div><div class="lbl">Congelée (175 décong.)</div></div><div class="m3-big-box"><div class="val">Oura ouvert</div><div class="lbl">12–15 dernières min</div></div><div class="m3-big-box"><div class="val">42–50 min</div><div class="lbl">35–42 min décongelée</div></div></div>
+
+      <div class="m3-alert">SOUDURE À L'EAU PURE • CALES 4 CM • OUVRIR OURAS 12–15 DERNIÈRES MINUTES</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • P-FRA-01</span>
+        <span>29 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">GALETTES POMME & TRIO POIRE-NUTOLADE</div>
+        <div class="m3-badge">P-GAL-02 / 03 • ÉPIPHANIE</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>Composant du Sandwich Étagé</th><th class="num">Individuelle (Ø 12 cm)</th><th class="num">Format 4 Pers (Ø 20 cm)</th><th class="num">Format 6 Pers (Ø 24 cm)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot "></span>Pâte Feuilletée Inversée 3,0 mm</td><td class="num">80 g (2 x 40 g)</td><td class="num">200 g (2 x 100 g)</td><td class="num">280 g (2 x 140 g)</td></tr><tr><td><span class="m3-dot "></span>[1] Frangipane 80/20 Biseautée (socle)</td><td class="num">Poché à la main (PM)</td><td class="num">160 g (Ø 14–16 cm)</td><td class="num">250 g (Ø 16 cm)</td></tr><tr><td><span class="m3-dot "></span>[2] Spirale Nutolade (milieu)</td><td class="num">Poché à la main (PM)</td><td class="num">50 g</td><td class="num">80 g</td></tr><tr><td><span class="m3-dot "></span>[3] Dés Poires égouttées 2 h (dessus)</td><td class="num">Poché à la main (PM)</td><td class="num">70 g</td><td class="num">110 g</td></tr><tr class="total"><td>SOUS-TOTAL GARNITURE NETTE</td><td class="num">PM</td><td class="num">280 g net</td><td class="num">440 g net</td></tr><tr class="total"><td>POIDS TOTAL BRUT CRU</td><td class="num">PM</td><td class="num">480 g</td><td class="num">720 g</td></tr><tr><td><span class="m3-dot "></span>Marge Nue Périphérique</td><td class="num">2,0 cm strict</td><td class="num">2,0 à 3,0 cm</td><td class="num">2,0 à 3,0 cm</td></tr><tr><td><span class="m3-dot "></span>Cheminées d'évacuation</td><td class="num">1 fente centre</td><td class="num">4 fentes centre</td><td class="num">4 fentes centre</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Préparation des Garnitures</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Option Pommes Topfil</span><span>100 % Puratos Topfil Pommes prêt à pocher, tenue parfaite.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Trio Poire-Nutolade</span><span>Socle insert frangipane 80/20 gelé -18 °C (barrière anti-détrempe).</span></div><div class="m3-chrono-item"><span class="m3-step-head">Poires & Nutolade</span><span>Pocher la Nutolade sur l'insert et répartir les dés de poires.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Fonds de pâte</span><span>Disques feuilletage inversé 3,0 mm sur Silpat, <strong>sans semoule</strong>.</span></div></div>
+
+      <div class="m3-footer">
+        <span>3. PÂTISSERIE BOULANGÈRE & ÉPIPHANIE</span>
+        <span>30 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">CYCLE J / J+1</div>
+      </div>
+
+      <div class="m3-h2">3. Assemblage & Workflow J / J+1</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Montage & Soudure</span><span>Fond 3 mm + garniture + fève. Souder à l'eau pure.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Échelle nuit +4 °C</span><span>Stocker <strong>12 à 15 h à +4 °C</strong> pour figer la soudure.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Rayage & 4–5 Évents</span><span>Lame à 45° (prof. 0,5 mm) + 4 à 5 cheminées franches au centre.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Flash -35 °C (40 min)</span><span>Sonde à cœur ≤ -10 °C. Stocker sous film à -18 °C.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Architecture</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">3,0 mm</div><div class="lbl">Abaisse sole/voûte</div></div><div class="m3-big-box"><div class="val">4–5 évents</div><div class="lbl">Cheminées vapeur</div></div><div class="m3-big-box"><div class="val">-18 °C</div><div class="lbl">Stock Épiphanie</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Zéro semoule</span><span>Le Topfil lié et l'insert frangipane suppriment le besoin de semoule.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Chapeau rayé</span><span>Ne jamais percer jusqu'à la garniture hors des 4–5 cheminées.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Directe Congelée (-18 °C)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">165–170 °C</div><div class="lbl">Four ventilé / soles</div></div><div class="m3-big-box"><div class="val">Oura ouvert</div><div class="lbl">12–15 dernières min</div></div><div class="m3-big-box"><div class="val">38–48 min</div><div class="lbl">Selon format</div></div></div>
+
+      <div class="m3-alert">4 À 5 CHEMINÉES OBLIGATOIRES • OUVRIR LES OURAS LES 12–15 DERNIÈRES MINUTES</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • P-GAL-02</span>
+        <span>31 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">GÂTEAU NANTAIS DE VOYAGE</div>
+        <div class="m3-badge">P-NAN-01 • INDIV 100 G / 450 G</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">Petit Lot (10 Indiv / 1 kg)</th><th class="num">Lot Atelier (50 Indiv / 5 kg)</th><th class="num">Grand Lot (150 Indiv / 15 kg)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Margarine OPAL Cake-Cream (Michard 3825)</td><td class="num">230 g</td><td class="num">1 150 g</td><td class="num">3 450 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre glace tamisé</td><td class="num">230 g</td><td class="num">1 150 g</td><td class="num">3 450 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre d'amande blanche</td><td class="num">230 g</td><td class="num">1 150 g</td><td class="num">3 450 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin d'atelier</td><td class="num">4 g</td><td class="num">20 g</td><td class="num">60 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Œufs entiers liquides pasteurisés</td><td class="num">200 g</td><td class="num">1 000 g</td><td class="num">3 000 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Farine T65 conventionnelle BM (Moulin de Cadillac)</td><td class="num">130 g</td><td class="num">650 g</td><td class="num">1 950 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Levure chimique (Baking powder)</td><td class="num">5 g</td><td class="num">25 g</td><td class="num">75 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Rhum ambré agricole 45° ou 54°</td><td class="num">80 g</td><td class="num">400 g</td><td class="num">1 200 g</td></tr><tr class="total"><td>POIDS TOTAL APPAREIL CRU</td><td class="num">1 109 g</td><td class="num">5 545 g</td><td class="num">16 635 g</td></tr><tr><td><span class="m3-dot "></span>Moules individuels aluminium 100 g</td><td class="num">11 pièces</td><td class="num">55 pièces</td><td class="num">165 pièces</td></tr><tr><td><span class="m3-dot "></span>Moules partage aluminium 450 g</td><td class="num">2 pièces</td><td class="num">12 pièces</td><td class="num">36 pièces</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Préparation Batteur (Feuille)</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Crémage doux</span><span>Beurre pommade + sucre + poudre d'amandes en 1re vitesse.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Œufs & Farine</span><span>Incorporer œufs progressivement puis farine en V1 sans corser.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Rhum de masse</span><span>Ajouter le rhum 45° en fin de mélange en V1.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sirop d'imbibage</span><span>Eau + sucre bouillis 1 min, rhum hors feu. Utiliser à 40 °C.</span></div></div>
+
+      <div class="m3-footer">
+        <span>3. PÂTISSERIE BOULANGÈRE & ÉPIPHANIE</span>
+        <span>32 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">RHUM 45°</div>
+      </div>
+
+      <div class="m3-h2">3. Dosage, Punchage & Glaçage</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Moules aluminium</span><span>Pulvériser agent démoulant. Peser 100 g ou 450 g net.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Punchage à chaud</span><span>Imbiber au pinceau dès la sortie du four avec sirop tiède 40 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Glaçage Royal Rhum</span><span>Tiédir rhum + trimoline à 45 °C, dissoudre gélatine essorée.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Nappage & Figeage</span><span>Glacer sur gâteau refroidi. Laisser figer <strong>25 min à l'air libre</strong>.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Conservation</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">100 g / 450 g</div><div class="lbl">Indiv / Partage</div></div><div class="m3-big-box"><div class="val">~40 °C</div><div class="lbl">Sirop punchage</div></div><div class="m3-big-box"><div class="val">21 jours</div><div class="lbl">DLC 18–20 °C</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Couleur cible</span><span>Surface dorée ambrée uniforme, bord légèrement rétracté du moule.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Stockage ambiant</span><span>Sous cloche ou film alimentaire à 18–20 °C jusqu'à 21 jours.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Four Ventilé</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">165 °C</div><div class="lbl">Four ventilé</div></div><div class="m3-big-box"><div class="val">Oura fermé</div><div class="lbl">Toute la cuisson</div></div><div class="m3-big-box"><div class="val">25–28 / 40–45</div><div class="lbl">Min (100 g / 450 g)</div></div></div>
+
+      <div class="m3-alert">OURA FERMÉ TOUTE LA CUISSON • PUNCHER AU SIROP TIÈDE (40 °C) DÈS SORTIE FOUR</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • P-NAN-01</span>
+        <span>33 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">BROOKIE EN CADRES 56×36 CM</div>
+        <div class="m3-badge">B-BRK-01 • 30 PARTS / CADRE</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Cadre (30 p.)</th><th class="num">5 Cadres (150 p.)</th><th class="num">10 Cadres (300 p.)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Chocolat noir 55 % de couverture</td><td class="num">450 g</td><td class="num">2 250 g</td><td class="num">4 500 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Huile de colza raffinée</td><td class="num">450 g</td><td class="num">2 250 g</td><td class="num">4 500 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Œufs entiers liquides</td><td class="num">500 g</td><td class="num">2 500 g</td><td class="num">5 000 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Sucre semoule extra-fin</td><td class="num">600 g</td><td class="num">3 000 g</td><td class="num">6 000 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Farine T65 conventionnelle BM (Moulin de Cadillac)</td><td class="num">180 g</td><td class="num">900 g</td><td class="num">1 800 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Cacao pur 100 % en poudre</td><td class="num">70 g</td><td class="num">350 g</td><td class="num">700 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Sel fin d'atelier</td><td class="num">5 g</td><td class="num">25 g</td><td class="num">50 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Levure chimique (Baking powder)</td><td class="num">5 g</td><td class="num">25 g</td><td class="num">50 g</td></tr><tr><td><span class="m3-dot "></span>TOTAL APPAREIL A (BROWNIE)</td><td class="num">2 260 g</td><td class="num">11 300 g</td><td class="num">22 600 g</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Cookie Laminé & Appareil Brownie</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Cookie (Feuille V1)</span><span>Sabler poudres/matière grasse, œufs V1, pépites 30 s max.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Laminage : 5,5 mm</span><span>Abaisser à 5,5 mm, couper gabarit <strong>56 × 36 cm</strong> (1 200 g). Durcir.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Brownie (Sans foisonner)</span><span>Fondre chocolat 55 % à 45–50 °C. Mélanger V1 homogène.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Coulage en cadre</span><span><strong>2 260 g</strong> brownie au fond + abaisse cookie gelée dessus.</span></div></div>
+
+      <div class="m3-footer">
+        <span>4. BISCUITERIE, CAKES & SNACKING</span>
+        <span>34 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">CADRE 60×40</div>
+      </div>
+
+      <div class="m3-h2">3. Montage, Décadrage & Coupe</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Cadre 56 × 36 × 4 cm</span><span>Posé sur toile Silpat propre sur plaque 60×40.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Tiédissement : 10 min</span><span>À sortie four, attendre 10 min puis décoller au couteau fin.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Figeage : 2 h à +4 °C</span><span>Passage obligatoire en chambre froide pour coupe nette.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Découpe : 30 parts</span><span>Au réglet inox et lame chaude sans écraser le cookie.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Répartition</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">56 × 36 cm</div><div class="lbl">Cadre inox H 4 cm</div></div><div class="m3-big-box"><div class="val">2 260 + 1 200 g</div><div class="lbl">Brownie + Cookie</div></div><div class="m3-big-box"><div class="val">30 parts</div><div class="lbl">Par cadre</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Égalisation brownie</span><span>Lisser à la palette coudée avant de poser l'abaisse cookie gelée.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Zéro chute</span><span>Le gabarit 56×36 cm épouse l'intérieur exact du cadre.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Double Phase</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">175 -> 160–165 °C</div><div class="lbl">Préchauff. -> Régul.</div></div><div class="m3-big-box"><div class="val">Oura 18' F / 8' O</div><div class="lbl">Fermé puis ouvert</div></div><div class="m3-big-box"><div class="val">24–26 min</div><div class="lbl">Temps total</div></div></div>
+
+      <div class="m3-alert">OURAS FERMÉS 18 MIN (CŒUR FONDANT) PUIS OUVERTS 6–8 MIN (COOKIE CROUSTILLANT)</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • B-BRK-01</span>
+        <span>35 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">BROWNIE FONDANT INTENSE CHOCOLAT</div>
+        <div class="m3-badge">B-BRW-01 • 35 CARRÉS / CADRE</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">1 Cadre (35 p.)</th><th class="num">5 Cadres (175 p.)</th><th class="num">10 Cadres (350 p.)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Chocolat noir 55 % de couverture</td><td class="num">600 g</td><td class="num">3 000 g</td><td class="num">6 000 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Huile de colza raffinée</td><td class="num">600 g</td><td class="num">3 000 g</td><td class="num">6 000 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Œufs entiers liquides</td><td class="num">660 g</td><td class="num">3 300 g</td><td class="num">6 600 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Extrait de café pur Trablit</td><td class="num">5 g</td><td class="num">25 g</td><td class="num">50 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Sucre cristal semoule</td><td class="num">750 g</td><td class="num">3 750 g</td><td class="num">7 500 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Sucre inverti (Trimoline - Disgroup 00021913)</td><td class="num">50 g</td><td class="num">250 g</td><td class="num">500 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Farine T65 conventionnelle BM (Moulin de Cadillac)</td><td class="num">235 g</td><td class="num">1 175 g</td><td class="num">2 350 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Cacao pur 100 % en poudre</td><td class="num">90 g</td><td class="num">450 g</td><td class="num">900 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Sel fin d'atelier</td><td class="num">5 g</td><td class="num">25 g</td><td class="num">50 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Levure chimique (Baking powder)</td><td class="num">5 g</td><td class="num">25 g</td><td class="num">50 g</td></tr><tr><td><span class="m3-dot "></span>TOTAL BROWNIE NATURE COULÉ</td><td class="num">3 000 g</td><td class="num">15 000 g</td><td class="num">30 000 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Cerneaux de noix brisures (Disgroup 00021037)</td><td class="num">+ 400 g</td><td class="num">+ 2 000 g</td><td class="num">+ 4 000 g</td></tr><tr><td><span class="m3-dot "></span>TOTAL AVEC CERNEAUX DE NOIX</td><td class="num">3 400 g</td><td class="num">17 000 g</td><td class="num">34 000 g</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Appareil au Batteur (Feuille)</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Fonte chocolat : 45–50 °C</span><span>Chocolat noir 55 % fondu + huile de colza émulsionnée au fouet.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Mélange sans foisonner</span><span>Tourner <strong>1 à 2 min en 1re vitesse</strong> uniquement.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Noix & Pépites</span><span>Incorporer en fin de mélange en V1 sur quelques tours.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Pesée sur balance</span><span>Poser plaque + Silpat + cadre 56×36 sur balance tarée.</span></div></div>
+
+      <div class="m3-footer">
+        <span>4. BISCUITERIE, CAKES & SNACKING</span>
+        <span>36 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">CADRE 56×36</div>
+      </div>
+
+      <div class="m3-h2">3. Coulage, Cuisson & Découpe</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Coulage : 3 000 g net</span><span>Verser exactement 3 000 g par cadre, lisser à la palette.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Décadrage à chaud</span><span>Repos <strong>10 min</strong> sortie four, passer couteau fin, lever cadre.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Figeage : 1–2 h à +4 °C</span><span>Indispensable en chambre froide avant découpe.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Découpe : 35 carrés</span><span>5 × 7 parts nettes de <strong>85 g brut</strong> (lame chaude).</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Rendement</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">3 000 g net</div><div class="lbl">Par cadre 56×36</div></div><div class="m3-big-box"><div class="val">85 g brut</div><div class="lbl">Carré unitaire</div></div><div class="m3-big-box"><div class="val">35 carrés</div><div class="lbl">Zéro chute</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Test fin de cuisson</span><span>Le centre doit rester <strong>légèrement tremblotant</strong> sous le doigt.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Cadence lot</span><span>5 cadres = 175 parts • 10 cadres = 350 parts.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Douce (Oura Fermé)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">170 -> 160 °C</div><div class="lbl">Préchauff. -> Régul.</div></div><div class="m3-big-box"><div class="val">Oura fermé</div><div class="lbl">Toute la cuisson</div></div><div class="m3-big-box"><div class="val">22–25 min</div><div class="lbl">Selon charge</div></div></div>
+
+      <div class="m3-alert">OURAS RIGOUREUSEMENT FERMÉS TOUTE LA CUISSON • CENTRE LÉGÈREMENT TREMBLOTANT</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • B-BRW-01</span>
+        <span>37 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">COOKIES CLASSIQUES & NOISETTE</div>
+        <div class="m3-badge">B-CKI-01 • CALIBRE 80 G</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>Ingrédient d'Atelier</th><th class="num">Cuve 80 kg (1 000 p.)</th><th class="num">Cuve 160 kg (2 000 p.)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Matière Grasse OPALE (ou Beurre)</td><td class="num">14 500 g</td><td class="num">29 000 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre roux Cassonade (68% sucres)</td><td class="num">10 000 g</td><td class="num">20 000 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre blanc semoule (32% sucres)</td><td class="num">4 800 g</td><td class="num">9 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Gros sel de Guérande</td><td class="num">600 g</td><td class="num">1 200 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Œufs entiers liquides</td><td class="num">6 400 g</td><td class="num">12 800 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Extrait naturel de vanille liquide</td><td class="num">250 g</td><td class="num">500 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Farine T65 conventionnelle BM (Moulin de Cadillac)</td><td class="num">22 000 g</td><td class="num">44 000 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Poudre à crème vanillée</td><td class="num">1 900 g</td><td class="num">3 800 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Levure chimique (Baking powder)</td><td class="num">700 g</td><td class="num">1 400 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Pépites chocolat noir 50 %</td><td class="num">19 100 g</td><td class="num">38 200 g</td></tr><tr><td><span class="m3-dot "></span>TOTAL MASSE CUVE CLASSIQUE</td><td class="num">80 250 g (1 000 p.)</td><td class="num">160 500 g (2 000 p.)</td></tr><tr><td><span class="m3-dot dot-3"></span>Pépites chocolat + Noisettes</td><td class="num">14 100g + 5 000g</td><td class="num">28 200g + 10 000g</td></tr><tr><td><span class="m3-dot dot-3"></span>Poudre de cacao pur 100 %</td><td class="num">300 g</td><td class="num">600 g</td></tr><tr><td><span class="m3-dot "></span>TOTAL MASSE CUVE NOISETTE</td><td class="num">80 550 g (1 000 p.)</td><td class="num">161 100 g (2 000 p.)</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Sablage Batteur (Feuille V1)</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Sablage : 2 min max V1</span><span>Margarine OPALE + cassonade + sucre blanc + gros sel (zéro foisonnement).</span></div><div class="m3-chrono-item"><span class="m3-step-head">Liquides : 45–60 s V1</span><span>Verser œufs liquides et émulsionner brièvement en V1.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Frasage poudres</span><span>Ajouter farines + levure chimique tamisées en V1.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Inclusions : 30 s V1</span><span>Pépites chocolat / noisettes réparties sans frictionner.</span></div></div>
+
+      <div class="m3-footer">
+        <span>4. BISCUITERIE, CAKES & SNACKING</span>
+        <span>38 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">PAC -18 °C</div>
+      </div>
+
+      <div class="m3-h2">3. Dressage Coupe-Fil & Flash PAC</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Calibrage 80 g cru</span><span>Dresser au coupe-fil ou portionner à 80 g réguliers sur Silpat.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Flash : 35 min à -35 °C</span><span>Congeler les plaques chargées en cellule flash.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Stockage -18 °C</span><span>Décoller et conditionner en cartons sous housse étanche.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Départ four -18 °C</span><span>Enfourner directement congelé sur toile Silpat, zéro décongélation.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Poids</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">80 g cru</div><div class="lbl">Portion dressée</div></div><div class="m3-big-box"><div class="val">72–74 g</div><div class="lbl">Poids cuit visé</div></div><div class="m3-big-box"><div class="val">15 min</div><div class="lbl">Figeage sur plaque</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Aspect sortie four</span><span>Pourtour blond ambré doré, cœur encore souple au toucher.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Ne pas toucher chauds</span><span>Laisser figer <strong>15 min sur plaque</strong> avant transfert.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Directe Congelé (-18 °C)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">180 -> 165 °C</div><div class="lbl">Préchauff. -> Régul.</div></div><div class="m3-big-box"><div class="val">Oura ouvert</div><div class="lbl">En continu</div></div><div class="m3-big-box"><div class="val">13–14 min</div><div class="lbl">Chrono</div></div></div>
+
+      <div class="m3-alert">OURAS OUVERTS EN CONTINU • NE JAMAIS TOUCHER CHAUDS (FIGEAGE 15 MIN SUR PLAQUE)</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • B-CKI-01</span>
+        <span>39 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">MUFFINS ATELIER PÉPITES & CŒUR</div>
+        <div class="m3-badge">B-MUF-01 / 02 • 120 G</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>INGRÉDIENT</th><th class="num">1 PLAQUE (24 P.)</th><th class="num">5 PLAQUES (120 P.)</th><th class="num">10 PLAQUES (240 P.)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Œufs entiers liquides</td><td class="num">400 g</td><td class="num">1 800 g</td><td class="num">3 550 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre semoule blanc</td><td class="num">415 g</td><td class="num">1 860 g</td><td class="num">3 720 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre inverti (Trimoline) ou miel</td><td class="num">65 g</td><td class="num">290 g</td><td class="num">580 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin purifié</td><td class="num">15 g</td><td class="num">70 g</td><td class="num">135 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Eau tempérée (20 °C)</td><td class="num">700 g</td><td class="num">3 150 g</td><td class="num">6 200 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Huile de colza raffinée</td><td class="num">500 g</td><td class="num">2 250 g</td><td class="num">4 450 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Farine T65 conventionnelle BM (Moulin de Cadillac)</td><td class="num">1 040 g</td><td class="num">4 700 g</td><td class="num">9 250 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Poudre de lait entier 26%</td><td class="num">100 g</td><td class="num">450 g</td><td class="num">900 g</td></tr><tr><td><span class="m3-dot dot-3"></span>Levure chimique (Baking powder)</td><td class="num">55 g</td><td class="num">250 g</td><td class="num">500 g</td></tr><tr><td><span class="m3-dot "></span>Pépites chocolat noir 50 % (inclusion pâte)</td><td class="num">160 g</td><td class="num">750 g</td><td class="num">1 500 g</td></tr><tr class="subtotal"><td>SOUS-TOTAL PÂTE EN CUVE</td><td class="num">3 450 g</td><td class="num">15 570 g</td><td class="num">30 785 g</td></tr><tr><td><span class="m3-dot "></span>Fourrage Nutolade apparent (post-cuisson)</td><td class="num">+ 500 g</td><td class="num">+ 2 500 g</td><td class="num">+ 5 000 g</td></tr><tr class="total"><td>MASSE TOTALE FINIE SORTIE ATELIER</td><td class="num">3 950 g</td><td class="num">18 070 g</td><td class="num">35 785 g</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Préparation au Batteur</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Mélange doux</span><span>Combiner liquides et poudres sans battre excessivement.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Incorporation pépites</span><span>En fin de mélange en 1re vitesse lente.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Caissettes tulipes 120 g</span><span>Disposer en plaques d'atelier 24 moules.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Dosage calibré</span><span>Pocher ou doser régulièrement dans chaque caissette tulipe.</span></div></div>
+
+      <div class="m3-footer">
+        <span>4. BISCUITERIE, CAKES & SNACKING</span>
+        <span>40 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">DÔME BLAST</div>
+      </div>
+
+      <div class="m3-h2">3. Pilon à Chaud & Garnissage</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Contrôle cœur : 94–96 °C</span><span>Vérifier à la sonde thermique en fin de cuisson.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Technique du pilon</span><span>À chaud dès sortie four, creuser un puits net sans miettes.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Garnissage cœur</span><span>Injecter Nutolade (B-MUF-01) ou Tartiner Noisette (B-MUF-02).</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Conditionnement</span><span>Refroidir sur grille avant filmage ou surgélation.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Moules</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">120 g</div><div class="lbl">Caissette tulipe</div></div><div class="m3-big-box"><div class="val">24 moules</div><div class="lbl">Par plaque</div></div><div class="m3-big-box"><div class="val">94–96 °C</div><div class="lbl">Cœur cuit</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Effet dôme coffee shop</span><span>Obtenu grâce au choc thermique initial de 5 min à 205–210 °C.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Variantes</span><span>B-MUF-01 (Chocolat / Nutolade) • B-MUF-02 (Noisette / Tartiner).</span></div></div>
+
+      <div class="m3-h2">5. Cuisson 2 Paliers (Thermal Blast)</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">205–210 -> 165 °C</div><div class="lbl">5 min -> 17 min</div></div><div class="m3-big-box"><div class="val">Oura fermé</div><div class="lbl">Palier 1 (5 min)</div></div><div class="m3-big-box"><div class="val">22 min</div><div class="lbl">Temps total</div></div></div>
+
+      <div class="m3-alert">PALIER 1 : 5 MIN À 205–210 °C OURA FERMÉ • PUIS DESCENDRE À 165 °C (17 MIN)</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • B-MUF-01</span>
+        <span>41 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">CAKES DE VOYAGE FORMAT 3 KG</div>
+        <div class="m3-badge">B-CAK-01 / 02 / 03 • 3 KG</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>INGRÉDIENT</th><th class="num">1 MOULE (3 KG)</th><th class="num">10 MOULES (30 KG)</th><th class="num">15 MOULES (45 KG)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Mix REX MELLA CITRON 10 KG (Michard 74240)</td><td class="num">1 600 g</td><td class="num">16 000 g</td><td class="num">24 000 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Œufs entiers liquides</td><td class="num">560 g</td><td class="num">5 600 g</td><td class="num">8 400 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Huile végétale neutre (colza/tournesol)</td><td class="num">480 g</td><td class="num">4 800 g</td><td class="num">7 200 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Eau tempérée (20 °C)</td><td class="num">360 g</td><td class="num">3 600 g</td><td class="num">5 400 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Graines de pavot bleu nettoyées</td><td class="num">60 g</td><td class="num">600 g</td><td class="num">900 g</td></tr><tr class="total"><td>MASSE TOTALE CRUE ENFOURNÉE</td><td class="num">3 060 g</td><td class="num">30 600 g</td><td class="num">45 900 g</td></tr><tr><td><span class="m3-dot "></span>POIDS NET APRÈS CUISSON (RESSUAGE)</td><td class="num">~3 000 g</td><td class="num">~30 000 g</td><td class="num">~45 000 g</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Préparation Batteur Planétaire</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Mélange base Golden</span><span>Mix Rex Mella + œufs + huile + eau au batteur selon temps d'atelier.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Citron Pavot (01)</span><span>Ajouter zestes citron naturel + graines de pavot en V1.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Marbré 50/50 (02)</span><span>Alterner 4 couches : 1 530 g Golden + 1 530 g Choc par moule.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Fruits Confits (03)</span><span>Macédoine égouttée & enrobée incorporée en dernier en V1.</span></div></div>
+
+      <div class="m3-footer">
+        <span>4. BISCUITERIE, CAKES & SNACKING</span>
+        <span>42 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">MOULE 50×10×10</div>
+      </div>
+
+      <div class="m3-h2">3. Moulage Calibré & Ressuage</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Pesée exacte : 3 060 g</span><span>Poser le moule inox 50×10×10 cm sur balance tarée, couler 3 060 g.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Porte fermée 60 min</span><span>Ne jamais ouvrir le four durant la 1re heure de cuisson.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Contrôle lame</span><span>La lame plantée au cœur doit ressortir sèche après 75 min.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Démoulage & Ressuage</span><span>Démouler et laisser refroidir complètement sur grille avant tranchage.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Rendement</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">50×10×10 cm</div><div class="lbl">Moule inox</div></div><div class="m3-big-box"><div class="val">3 060 g cru</div><div class="lbl">3,0 kg cuit net</div></div><div class="m3-big-box"><div class="val">10 / 15</div><div class="lbl">Moules par lot</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Marbrage 4 couches</span><span>765 g Golden -> 765 g Choc -> 765 g Golden -> 765 g Choc.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Vente au poids</span><span>Format conçu pour tranches épaisses en boutique et buffet.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Longue Douce</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">155 °C</div><div class="lbl">Four ventilé / soles</div></div><div class="m3-big-box"><div class="val">Oura fermé</div><div class="lbl">Toute la cuisson</div></div><div class="m3-big-box"><div class="val">75 min</div><div class="lbl">1 h 15 min</div></div></div>
+
+      <div class="m3-alert">INTERDICTION ABSOLUE D'OUVRIR LA PORTE DU FOUR PENDANT LES 60 PREMIÈRES MINUTES</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • B-CAK-01</span>
+        <span>43 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">CRÊPES DE FROMENT GIROCRÊPES</div>
+        <div class="m3-badge">C-CRP-01 • CARROUSEL CONTINU</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>INGRÉDIENT</th><th class="num">12 PQTS (2 KG)</th><th class="num">25 PQTS (4 KG)</th><th class="num">50 PQTS (8 KG)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Eau purifiée (1ʳᵉ partie)</td><td class="num">1 650 g</td><td class="num">3 300 g</td><td class="num">6 600 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Œufs entiers liquides</td><td class="num">1 300 g</td><td class="num">2 600 g</td><td class="num">5 200 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre semoule blanc</td><td class="num">600 g</td><td class="num">1 200 g</td><td class="num">2 400 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26%</td><td class="num">300 g</td><td class="num">600 g</td><td class="num">1 200 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin purifié</td><td class="num">30 g</td><td class="num">60 g</td><td class="num">120 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine T65 conventionnelle BM (Moulin de Cadillac)</td><td class="num">2 000 g</td><td class="num">4 000 g</td><td class="num">8 000 g</td></tr><tr class="subtotal"><td>-- SOUS-TOTAL PHASE 1 (PÂTE MÈRE) --</td><td class="num">5 880 g</td><td class="num">11 760 g</td><td class="num">23 520 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Eau purifiée (2ᵉ partie - Allongement)</td><td class="num">1 050 g</td><td class="num">2 100 g</td><td class="num">4 200 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Huile de colza raffinée</td><td class="num">210 g</td><td class="num">420 g</td><td class="num">840 g</td></tr><tr class="total"><td>MASSE TOTALE APPAREIL HOMOGÈNE</td><td class="num">7 140 g</td><td class="num">14 280 g</td><td class="num">28 560 g</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Frasage Biphasique (Anti-Grumeaux)</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Phase 1 : Frasage serré</span><span>Farine + sucre + sel + œufs + partie du lait : battre serré sans grumeaux.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Phase 2 : Allongement</span><span>Détendre progressivement avec le reste du lait en V1.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Émulsion lipidique</span><span>Incorporer la matière grasse en dernier pour viscosité régulière.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Tamisage & Repos</span><span>Filtrer au chinois avant transfert en bac d'alimentation pompe.</span></div></div>
+
+      <div class="m3-footer">
+        <span>5. CRÊPERIE, TRAITEUR & RÉFÉRENTIELS</span>
+        <span>44 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">TAMBOUR 215 °C</div>
+      </div>
+
+      <div class="m3-h2">3. Conduite Carrousel Girocrêpes</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Préchauffage tambour</span><span>Stabiliser le tambour rotatif exactement à <strong>215 °C (± 3 °C)</strong>.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Réglage racleur</span><span>Vérifier l'épaisseur du film déposé pour une crêpe souple.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Surveillance continue</span><span>Maintenir l'alimentation homogène et racler les bords si besoin.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Empilage & Refroidissement</span><span>Empiler par paquets calibrés et filmer après refroidissement.</span></div></div>
+
+      <div class="m3-h2">4. Paramètres Machine</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">215 °C</div><div class="lbl">Tambour régulé</div></div><div class="m3-big-box"><div class="val">± 3 °C</div><div class="lbl">Tolérance</div></div><div class="m3-big-box"><div class="val">2 temps</div><div class="lbl">Frasage + Allong.</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Viscosité constante</span><span>Mélanger régulièrement le bac tampon pour éviter la décantation.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Zéro grumeau</span><span>Le frasage serré initial garantit une pâte lisse sans passage mixeur.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Tambour Rotatif</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">215 °C</div><div class="lbl">Tambour chauffant</div></div><div class="m3-big-box"><div class="val">Continu</div><div class="lbl">Carrousel auto</div></div><div class="m3-big-box"><div class="val">~45–60 s</div><div class="lbl">Par tour tambour</div></div></div>
+
+      <div class="m3-alert">TEMPÉRATURE TAMBOUR 215 °C (± 3 °C) • FILTRAGE AU CHINOIS OBLIGATOIRE AVANT POMPE</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • C-CRP-01</span>
+        <span>45 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">GALETTES BLÉ NOIR GIROCRÊPES</div>
+        <div class="m3-badge">C-GAL-01 • SARRASIN CONTINU</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>INGRÉDIENT</th><th class="num">10 PQTS (2 KG)</th><th class="num">20 PQTS (4 KG)</th><th class="num">30 PQTS (6 KG)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Eau purifiée (1ʳᵉ partie)</td><td class="num">2 750 g</td><td class="num">5 500 g</td><td class="num">8 250 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Poudre de lait entier 26%</td><td class="num">250 g</td><td class="num">500 g</td><td class="num">750 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin purifié</td><td class="num">65 g</td><td class="num">130 g</td><td class="num">195 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine de blé noir (Sarrasin breton)</td><td class="num">2 000 g</td><td class="num">4 000 g</td><td class="num">6 000 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Farine T65 conventionnelle BM (liant d'accroche mécanique - Moulin de Cadillac)</td><td class="num">550 g</td><td class="num">1 100 g</td><td class="num">1 650 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Œufs entiers liquides</td><td class="num">550 g</td><td class="num">1 100 g</td><td class="num">1 650 g</td></tr><tr class="subtotal"><td>-- SOUS-TOTAL PHASE 1 (BASE SERRÉE) --</td><td class="num">6 165 g</td><td class="num">12 330 g</td><td class="num">18 495 g</td></tr><tr><td><span class="m3-dot dot-2"></span>Eau purifiée (2ᵉ partie - Allongement)</td><td class="num">1 000 g</td><td class="num">2 000 g</td><td class="num">3 000 g</td></tr><tr class="total"><td>MASSE TOTALE APPAREIL HOMOGÈNE</td><td class="num">7 165 g</td><td class="num">14 330 g</td><td class="num">21 495 g</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Frasage Biphasique Sarrasin</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Phase 1 : Frasage serré</span><span>Farine de blé noir + gros sel + eau initiale : battre ferme.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Hydratation progressive</span><span>Allonger en Phase 2 pour obtenir une viscosité constante.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Repos d'hydratation</span><span>Laisser reposer la pâte <strong>30 min</strong> pour gonflement sarrasin.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Filtrage chinois</span><span>Passer au chinois étamine avant mise en bac machine.</span></div></div>
+
+      <div class="m3-footer">
+        <span>5. CRÊPERIE, TRAITEUR & RÉFÉRENTIELS</span>
+        <span>46 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">TAMBOUR 230 °C</div>
+      </div>
+
+      <div class="m3-h2">3. Conduite Carrousel Girocrêpes</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Préchauffage : 230 °C</span><span>Réguler le tambour rotatif à <strong>230 °C (± 3 °C)</strong>.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Graissage / Réglage</span><span>Vérifier l'accroche et la coloration dentelée caractéristique.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Décollement continu</span><span>Contrôler la souplesse au pliage dès la sortie de bande.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Conditionnement</span><span>Laisser tiédir à plat avant empilage et mise sous film.</span></div></div>
+
+      <div class="m3-h2">4. Paramètres Machine</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">230 °C</div><div class="lbl">Tambour régulé</div></div><div class="m3-big-box"><div class="val">± 3 °C</div><div class="lbl">Tolérance</div></div><div class="m3-big-box"><div class="val">30 min</div><div class="lbl">Repos hydratation</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Brassage bac</span><span>Remuer le bac régulièrement : le sarrasin décante plus vite que le froment.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Viscosité</span><span>Ajuster avec un léger filet d'eau si épaississement en fin de service.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Tambour Sarrasin</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">230 °C</div><div class="lbl">Tambour chauffant</div></div><div class="m3-big-box"><div class="val">Continu</div><div class="lbl">Carrousel auto</div></div><div class="m3-big-box"><div class="val">~45–60 s</div><div class="lbl">Par tour tambour</div></div></div>
+
+      <div class="m3-alert">TEMPÉRATURE TAMBOUR 230 °C (± 3 °C) • REPOS 30 MIN OBLIGATOIRE AVANT CUISSON</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • C-GAL-01</span>
+        <span>47 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">GAMME QUICHES TRAITEUR (Ø 100 MM)</div>
+        <div class="m3-badge">T-QCH-01 / 02 / 03 • 48 PCS</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>INGRÉDIENT</th><th class="num">CUVE 20 KG</th><th class="num">CUVE 50 KG</th><th class="num">CUVE 100 KG</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Œufs entiers liquides pasteurisés</td><td class="num">10,0 kg</td><td class="num">25,0 kg</td><td class="num">50,0 kg</td></tr><tr><td><span class="m3-dot dot-1"></span>Crème liquide entière 35 % MG</td><td class="num">10,0 kg</td><td class="num">25,0 kg</td><td class="num">50,0 kg</td></tr><tr><td><span class="m3-dot dot-1"></span>Poivre blanc moulu</td><td class="num">30 g</td><td class="num">75 g</td><td class="num">150 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Noix de muscade râpée</td><td class="num">10 g</td><td class="num">25 g</td><td class="num">50 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin (Selon tableau ci-dessous)</td><td class="num">80 g ou 160 g</td><td class="num">200 g ou 400 g</td><td class="num">400 g ou 800 g</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Appareil Universel & Garnitures</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Appareil maître (1 kg)</span><span>Œufs + crème + lait + sel (8 g/kg) + épices. Mixer sans mousser.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Lorraine (01) — 140 g</span><span>Lardons blanchis/revenus + emmental + appareil universel.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Chèvre Épinards (02) — 150 g</span><span>Épinards IQF + fromage de chèvre + appareil universel.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Poireaux (03) — 160 g</span><span>50 g poireaux émincés IQF + 10 g emmental + 100 g appareil.</span></div></div>
+
+      <div class="m3-footer">
+        <span>5. CRÊPERIE, TRAITEUR & RÉFÉRENTIELS</span>
+        <span>48 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">CAISSE 48 PCS</div>
+      </div>
+
+      <div class="m3-h2">3. Assemblage & Conditionnement</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Fonds brisés Michard</span><span>Disposer les moules alu Ø 100 mm crus sur plaques de four.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Garnissage solide</span><span>Peser la garniture solide exacte au fond de chaque tartelette.</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Coulage appareil</span><span>Compléter à ras bord avec l'appareil universel sans déborder.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Ressuage & Stockage</span><span>Démouler/refroidir sur grille. Cartons de 48 pièces.</span></div></div>
+
+      <div class="m3-h2">4. Calibres & Conservation</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">Ø 100 mm</div><div class="lbl">Moule alu cannelé</div></div><div class="m3-big-box"><div class="val">140–160 g</div><div class="lbl">Selon variété</div></div><div class="m3-big-box"><div class="val">4 j / 6 mois</div><div class="lbl">Frais +4 / Gel -18</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Régénération boutique</span><span><strong>10–12 min à 180 °C</strong> au four chaud (micro-ondes proscrit).</span></div><div class="m3-chrono-item"><span class="m3-step-head">Conditionnement</span><span>Cartons de 48 pièces conditionnées sur grille.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Four Ventilé</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">170 °C</div><div class="lbl">Four ventilé</div></div><div class="m3-big-box"><div class="val">Oura fermé</div><div class="lbl">Puis sec fin</div></div><div class="m3-big-box"><div class="val">30–35 min</div><div class="lbl">Temps total</div></div></div>
+
+      <div class="m3-alert">MICRO-ONDES FORMELLEMENT PROSCRIT EN RÉGÉNÉRATION • FOUR CHAUD 180 °C (10–12 MIN)</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • T-QCH-01</span>
+        <span>49 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-left m3">
+      <div class="m3-topbar">
+        <div class="m3-title">DORURES D'ATELIER & SIROP 44° BRIX</div>
+        <div class="m3-badge">R-DOR-01 • R-SIR-01</div>
+      </div>
+
+      <div class="m3-h2">1. Pesées en grammes</div>
+      <table class="m3-table">
+        <thead><tr><th>INGRÉDIENT</th><th class="num">BASE 3 LITRES (~2 790 g)</th><th class="num">BASE 5 LITRES (~4 650 g)</th></tr></thead>
+        <tbody><tr><td><span class="m3-dot dot-1"></span>Œufs entiers liquides pasteurisés</td><td class="num">900 g</td><td class="num">1 500 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Jaunes d'œufs liquides pasteurisés</td><td class="num">900 g</td><td class="num">1 500 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Crème liquide entière 35 % MG</td><td class="num">900 g</td><td class="num">1 500 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sucre semoule blanc fin</td><td class="num">60 g</td><td class="num">100 g</td></tr><tr><td><span class="m3-dot dot-1"></span>Sel fin purifié</td><td class="num">30 g</td><td class="num">50 g</td></tr><tr class="total"><td>MASSE TOTALE DORURE SPÉCIALE</td><td class="num">2 790 g</td><td class="num">4 650 g</td></tr><tr><td><span class="m3-dot "></span>-- Option Standard Atelier Ligne --</td><td class="num">Dorure Végétale Pure (3 L)</td><td class="num">Dorure Végétale Pure (5 L)</td></tr></tbody>
+      </table>
+
+      <div class="m3-h2">2. Préparation Dorures & Sirop</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Dorure Pistolet (01A)</span><span>Œufs + lait/crème + sel (10 g/L) + sucre (20 g/L) pour fluidité.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Filtration chinoise</span><span>Passer au chinois étamine fin pour éviter de boucher la buse.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Dorure Pinceau (01B)</span><span>Spécifique galettes & pithiviers (jaunes + crème, zéro bavure).</span></div><div class="m3-chrono-item"><span class="m3-step-head">Sirop 44° Brix (R-SIR-01)</span><span>1 000 g eau + 800 g sucre : bouillir <strong>1 min chrono</strong>.</span></div></div>
+
+      <div class="m3-footer">
+        <span>5. CRÊPERIE, TRAITEUR & RÉFÉRENTIELS</span>
+        <span>50 / 51</span>
+      </div>
+    </div>
+    
+    <div class="page page-right m3">
+      <div class="m3-topbar" style="background:#1e293b;">
+        <div class="m3-title" style="font-size:14.5pt;">EXÉCUTION, CALIBRES & CUISSON</div>
+        <div class="m3-badge" style="background:#16a34a;">RÉFÉRENTIEL</div>
+      </div>
+
+      <div class="m3-h2">3. Application Pistolet & Pinceau</div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">1. Pistolet (1,5 bar)</span><span>Basse pression, voile fin uniforme sur viennoiseries froides.</span></div><div class="m3-chrono-item"><span class="m3-step-head">2. Pinceau Feuilletage</span><span>Passer à plat sur galette sans couler sur la tranche (chiquetage).</span></div><div class="m3-chrono-item"><span class="m3-step-head">3. Séchage 15 min à +4 °C</span><span>Figer la 1re dorure au froid avant rayage net à la lame.</span></div><div class="m3-chrono-item"><span class="m3-step-head">4. Lustrage post-cuisson</span><span>Appliquer le sirop 44° Brix <strong>froid</strong> sur pièces brûlantes.</span></div></div>
+
+      <div class="m3-h2">4. Repères d'Utilisation</div>
+      <div class="m3-big-grid"><div class="m3-big-box"><div class="val">1,5 bar</div><div class="lbl">Pression pistolet</div></div><div class="m3-big-box"><div class="val">15 min +4 °C</div><div class="lbl">Séchage galette</div></div><div class="m3-big-box"><div class="val">48 h max</div><div class="lbl">DLC dorure +4 °C</div></div></div>
+      <div class="m3-chrono"><div class="m3-chrono-item"><span class="m3-step-head">Pains raisins / Oranais</span><span>Lustrer au pinceau dès la sortie du four au sirop 44° Brix froid.</span></div><div class="m3-chrono-item"><span class="m3-step-head">Hygiène pistolet</span><span>Nettoyage et désinfection complète du godet chaque fin de poste.</span></div></div>
+
+      <div class="m3-h2">5. Cuisson Sirop & Stockage</div>
+      <div class="m3-big-grid" style="margin-bottom:4mm;"><div class="m3-big-box"><div class="val">103 °C / 1 min</div><div class="lbl">Ébullition sirop</div></div><div class="m3-big-box"><div class="val">Froid</div><div class="lbl">Application sortie four</div></div><div class="m3-big-box"><div class="val">+4 °C (48 h)</div><div class="lbl">Conservation dorure</div></div></div>
+
+      <div class="m3-alert">FILTRATION CHINOISE ÉTAMINE OBLIGATOIRE • NE JAMAIS DORER LA TRANCHE DU FEUILLETAGE</div>
+
+      <div class="m3-footer">
+        <span>Cahier d'Atelier • R-DOR-01</span>
+        <span>51 / 51</span>
+      </div>
+    </div>
+    </body></html>

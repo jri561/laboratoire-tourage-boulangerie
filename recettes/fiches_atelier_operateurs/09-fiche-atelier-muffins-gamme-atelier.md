@@ -1,64 +1,63 @@
-# 09 — MUFFINS PÉPITES CHOCOLAT/NUTOLADE & NOISETTE (DOSEUSE 120 G)
-**Codes :** `B-MUF-01` (Pépites Chocolat & Cœur Nutolade) • `B-MUF-02` (Noisette & Cœur Tartiner)
+# 09 — MUFFINS CHOCOLAT-NUTOLADE & NOISETTE (120 G)
+**Calibre :** `120 g` de pâte / caissette (`24 pcs / plaque`) | **Mélange :** Feuille en V1
 
 ---
 
 ## PAGE GAUCHE — POSTE DE PESÉE (EN GRAMMES)
 
-*Note : Les poids en cuve ci-dessous incluent une marge de perte machine (400–570 g) pour couler exactement `24 × 120 g = 2 880 g` par plaque.*
+*Les poids de pâte en cuve incluent la marge de perte machine (`500–570 g`) pour couler exactement `24 × 120 g = 2 880 g` par plaque.*
 
-### 1. Muffins Pépites Chocolat, Chunks & Cœur Nutolade (`B-MUF-01`)
-| Étape | Ingrédient d'Atelier | 1 Plaque (24 pcs) | 5 Plaques (120 pcs) | 10 Plaques (240 pcs) | 15 Plaques (360 pcs) |
+### 1. Muffins Pépites Chocolat, Chunks & Cœur Nutolade
+| Phase | Ingrédient | 1 Plaque (24 pcs) | 5 Plaques (120 pcs) | 10 Plaques (240 pcs) | 15 Plaques (360 pcs) |
 | :---: | :--- | :---: | :---: | :---: | :---: |
-| **`1`** | **Œufs entiers liquides** | **400 g** | **1 800 g** | **3 550 g** | **5 350 g** |
-| **`1`** | **Sucre semoule** | **415 g** | **1 860 g** | **3 720 g** | **5 580 g** |
-| **`1`** | **Trimoline (ou miel)** | **65 g** | **290 g** | **580 g** | **870 g** |
-| **`1`** | **Sel fin** | **15 g** | **70 g** | **135 g** | **200 g** |
-| **`2`** | **Eau à 20 °C** | **700 g** | **3 150 g** | **6 200 g** | **9 350 g** |
-| **`2`** | **Huile de colza raffinée** | **500 g** | **2 250 g** | **4 450 g** | **6 700 g** |
-| **`3`** | **Farine T65 conventionnelle BM** | **1 040 g** | **4 700 g** | **9 250 g** | **13 950 g** |
-| **`3`** | **Poudre de lait entier 26 %** | **100 g** | **450 g** | **900 g** | **1 350 g** |
-| **`3`** | **Levure chimique** | **55 g** | **250 g** | **500 g** | **750 g** |
-| **`4`** | **Pépites chocolat noir 50 %** *(inclusion pâte)* | **160 g** | **750 g** | **1 500 g** | **2 200 g** |
-| **SOUS-TOTAL** | **PÂTE EN CUVE** | **3 450 g** | **15 570 g** | **30 785 g** | **46 300 g** |
-| **`Décor`** | **Chunks de chocolat** *(dessus avant four)* | **PM** | **PM** | **PM** | **PM** |
-| **`Fourrage`** | **Nutolade apparente** *(post-cuisson, 20 g/pc)* | **+ 500 g** | **+ 2 500 g** | **+ 5 000 g** | **+ 7 500 g** |
-| **TOTAL** | **MASSE FINIE SORTIE ATELIER** | **3 950 g** | **18 070 g** | **35 785 g** | **53 800 g** |
+| `Pâte en cuve (Feuille V1)` | **Œufs entiers liquides** | **400 g** | **1 730 g** | **3 400 g** | **5 070 g** |
+| `Pâte en cuve (Feuille V1)` | **Sucre semoule** | **415 g** | **1 800 g** | **3 530 g** | **5 270 g** |
+| `Pâte en cuve (Feuille V1)` | **Trimoline (ou miel)** | **65 g** | **280 g** | **550 g** | **820 g** |
+| `Pâte en cuve (Feuille V1)` | **Sel fin** | **15 g** | **60 g** | **120 g** | **180 g** |
+| `Pâte en cuve (Feuille V1)` | **Eau à 20 °C** | **700 g** | **3 020 g** | **5 940 g** | **8 860 g** |
+| `Pâte en cuve (Feuille V1)` | **Huile de colza raffinée** | **500 g** | **2 160 g** | **4 250 g** | **6 340 g** |
+| `Pâte en cuve (Feuille V1)` | **Farine T65 BM** | **1 040 g** | **4 490 g** | **8 830 g** | **13 170 g** |
+| `Pâte en cuve (Feuille V1)` | **Poudre de lait entier 26 %** | **100 g** | **430 g** | **850 g** | **1 260 g** |
+| `Pâte en cuve (Feuille V1)` | **Levure chimique** | **55 g** | **240 g** | **470 g** | **700 g** |
+| `Pâte en cuve (Feuille V1)` | **Pépites chocolat noir 50 %** *(fin de mélange V1)* | **160 g** | **690 g** | **1 360 g** | **2 030 g** |
+| **SOUS-TOTAL** | **PÂTE EN CUVE** | **3 450 g** | **14 900 g** | **29 300 g** | **43 700 g** |
+| `Décor & Fourrage (hors cuve)` | **Chunks chocolat** *(décor dessus avant four)* | **PM** | **PM** | **PM** | **PM** |
+| `Décor & Fourrage (hors cuve)` | **Nutolade** *(fourrage après cuisson, 20 g/pc)* | **+ 500 g** | **+ 2 500 g** | **+ 5 000 g** | **+ 7 500 g** |
+| **TOTAL** | **TOTAL FINI** | **3 950 g** | **17 400 g** | **34 300 g** | **51 200 g** |
 
-### 2. Muffins Noisette & Cœur Tartiner (`B-MUF-02`)
-| Étape | Ingrédient d'Atelier | 1 Plaque (24 pcs) | 5 Plaques (120 pcs) | 10 Plaques (240 pcs) | 15 Plaques (360 pcs) |
+### 2. Muffins Noisette & Cœur Tartiner
+| Phase | Ingrédient | 1 Plaque (24 pcs) | 5 Plaques (120 pcs) | 10 Plaques (240 pcs) | 15 Plaques (360 pcs) |
 | :---: | :--- | :---: | :---: | :---: | :---: |
-| **`1`** | **Œufs entiers liquides** | **400 g** | **1 800 g** | **3 550 g** | **5 350 g** |
-| **`1`** | **Sucre semoule** | **430 g** | **1 920 g** | **3 850 g** | **5 770 g** |
-| **`1`** | **Trimoline (ou miel)** | **50 g** | **230 g** | **450 g** | **680 g** |
-| **`1`** | **Sel fin** | **15 g** | **70 g** | **135 g** | **200 g** |
-| **`2`** | **Eau à 20 °C** | **700 g** | **3 150 g** | **6 200 g** | **9 350 g** |
-| **`2`** | **Huile de colza raffinée** | **500 g** | **2 250 g** | **4 450 g** | **6 700 g** |
-| **`3`** | **Farine T65 conventionnelle BM** | **780 g** | **3 500 g** | **6 950 g** | **10 450 g** |
-| **`3`** | **Poudre de noisettes torréfiée** | **260 g** | **1 200 g** | **2 300 g** | **3 500 g** |
-| **`3`** | **Poudre de lait entier 26 %** | **100 g** | **450 g** | **900 g** | **1 350 g** |
-| **`3`** | **Levure chimique** | **55 g** | **250 g** | **500 g** | **750 g** |
-| **`4`** | **Noisettes concassées** *(décor)* | **160 g** | **750 g** | **1 500 g** | **2 200 g** |
-| **SOUS-TOTAL** | **PÂTE EN CUVE** | **3 450 g** | **15 570 g** | **30 785 g** | **46 300 g** |
-| **`Fourrage`** | **Nutolade / Praliné** *(post-cuisson)* | **+ 500 g** | **+ 2 500 g** | **+ 5 000 g** | **+ 7 500 g** |
-| **TOTAL** | **MASSE FINIE SORTIE ATELIER** | **3 950 g** | **18 070 g** | **35 785 g** | **53 800 g** |
+| `Pâte en cuve (Feuille V1)` | **Œufs entiers liquides** | **420 g** | **1 810 g** | **3 560 g** | **5 320 g** |
+| `Pâte en cuve (Feuille V1)` | **Sucre semoule** | **450 g** | **1 940 g** | **3 820 g** | **5 700 g** |
+| `Pâte en cuve (Feuille V1)` | **Trimoline (ou miel)** | **55 g** | **230 g** | **450 g** | **670 g** |
+| `Pâte en cuve (Feuille V1)` | **Sel fin** | **15 g** | **70 g** | **130 g** | **200 g** |
+| `Pâte en cuve (Feuille V1)` | **Eau à 20 °C** | **735 g** | **3 170 g** | **6 240 g** | **9 300 g** |
+| `Pâte en cuve (Feuille V1)` | **Huile de colza raffinée** | **525 g** | **2 260 g** | **4 450 g** | **6 640 g** |
+| `Pâte en cuve (Feuille V1)` | **Farine T65 BM** | **815 g** | **3 540 g** | **6 960 g** | **10 350 g** |
+| `Pâte en cuve (Feuille V1)` | **Poudre de noisettes torréfiée** | **270 g** | **1 180 g** | **2 310 g** | **3 450 g** |
+| `Pâte en cuve (Feuille V1)` | **Poudre de lait entier 26 %** | **105 g** | **450 g** | **890 g** | **1 330 g** |
+| `Pâte en cuve (Feuille V1)` | **Levure chimique** | **60 g** | **250 g** | **490 g** | **740 g** |
+| **SOUS-TOTAL** | **PÂTE EN CUVE** | **3 450 g** | **14 900 g** | **29 300 g** | **43 700 g** |
+| `Décor & Fourrage (hors cuve)` | **Noisettes concassées** *(décor dessus avant four)* | **+ 150 g** | **+ 750 g** | **+ 1 500 g** | **+ 2 250 g** |
+| `Décor & Fourrage (hors cuve)` | **Nutolade / Praliné** *(fourrage après cuisson, 20 g/pc)* | **+ 500 g** | **+ 2 500 g** | **+ 5 000 g** | **+ 7 500 g** |
+| **TOTAL** | **TOTAL FINI** | **4 100 g** | **18 150 g** | **35 800 g** | **53 450 g** |
 
 <!-- PAGE_BREAK -->
 
-## PAGE DROITE — CONDUITE BATTEUR, CUISSON CHOC & PILON
+## PAGE DROITE — FABRICATION, CUISSON & FOURRAGE
 
-### 1. Fabrication au Batteur (Feuille — Sans Corser la Pâte)
-1. **Mélange œufs-sucre (`1`) :** Œufs, sucre, Trimoline et sel à la **feuille V2 pendant 2 min** (ne pas monter en ruban).
-2. **Ajout eau & huile (`2`) :** Réduire en **V1**, verser l'eau et l'huile de colza en filet pendant **1 min 30 s**.
-3. **Poudres & Inclusions (`3` & `4`) :** Verser Farine T65 BM + lait + levure chimique (+ poudre de noisettes si `B-MUF-02`), mélanger **45 s à 1 min MAX en V1** (stopper dès disparition de la farine). Pour `B-MUF-01`, ajouter les **pépites chocolat** dans la cuve et tourner **30 s en V1**.
-4. **Dressage :** Caissettes tulipes en plaques 24 empreintes (`60×40`), doser **120 g de pâte crue** par caissette. Déposer les **chunks chocolat** sur le dessus (`B-MUF-01`) ou parsemer les **noisettes concassées** (`B-MUF-02`).
+### 1. Fabrication au Batteur (Feuille — Vitesse Lente)
+1. **Mélange pâte (`Feuille V1`) :** Mettre œufs, sucres, sel, eau et huile dans la cuve, puis ajouter les poudres tamisées (+ poudre de noisettes pour les Muffins Noisette). Mélanger à la **feuille en V1 pendant quelques minutes** jusqu'à pâte lisse (sans excès).
+2. **Pépites chocolat (`Chocolat seul.`) :** Pour les Muffins Chocolat uniquement, ajouter les **pépites chocolat noir** en fin de mélange en **V1**.
+3. **Dressage & Décor (`120 g / pièce`) :** Doser **120 g de pâte** par caissette tulipe (plaques 24 empreintes). Avant cuisson, poser les **chunks chocolat** sur les Muffins Chocolat ou parsemer les **noisettes concassées** sur les Muffins Noisette.
 
-### 2. Cuisson en 2 Paliers ("Dôme Coffee Shop")
-- **Four ventilé — OURA STRICTEMENT FERMÉ pendant toute la cuisson :**
-  1. **Palier 1 :** Enfourner à **`205 °C – 210 °C`** pendant **`5 min`**.
-  2. **Palier 2 :** Abaisser à **`165 °C`** et cuire **`17 minutes`** (total : **`22 minutes`**, cœur `94–96 °C`).
+### 2. Cuisson en 2 Paliers (Four Ventilé)
+1. **Palier 1 (`5 min · 205–210 °C`) :** Enfourner à **`205 °C – 210 °C`** pendant **`5 min`**.
+2. **Palier 2 (`17 min · 165 °C`) :** Baisser à **`165 °C`** et cuire **`17 min`** (**22 min au total**, cœur `94–96 °C`).
+> **OURA STRICTEMENT FERMÉ PENDANT TOUTE LA CUISSON (22 MINUTES)**
 
-### 3. Creuser à Chaud & Fourrage Nutolade
-1. **Dans les 60 secondes à la sortie du four (`> 85 °C`) :** Enfoncer au centre de chaque muffin le pilon inox (`Ø 35 mm`, prof. `30 mm`) légèrement huilé pour tasser la mie sans casser la tulipe.
-2. **Refroidissement complet** sur grille (`< 25 °C` à cœur), puis **pocher 20 g de Nutolade** (ou praliné) dans le puits.
-3. **Surgélation :** Flash **`-35 °C` (25 min)** → stockage étanche à **`-18 °C`** (décongélation 45 min à température ambiante sous cloche).
+### 3. Creuser à Chaud, Fourrage & Surgélation
+1. **Empreinte au pilon (`< 60 s`) :** Dès sortie du four (`> 85 °C`), enfoncer au centre le pilon inox légèrement huilé (`Ø 35 mm`, prof. `30 mm`) sans casser la caissette.
+2. **Refroidissement & Fourrage (`20 g / pièce`) :** Refroidir complètement sur grille (`< 25 °C` à cœur), puis **pocher 20 g de Nutolade** (ou praliné) dans le trou.
+3. **Surgélation (`25 min à -35 °C`) :** Flasher **25 min à `-35 °C`**, puis stocker en caisses étanches à **`-18 °C`** (décongélation 45 min à température ambiante).
