@@ -2,8 +2,8 @@
 **Code Produit : `V-KOU-01` (Individuel 100 g) / `V-KOU-02` (Partage 400 g & 600 g)**  
 **Famille : Pâtes Tourées Sucro-Lipidiques Bretonnes & Viennoiseries Feuilletées Spéciales**  
 **Destination : Laboratoire Central alimentant 2 à 3 boutiques | Équipe : 3 touriers + 1 cuiseur**  
-**Procédé : Cru Surgelé Non Poussé Cryo-Blindé & Beurre Manié au Ratio d'Or (Plaques 3 820 g)**  
-**Statut : 🟢 Standard R&D Validé & Blindage Industriel Anti-Plasmolyse**
+**Procédé : Détrempe 100 % Gruau T45 Cryo-Blindée & Portefeuille Beurre-Sucre Extemporané (Juste Avant Tourage — 3 820 g)**  
+**Statut : 🟢 Standard R&D Validé (v2.1 — 100 % Gruau T45 + Portefeuille Extemporané Anti-Rupture d'Émulsion)**
 
 ---
 
@@ -83,10 +83,12 @@ Comparatif des conductivités thermiques des matériaux en atelier :
 3. **Blindage Anti-GSH & Maintien des Ponts Disulfures** :
    - Améliorant S500 Kimo Short dosé à **2,5 %** (70 g / bac) : apport d'oxydants qui recombinent les liaisons $-\text{S}-\text{S}-$ attaquées par le glutathion.
    - Vinaigre blanc d'alcool (8°) à **0,5 %** (15 g / bac) : tamponne le pH de pâte à **5,1**, ce qui inhibe l'activité protéolytique et stabilise la ténacité du gluten.
-4. **Beurre Manié au Ratio d'Or (3 820 g par bac)** :
-   - **2 000 g Beurre sec 84 % + 1 800 g Sucre semoule + 20 g Fleur de sel**.
-   - Départ beurre Debic froid (**+4 °C**) travaillé en **1ʳᵉ vitesse sans chauffer le beurre**, puis incorporation du sucre semoule et de la fleur de sel : chaque grain de sucre est gainé de matière grasse hydrophobe, éliminant tout déchirement de pâte au laminoir.
-5. **Thermique Réaliste de Pétrin (20 °C à 21 °C) & Zéro Pointage** :
+4. **Portefeuille Beurre-Sucre Extemporané (3 820 g par bac — INTERDICTION DU BEURRE MANIÉ SUCRÉ)** :
+   - **2 000 g Beurre Tourage Debic 82 % + 1 800 g Sucre semoule + 20 g Fleur de sel de Guérande**.
+   - **Pourquoi le beurre manié sucré est proscrit (constat atelier validé) :** le beurre Debic 82 % contient environ **16 % d'eau** dispersée en émulsion eau-dans-huile (E/H). Mélanger mécaniquement le sucre dans le beurre à la feuille brise cette émulsion : le saccharose fortement hygroscopique absorbe l'eau libre du beurre, formant une phase sirupeuse-cristalline qui **rend le beurre cassant, pâteux et granuleux**, détruisant le feuilletage au laminoir.
+   - **Ancienne méthode restaurée (à J, juste avant le tourage) :** assouplir la plaque de beurre Debic 82 % (`12–14 °C`), mélanger à sec les **1 800 g de sucre semoule + 20 g de fleur de sel**, les déposer au centre du beurre et **refermer le beurre en portefeuille** sans jamais pétrir ni malaxer. Donner un léger coup de rouleau pour chasser l'air et enchâsser immédiatement dans la détrempe froide.
+5. **Détrempe 100 % Farine Gruau Rouge T45 & Thermique de Pétrin (20 °C à 21 °C, Zéro Pointage)** :
+   - Passage validé en essais fournil à **100 % Farine Gruau Rouge T45** (`2 750 g` / bac) : force gluténique ($W > 330$) supérieure pour encaisser les cristaux de sucre enfermés en portefeuille lors des 2 Tours Simples sans percer ni déchirer la pâte.
    - Frasage 7 min V1 + pétrissage 3 à 4 min V2 avec eau glacée et glace fondue.
    - Division immédiate en galette de 3 cm $\rightarrow$ **Cellule flash à -35 °C pendant 20 minutes** pour bloquer la pâte à cœur sous 4 °C.
 
@@ -96,7 +98,7 @@ Comparatif des conductivités thermiques des matériaux en atelier :
 
 | Phase & Ordre | Ingrédient d'Atelier | % Meunier | Base 1 000 g Farine | 1 Bac (5 000 g dét.) | 5 Bacs (25 000 g dét.) | 10 Bacs (50 000 g dét.) | Rôle & Justification Rhéologique |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **`[1]` Bleu** | **Farine T65 Tradition pure** | **100,0 %** | **1 000 g** | **2 750 g** | **13 750 g** | **27 500 g** | Farine T65 de force, W 280-300, sans E300 |
+| **`[1]` Bleu** | **Farine Gruau Rouge T45 (100 %)** | **100,0 %** | **1 000 g** | **2 750 g** | **13 750 g** | **27 500 g** | **100 % Gruau T45** ($W > 330$) : tenue au laminage sucré validée en essais |
 | **`[1]` Bleu** | **Eau glacée (+0,5 °C) / Glace** | **51,6 %** | **516 g** | **1 420 g** | **7 100 g** | **14 200 g** | Eau ajustée limitant l'eau libre cryogénique |
 | **`[1]` Bleu** | **Sucre semoule cuve** | **1,8 %** | **18 g** | **50 g** | **250 g** | **500 g** | **Bridé à 50 g** (anti-choc osmotique levure) |
 | **`[1]` Bleu** | **Poudre de lait entier 26 %** | **2,5 %** | **25 g** | **70 g** | **350 g** | **700 g** | Fixation de l'eau libre et fondant |
@@ -105,11 +107,11 @@ Comparatif des conductivités thermiques des matériaux en atelier :
 | **`[1]` Bleu** | **Sel fin d'atelier** | **1,8 %** | **18 g** | **50 g** | **250 g** | **500 g** | Force ionique et ténacité du gluten |
 | **`[1]` Bleu** | **Levure fraîche L'Hirondelle Or**| **6,0 %** | **60 g** | **165 g** | **825 g** | **1 650 g** | **Levure Or osmo-résistante renforcée** |
 | **`[2]` Ambre** | **Margarine Opal cuve (ou beurre)**| **14,9 %** | **149 g** | **410 g** | **2 050 g** | **4 100 g** | Extensibilité plastique au laminage |
-| **SOUS-TOTAL** | **DÉTREMPE CRYO AU BAC** | **181,6 %** | **1 816 g** | **5 000 g pile** | **25 000 g pile** | **50 000 g pile** | **Pâton de détrempe étalon calibré par bac** |
-| **`[3]` Vert** | **Beurre Tourage Debic (plaques 2 kg)**| **72,7 %** | **727 g** | **2 000 g** | **10 000 g** | **20 000 g** | Beurre Debic froid (+4 °C) travaillé en V1 sans chauffer |
-| **`[3]` Vert** | **Sucre semoule (Ratio d'Or)** | **65,5 %** | **655 g** | **1 800 g** | **9 000 g** | **18 000 g** | **Ratio d'Or 1 800 g** : caramel souple & croquant |
-| **`[3]` Vert** | **Fleur de sel de Guérande** | **0,7 %** | **7 g** | **20 g** | **100 g** | **200 g** | Cristaux croquants dans le feuilletage |
-| **SOUS-BLOC** | **BLOC BEURRE MANIÉ SUCRÉ** | **138,9 %** | **1 389 g** | **3 820 g pile** | **19 100 g pile** | **38 200 g pile** | **Plaque de beurre manié 40 × 30 cm par bac** |
+| **SOUS-TOTAL** | **DÉTREMPE CRYO 100 % GRUAU** | **181,6 %** | **1 816 g** | **5 000 g pile** | **25 000 g pile** | **50 000 g pile** | **Pâton de détrempe étalon calibré par bac** |
+| **`[3]` Vert** | **Beurre Tourage Debic 82 % (plaques 2 kg)**| **72,7 %** | **727 g** | **2 000 g** | **10 000 g** | **20 000 g** | Plaque entière assouplie à `12–14 °C` (JAMAIS mélangée à la feuille) |
+| **`[3]` Vert** | **Sucre semoule (Portefeuille à J)** | **65,5 %** | **655 g** | **1 800 g** | **9 000 g** | **18 000 g** | Enfermé dans la plaque de beurre juste avant le tourage |
+| **`[3]` Vert** | **Fleur de sel de Guérande** | **0,7 %** | **7 g** | **20 g** | **100 g** | **200 g** | Mélangée à sec au sucre avant fermeture en portefeuille |
+| **SOUS-BLOC** | **PORTEFEUILLE BEURRE-SUCRE (À J)** | **138,9 %** | **1 389 g** | **3 820 g pile** | **19 100 g pile** | **38 200 g pile** | **Montage extemporané juste avant le tourage** |
 | **TOTAL** | **PÂTON COMPLET PRÊT AU TOURAGE** | **320,5 %** | **3 205 g** | **8 820 g pile** | **44 100 g pile** | **88 200 g pile** | **Pâton touré 8 820 g net prêt au découpage** |
 | **`[4]` Finition**| **Cassonade (fond de moule)** | **PM** | **PM** | **PM** | **PM** | **PM** | Un peu de cassonade au fond du moule silicone avant dépose (caramélisation) |
 
@@ -119,19 +121,18 @@ Comparatif des conductivités thermiques des matériaux en atelier :
 
 ```mermaid
 flowchart TD
-    A["Détrempe Cryo 5 000 g\nPétrin Spirale : 7 min V1 + 3 à 4 min V2\nSortie Pâte : 20–21 °C (Zéro pointage)"] --> B["Galette 3 cm Bac Paneo\nFlash -35 °C (20 min) + Nuit à +2 °C / +4 °C"]
-    B --> C["Fabrication Beurre Manié au Pétrin (J-1) :\nBeurre Debic froid (+4 °C) + Sucre semoule (Ratio d'Or 1 800 g) + Fleur de sel\n1re vitesse lente sans chauffer le beurre ➔ Plaques 3 820 g (40 x 30 cm)"]
+    A["Détrempe Cryo 100 % Gruau (5 000 g)\nPétrin Spirale : 7 min V1 + 3 à 4 min V2\nSortie Pâte : 20–21 °C (Zéro pointage)"] --> B["Galette 3 cm Bac Paneo\nFlash -35 °C (20 min) + Nuit à +2 °C / +4 °C"]
+    B --> C["Montage Extemporané du Portefeuille (à J — juste avant tourage) :\nPlaque Beurre Debic 82 % (2 000 g à 12–14 °C) ouverte\n+ 1 800 g Sucre semoule & 20 g Fleur de sel mélangés à sec au centre\n➔ Refermer en portefeuille SANS MÉLANGER (zéro beurre manié)"]
     C --> D["Enchâssement & Tourage Rondo Compas / Polyline :\n1er Tour Simple (10 mm) ➔ Repos 15 min à +2 °C\n2e Tour Simple (8 mm) ➔ Drossage des chants"]
     D --> E["Façonnage Immédiat :\n- Indiv 100 g : Abaisse 6 mm (largeur 45 cm) ➔ Bandes de 2,2 cm roulées\n- Partage 400/600 g : Abaisse 4 mm ➔ Carrés pliés pointes au centre puis repliés en octogone"]
     E --> F["Cellule Flash -35 °C (45 min)\n➔ Stockage étanche sous housse à -18 °C"]
 ```
 
-### 3.1 Méthode de l'Enveloppe Express pour les Plaques de 3 820 g
-* **Pesée** : Peser des portions de **3 820 g** de beurre manié.
-* **Calibrage** : Placer la motte sur une feuille de papier sulfurisé pliée aux dimensions **40 × 30 cm** (fermer les 4 côtés comme une enveloppe).
-* **Aplatissage** : Donner 3 coups de rouleau : le beurre manié remplit naturellement l'enveloppe rectangulaire sur **2,5 cm d'épaisseur régulière** sans déborder.
-* **Gain d'Atelier** : **30 secondes chrono par plaque**, épaisseur constante, zéro coin vide lors de l'enchâssement.
-* Empiler sur grilles 60×40 (2 plaques par grille) et stocker une nuit à **+4 °C** (consistance 12–14 °C).
+### 3.1 Méthode Extemporanée du Portefeuille Beurre-Sucre (3 820 g — Zéro Contact Prolongé)
+* **Pourquoi ne jamais préparer la veille ni mélanger à la feuille** : le sucre semoule est fortement hygroscopique ; mélangé au beurre Debic 82 % (~16 % d'eau), il capte l'eau libre de l'émulsion, casse la structure lipidique et transforme le beurre en masse pâteuse et cassante qui ruine le produit.
+* **Mélange à sec** : peser **1 800 g de sucre semoule + 20 g de fleur de sel de Guérande** et les mélanger à sec dans un bac.
+* **Enfermement en portefeuille (à J)** : étaler/assouplir légèrement la plaque de **2 000 g de beurre Debic 82 %** (`12–14 °C`), verser le mélange sucre + fleur de sel au centre, puis **refermer hermétiquement le beurre en portefeuille** autour du sucre sans pétrir.
+* **Tassage & Enchâssement immédiat** : donner un léger coup de rouleau manuel pour tasser et chasser l'air, puis enchâsser **immédiatement** dans la détrempe froide 100 % Gruau et lancer les **2 Tours Simples** au laminoir.
 
 ---
 

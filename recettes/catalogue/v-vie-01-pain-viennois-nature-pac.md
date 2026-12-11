@@ -6,7 +6,7 @@
 * **Procédé Exclusif** : **Méthode Directe le Jour Même (Anti-Irrégularité Atelier & Zéro Cuisson de Roux)** : Pétrissage direct avec **Complexe Enzymatique Anti-Staling (Puratos Soft'r 1,5 % + S500 Kimo Short 1,5 %)** $\longrightarrow$ Pointage court en cuve (15–20 min) $\longrightarrow$ Division hydraulique 20 parts (Bacs 5 600 g) $\longrightarrow$ Façonnage mécanique sur façonneuse à tapis $\longrightarrow$ 1re Surgélation Flash -35 °C $\longrightarrow$ Pousse contrôlée étuve 26 °C (70 % vol.) $\longrightarrow$ 2e Blocage PAC (Sonde -10 °C à cœur) $\longrightarrow$ Cuisson directe 165 °C four ventilé
 * **Équipements Clés** : Pétrin spirale (capacité 200 kg), Diviseuse hydraulique 20 parts (bacs 5 600 g), Façonneuse à tapis, Pistolet à dorure, Cellule flash -35 °C, Four ventilé
 * **Format d'Atelier** : Double Page Vis-à-Vis (Page Gauche : Poste Pesée Tout en Grammes | Page Droite : Conduite Machine Directe, PAC & Cuisson)
-* **Version** : `v3.2-DIRECT-SOFTR-GRAMMES` | **Statut** : 🟢 Validé Production & Standard Atelier
+* **Version** : `v3.3-ZERO-PF-SOFTR-GRAMMES` | **Statut** : 🟢 Validé Production & Standard Atelier (Zéro Pâte Fermentée)
 
 ---
 
@@ -30,21 +30,20 @@
 
 | Phase & Ordre | Ingrédient d'Atelier | % Meunier | Base 1 000 g Farine | 1 Bac (20 pcs / 5 600 g) | 10 Bacs (200 pcs / 56 000 g) | 20 Bacs (400 pcs / 112 000 g) | 30 Bacs (600 pcs / 168 000 g) | Rôle Biochimique |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **`[1]` Bleu** | **Farine Gruau Rouge T45** | **70,0 %** | **700 g** | **1 760 g** | **17 600 g** | **35 200 g** | **52 800 g** | $W > 330$, ossature cryogénique PAC |
-| **`[1]` Bleu** | **Farine T65 Tradition pure** | **30,0 %** | **300 g** | **754 g** | **7 540 g** | **15 090 g** | **22 630 g** | Extensibilité ($L$), goût froment, zéro additif |
-| **`[1]` Bleu** | **Eau très froide (+1 °C)** | **38,0 %** | **380 g** | **955 g** | **9 550 g** | **19 110 g** | **28 670 g** | Hydratation directe, solvant des protéines |
-| **`[1]` Bleu** | **Œufs entiers liquides past.**| **18,0 %** | **180 g** | **453 g** | **4 530 g** | **9 050 g** | **13 580 g** | Lécithine, coloration dorée, mâche fine |
-| **`[1]` Bleu** | **Pâte Fermentée Viennoise (PFV)**| **20,0 %** | **200 g** | **503 g** | **5 030 g** | **10 060 g** | **15 090 g** | Force, arôme, régulation acide (pH 5,2) |
-| **`[1]` Bleu** | **Sucre cristal semoule** | **12,0 %** | **120 g** | **302 g** | **3 020 g** | **6 040 g** | **9 050 g** | Substrat levure, douceur viennoise |
-| **`[1]` Bleu** | **Trimoline (Sucre inverti)** | **4,0 %** | **40 g** | **101 g** | **1 010 g** | **2 010 g** | **3 020 g** | Abaisseur cryoscopique $\Delta T_f$, anti-dessèchement |
-| **`[1]` Bleu** | **Poudre de lait entier 26 %** | **3,0 %** | **30 g** | **75 g** | **750 g** | **1 510 g** | **2 260 g** | Fixation eau par caséines, finesse de mie |
-| **`[1]` Bleu** | **Sel fin d'atelier** | **2,0 %** | **20 g** | **50 g** | **500 g** | **1 010 g** | **1 510 g** | Resserrement ionique des gluténines |
-| **`[1]` Bleu** | **Levure fraîche L'Hirondelle Or**| **4,5 %** | **45 g** | **113 g** | **1 130 g** | **2 260 g** | **3 400 g** | Souche osmotolérante résistante au gel |
-| **`[1]` Bleu** | **Améliorant S500 Kimo Short** | **1,5 %** | **15 g** | **38 g** | **380 g** | **750 g** | **1 130 g** | Ponts disulfures (E300) + DATEM (PAC) |
-| **`[1]` Bleu** | **Améliorant Puratos Soft'r** | **1,5 %** | **15 g** | **38 g** | **380 g** | **750 g** | **1 130 g** | Amylase maltogénique : anti-rassis 7 jours |
-| **`[1]` Bleu** | **Extrait de vanille liquide** | **0,2 %** | **2 g** | **5 g** | **50 g** | **100 g** | **150 g** | Signature aromatique authentique |
-| **`[2]` Ambre** | **Margarine OPALE cuve** | **18,0 %** | **180 g** | **453 g** | **4 530 g** | **9 060 g** | **13 580 g** | Incorp. V2 : plasticité & tenue façonneuse tapis |
-| **SOUS-TOTAL**| **PÂTE AU BAC (280 G CRU)** | **222,7 %** | **2 227 g** | **5 600 g pile** | **56 000 g pile** | **112 000 g pile** | **168 000 g pile** | **Calibré pile à 5 600 g net / bac (20 pièces)** |
+| **`[1]` Bleu** | **Farine Gruau Rouge T45** | **70,0 %** | **700 g** | **1 934 g** | **19 340 g** | **38 680 g** | **58 020 g** | $W > 330$, ossature cryogénique PAC |
+| **`[1]` Bleu** | **Farine T65 Tradition pure** | **30,0 %** | **300 g** | **829 g** | **8 290 g** | **16 580 g** | **24 870 g** | Extensibilité ($L$), goût froment, zéro additif |
+| **`[1]` Bleu** | **Eau très froide (+1 °C)** | **38,0 %** | **380 g** | **1 050 g** | **10 500 g** | **21 000 g** | **31 500 g** | Hydratation directe, solvant des protéines |
+| **`[1]` Bleu** | **Œufs entiers liquides past.**| **18,0 %** | **180 g** | **497 g** | **4 970 g** | **9 940 g** | **14 910 g** | Lécithine, coloration dorée, mâche fine |
+| **`[1]` Bleu** | **Sucre cristal semoule** | **12,0 %** | **120 g** | **332 g** | **3 320 g** | **6 640 g** | **9 960 g** | Substrat levure, douceur viennoise |
+| **`[1]` Bleu** | **Trimoline (Sucre inverti)** | **4,0 %** | **40 g** | **111 g** | **1 110 g** | **2 220 g** | **3 330 g** | Abaisseur cryoscopique $\Delta T_f$, anti-dessèchement |
+| **`[1]` Bleu** | **Poudre de lait entier 26 %** | **3,0 %** | **30 g** | **83 g** | **830 g** | **1 660 g** | **2 490 g** | Fixation eau par caséines, finesse de mie |
+| **`[1]` Bleu** | **Sel fin d'atelier** | **2,0 %** | **20 g** | **55 g** | **550 g** | **1 100 g** | **1 650 g** | Resserrement ionique des gluténines |
+| **`[1]` Bleu** | **Levure fraîche L'Hirondelle Or**| **4,5 %** | **45 g** | **124 g** | **1 240 g** | **2 480 g** | **3 720 g** | Souche osmotolérante résistante au gel |
+| **`[1]` Bleu** | **Améliorant S500 Kimo Short** | **1,5 %** | **15 g** | **41 g** | **410 g** | **820 g** | **1 230 g** | Ponts disulfures (E300) + DATEM (PAC) |
+| **`[1]` Bleu** | **Améliorant Puratos Soft'r** | **1,5 %** | **15 g** | **41 g** | **410 g** | **820 g** | **1 230 g** | Amylase maltogénique : anti-rassis 7 jours |
+| **`[1]` Bleu** | **Extrait de vanille liquide** | **0,2 %** | **2 g** | **6 g** | **60 g** | **120 g** | **180 g** | Signature aromatique authentique |
+| **`[2]` Ambre** | **Margarine OPALE cuve** | **18,0 %** | **180 g** | **497 g** | **4 970 g** | **9 940 g** | **14 910 g** | Incorp. V1/V2 : plasticité & tenue façonneuse tapis |
+| **SOUS-TOTAL**| **PÂTE AU BAC (280 G CRU · 0 % PF)** | **202,7 %** | **2 027 g** | **5 600 g pile** | **56 000 g pile** | **112 000 g pile** | **168 000 g pile** | **Calibré pile à 5 600 g net / bac (20 pièces · Zéro PF)** |
 | **`[3]` Finition** | **Dorure Végétale au pistolet** | Q.S. | PM | 50 g | 500 g | 1 000 g | 1 500 g | Pulvérisation fine buse 1,2 mm (1,5 bar) |
 
 ---
@@ -77,7 +76,7 @@ flowchart TD
 
 ### Étape 1 : Pétrissage Haute Rétention & Conduite Thermique
 1. **Chargement Séparé & Frasage Biphasique (`[1]`)** :
-   * **Chargement anti-oubli dès le départ** : verser l'eau très froide (`+1 °C`), le sel, les œufs, la PFV, le sucre, la Trimoline, la poudre de lait, les améliorants et la vanille au fond, recouvrir des farines (Gruau T45 + T65), puis **émietter la levure fraîche *L'Hirondelle Or* tout en haut sur le dôme de farine sèche** (loin du sel et de l'eau glacée).
+   * **Chargement anti-oubli dès le départ (Zéro pâte fermentée)** : verser l'eau très froide (`+1 °C`), le sel, les œufs, le sucre, la Trimoline, la poudre de lait, les améliorants et la vanille au fond, recouvrir des farines (Gruau T45 + T65), puis **émietter la levure fraîche *L'Hirondelle Or* tout en haut sur le dôme de farine sèche** (loin du sel et de l'eau glacée).
    * Frasage pendant **5 minutes en 1ʳᵉ vitesse**.
 2. **Développement du Réseau & Émulsion Lipidique** :
    * Passer en **2ᵉ vitesse pendant 4 minutes** jusqu'à amorce de lissage.
@@ -131,4 +130,5 @@ flowchart TD
 ---
 
 ### Historique des versions
+* **`v3.3` (2026-12-11)** : Suppression complète de la pâte fermentée (**0 % PF**), recalibrage exact des pesées à `5 600 g` pile / bac (`202,7 %`). Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md).
 * **`v3.2` (2026-11-29)** : Chargement séparé cuve (levure sur dôme de farine), pointage `5–10 min max` si Stock 1 `-35 °C`, rampe chambre programmée, arrêt `75–80 %`, cuisson **ventilation faible 5 min**. Voir [CHANGELOG_RECETTES.md](../CHANGELOG_RECETTES.md) • Archive `v3.1` : [PAC_v3.1_2026-11-29/](../archives/historique_versions/PAC_v3.1_2026-11-29/).

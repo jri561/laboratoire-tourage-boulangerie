@@ -12,18 +12,31 @@
 | **Allergènes** | **Gluten (T65), Œufs & Lait** | Ne jamais vendre « sans gluten » |
 | **Brassage Trémie** | **Toutes les 20 min** | Au fouet manuel (le sarrasin décante) |
 
-### Pesées Galettes Sarrasin (Paquets de 6 galettes)
-| Phase | Ingrédient | 10 Paq. de 6 (2 kg) | 20 Paq. de 6 (4 kg) | 30 Paq. de 6 (6 kg) | 40 Paq. de 6 (8 kg) | 50 Paq. de 6 (10 kg) |
+### 1. Petites & Moyennes Fournées — 5 à 25 Paquets de 6 (1 à 5 kg blé noir)
+| Phase | Ingrédient | 5 Paq. (1 kg) | 10 Paq. (2 kg) | 15 Paq. (3 kg) | 20 Paq. (4 kg) | 25 Paq. (5 kg) |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Eau (1ʳᵉ partie)** | **2 750 g** | **5 500 g** | **8 250 g** | **11 000 g** | **13 750 g** |
-| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Poudre de lait entier 26 %** | **250 g** | **500 g** | **750 g** | **1 000 g** | **1 250 g** |
-| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Sel fin** | **65 g** | **130 g** | **195 g** | **260 g** | **325 g** |
-| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Farine de blé noir (Sarrasin)** | **2 000 g** | **4 000 g** | **6 000 g** | **8 000 g** | **10 000 g** |
-| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Farine T65 BM** | **550 g** | **1 100 g** | **1 650 g** | **2 200 g** | **2 750 g** |
-| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Œufs entiers liquides** | **550 g** | **1 100 g** | **1 650 g** | **2 200 g** | **2 750 g** |
-| *S-TOT* | *SOUS-TOTAL PHASE 1 (BASE SERRÉE)* | *6 165 g* | *12 330 g* | *18 495 g* | *24 660 g* | *30 825 g* |
-| `Phase 2 • Allongement (Fouet — V1 5 min)` | **Eau (2ᵉ partie — allongement)** | **1 000 g** | **2 000 g** | **3 000 g** | **4 000 g** | **5 000 g** |
-| **TOTAL** | **MASSE TOTALE APPAREIL** | **7 165 g** | **14 330 g** | **21 495 g** | **28 660 g** | **35 825 g** |
+| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Eau (1ʳᵉ partie)** | **1 375 g** | **2 750 g** | **4 125 g** | **5 500 g** | **6 875 g** |
+| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Poudre de lait entier 26 %** | **125 g** | **250 g** | **375 g** | **500 g** | **625 g** |
+| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Sel fin** | **33 g** | **65 g** | **98 g** | **130 g** | **163 g** |
+| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Farine de blé noir (Sarrasin)** | **1 000 g** | **2 000 g** | **3 000 g** | **4 000 g** | **5 000 g** |
+| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Farine T65 BM** | **275 g** | **550 g** | **825 g** | **1 100 g** | **1 375 g** |
+| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Œufs entiers liquides** | **275 g** | **550 g** | **825 g** | **1 100 g** | **1 375 g** |
+| *S-TOT* | *SOUS-TOTAL PHASE 1 (BASE SERRÉE)* | *3 083 g* | *6 165 g* | *9 248 g* | *12 330 g* | *15 413 g* |
+| `Phase 2 • Allongement (Fouet — V1 5 min)` | **Eau (2ᵉ partie — allongement)** | **500 g** | **1 000 g** | **1 500 g** | **2 000 g** | **2 500 g** |
+| **TOTAL** | **MASSE TOTALE APPAREIL** | **3 583 g** | **7 165 g** | **10 748 g** | **14 330 g** | **17 913 g** |
+
+### 2. Grandes Fournées — 30 à 50 Paquets de 6 (6 à 10 kg blé noir)
+| Phase | Ingrédient | 30 Paq. (6 kg) | 35 Paq. (7 kg) | 40 Paq. (8 kg) | 45 Paq. (9 kg) | 50 Paq. (10 kg) |
+| :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Eau (1ʳᵉ partie)** | **8 250 g** | **9 625 g** | **11 000 g** | **12 375 g** | **13 750 g** |
+| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Poudre de lait entier 26 %** | **750 g** | **875 g** | **1 000 g** | **1 125 g** | **1 250 g** |
+| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Sel fin** | **195 g** | **228 g** | **260 g** | **293 g** | **325 g** |
+| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Farine de blé noir (Sarrasin)** | **6 000 g** | **7 000 g** | **8 000 g** | **9 000 g** | **10 000 g** |
+| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Farine T65 BM** | **1 650 g** | **1 925 g** | **2 200 g** | **2 475 g** | **2 750 g** |
+| `Phase 1 • Base serrée (Fouet — V. max 10 min)` | **Œufs entiers liquides** | **1 650 g** | **1 925 g** | **2 200 g** | **2 475 g** | **2 750 g** |
+| *S-TOT* | *SOUS-TOTAL PHASE 1 (BASE SERRÉE)* | *18 495 g* | *21 578 g* | *24 660 g* | *27 743 g* | *30 825 g* |
+| `Phase 2 • Allongement (Fouet — V1 5 min)` | **Eau (2ᵉ partie — allongement)** | **3 000 g** | **3 500 g** | **4 000 g** | **4 500 g** | **5 000 g** |
+| **TOTAL** | **MASSE TOTALE APPAREIL** | **21 495 g** | **25 078 g** | **28 660 g** | **32 243 g** | **35 825 g** |
 
 <!-- PAGE_BREAK -->
 

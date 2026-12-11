@@ -31,17 +31,17 @@
 ### TABLEAU A : APPAREIL GALETTES SARRASIN GIROCRÊPES (RÉF. `C-GAL-01`)
 *Pesée en 2 temps : Phase 1 Frasage serré $\rightarrow$ Phase 2 Allongement progressif pour viscosité constante.*
 
-| INGRÉDIENT | ÉTAPE | % BOULANGER | BASE 1 KG BLÉ NOIR | 10 PQTS (2 KG) | 20 PQTS (4 KG) | 30 PQTS (6 KG) | 40 PQTS (8 KG) | 50 PQTS (10 KG) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Eau purifiée (1ʳᵉ partie)** | 1 | 137,5 % | 1 375 g | 2 750 g | 5 500 g | 8 250 g | 11 000 g | 13 750 g |
-| **Poudre de lait entier 26%** | 1 | 12,5 % | 125 g | 250 g | 500 g | 750 g | 1 000 g | 1 250 g |
-| **Sel fin purifié** | 1 | 3,25 % | 33 g | 65 g | 130 g | 195 g | 260 g | 325 g |
-| **Farine de blé noir (Sarrasin breton)** | 1 | **100,0 %** | **1 000 g** | **2 000 g** | **4 000 g** | **6 000 g** | **8 000 g** | **10 000 g** |
-| **Farine T65 conventionnelle BM** *(liant d'accroche mécanique — Moulin de Cadillac)* | 1 | 27,5 % | 275 g | 550 g | 1 100 g | 1 650 g | 2 200 g | 2 750 g |
-| **Œufs entiers liquides** | 1 | 27,5 % | 275 g | 550 g | 1 100 g | 1 650 g | 2 200 g | 2 750 g |
-| *-- SOUS-TOTAL PHASE 1 (BASE SERRÉE) --* | — | — | *3 083 g* | *6 165 g* | *12 330 g* | *18 495 g* | *24 660 g* | *30 825 g* |
-| **Eau purifiée (2ᵉ partie - Allongement)**| 2 | 50,0 % | 500 g | 1 000 g | 2 000 g | 3 000 g | 4 000 g | 5 000 g |
-| **MASSE TOTALE APPAREIL HOMOGÈNE** | — | — | **3 583 g** | **7 165 g** | **14 330 g** | **21 495 g** | **28 660 g** | **35 825 g** |
+| INGRÉDIENT | ÉTAPE | % BOULANGER | 5 PQTS (1 KG) | 10 PQTS (2 KG) | 15 PQTS (3 KG) | 20 PQTS (4 KG) | 25 PQTS (5 KG) | 30 PQTS (6 KG) | 35 PQTS (7 KG) | 40 PQTS (8 KG) | 45 PQTS (9 KG) | 50 PQTS (10 KG) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Eau purifiée (1ʳᵉ partie)** | 1 | 137,5 % | 1 375 g | 2 750 g | 4 125 g | 5 500 g | 6 875 g | 8 250 g | 9 625 g | 11 000 g | 12 375 g | 13 750 g |
+| **Poudre de lait entier 26%** | 1 | 12,5 % | 125 g | 250 g | 375 g | 500 g | 625 g | 750 g | 875 g | 1 000 g | 1 125 g | 1 250 g |
+| **Sel fin purifié** | 1 | 3,25 % | 33 g | 65 g | 98 g | 130 g | 163 g | 195 g | 228 g | 260 g | 293 g | 325 g |
+| **Farine de blé noir (Sarrasin breton)** | 1 | **100,0 %** | **1 000 g** | **2 000 g** | **3 000 g** | **4 000 g** | **5 000 g** | **6 000 g** | **7 000 g** | **8 000 g** | **9 000 g** | **10 000 g** |
+| **Farine T65 conventionnelle BM** *(liant d'accroche mécanique — Moulin de Cadillac)* | 1 | 27,5 % | 275 g | 550 g | 825 g | 1 100 g | 1 375 g | 1 650 g | 1 925 g | 2 200 g | 2 475 g | 2 750 g |
+| **Œufs entiers liquides** | 1 | 27,5 % | 275 g | 550 g | 825 g | 1 100 g | 1 375 g | 1 650 g | 1 925 g | 2 200 g | 2 475 g | 2 750 g |
+| *-- SOUS-TOTAL PHASE 1 (BASE SERRÉE) --* | — | — | *3 083 g* | *6 165 g* | *9 248 g* | *12 330 g* | *15 413 g* | *18 495 g* | *21 578 g* | *24 660 g* | *27 743 g* | *30 825 g* |
+| **Eau purifiée (2ᵉ partie - Allongement)**| 2 | 50,0 % | 500 g | 1 000 g | 1 500 g | 2 000 g | 2 500 g | 3 000 g | 3 500 g | 4 000 g | 4 500 g | 5 000 g |
+| **MASSE TOTALE APPAREIL HOMOGÈNE** | — | — | **3 583 g** | **7 165 g** | **10 748 g** | **14 330 g** | **17 913 g** | **21 495 g** | **25 078 g** | **28 660 g** | **32 243 g** | **35 825 g** |
 
 ---
 

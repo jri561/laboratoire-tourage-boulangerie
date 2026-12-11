@@ -795,7 +795,7 @@ def render_page_body(md_block: str, is_right: bool, fiche_num: str = "") -> tupl
             in_tbl = False
 
     density_cls = ""
-    if (total_tbl_rows > 30) or (total_tbl_rows >= 25 and num_tables >= 2) or (total_tbl_rows >= 20 and max_cols >= 7):
+    if (total_tbl_rows > 30) or (total_tbl_rows >= 25 and num_tables >= 2) or (total_tbl_rows >= 24 and max_cols >= 7):
         density_cls = "ultra-compact"
     elif (total_tbl_rows >= 17 and max_cols >= 6) or (total_tbl_rows > 17) or (total_tbl_rows >= 15 and has_reperes):
         density_cls = "semi-compact"

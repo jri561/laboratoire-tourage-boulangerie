@@ -10,6 +10,31 @@ Ce registre trace chaque évolution des recettes validées du laboratoire afin d
 
 ---
 
+## Correctifs Atelier — 2026-12-11 (Kouign-Amann `v2.1`, Pains Viennois `v3.3`, Crêpes & Galettes)
+
+* **Archive avant modification** : [Viennois_Kouign_Crepes_2026-12-03_archive_2026-12-11/](archives/historique_versions/Viennois_Kouign_Crepes_2026-12-03_archive_2026-12-11/).
+
+### `Kouign-Amann — v2.1` (2026-12-11) — 🟢 Active
+* **Fichiers concernés** : `05-fiche-atelier-kouign-amann.md`, `kouign-amann-pac.md`, `INDEX_RECETTES.md`, `skills/maitre-tourrier-boulanger/SKILL.md`.
+* **Changements exacts** :
+  * **Farine détrempe** : passage de `100 % Farine T65 Tradition` à **`100 % Farine Gruau Rouge T45`** (`2 750 g` / bac, validé par essais fournil).
+  * **Suppression définitive du beurre manié sucré** : retour à l'**ancienne méthode du portefeuille extemporané juste avant le tourage (à J)** — enfermer les `1 800 g` de sucre semoule + `20 g` de fleur de sel mélangés à sec au cœur de la plaque de beurre Debic 82 % (`2 000 g` à `12–14 °C`) sans jamais mélanger à la feuille.
+* **Motif métier** : le mélange mécanique du sucre dans le beurre fait absorber l'eau libre du beurre (~16 % dans le Debic 82 %) par le sucre, rendant le beurre cassant et pâteux et détruisant le produit au laminage.
+
+### `Pains Viennois Nature & Chocolat — v3.3` (2026-12-11) — 🟢 Active
+* **Fichiers concernés** : `03-fiche-atelier-pain-viennois-nature-et-chocolat-pac.md`, `v-vie-01-pain-viennois-nature-pac.md`, `v-vie-02-pain-viennois-chocolat-pac.md`, `v-vie-01-bis-pain-viennois-huile-pac-essais.md`, `INDEX_RECETTES.md`.
+* **Changements exacts** :
+  * **Suppression totale de la pâte fermentée (`20 %` $\rightarrow$ `0 % PF`)** sur Nature (`280 g`), Chocolat (`140 g`) et essais huile.
+  * **Recalibrage exact des pesées** à **`5 600 g` pile / bac** (`56 000 g` / 10 bacs, `112 000 g` / 20 bacs, `168 000 g` / 30 bacs) avec multiples linéaires exacts (`×1`, `×10`, `×20`, `×30`) et conservation de la charge pépites chocolat à `585 g` / bac (`14,6 g` / pièce).
+
+### `Crêpes Froment (14) & Galettes Blé Noir (15)` (2026-12-11) — 🟢 Active
+* **Fichiers concernés** : `14-fiche-atelier-crepes-froment-girocrepes.md`, `15-fiche-atelier-galettes-ble-noir-girocrepes.md`, `crepes-froment-girocrepes.md`, `galettes-ble-noir-girocrepes.md`.
+* **Changements exacts** :
+  * **Crêpes de Froment** : rétablissement complet des **8 paliers par pas de 2 kg** (`12, 25, 37, 50, 65, 75, 85, 100 paquets de 6` = `2 à 16 kg` de farine) en 2 tableaux lisibles sur la Page Gauche (en conservant la formule validée Eau 2 `950 g` / 2 kg et `10 min V. max + 5 min V1`).
+  * **Galettes de Blé Noir** : ajout de tous les **10 paliers intermédiaires par pas de 1 kg de sarrasin / 5 paquets** (`5, 10, 15, 20, 25, 30, 35, 40, 45, 50 paquets de 6` = `1 à 10 kg` de blé noir) en 2 tableaux lisibles sur la Page Gauche.
+
+---
+
 ## Gamme Viennoiserie PAC (`PLF` + `Viennoises` + `Brioches`)
 
 ### `PLF Commune — v3.3` (2026-12-01) — 🟢 Active
