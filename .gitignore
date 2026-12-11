@@ -16,3 +16,8 @@ __pycache__/
 .agents/
 *.swp
 .DS_Store
+
+# Application Rust Planning Atelier (build, données locales & secrets)
+management/app_planning_rust/target/
+management/app_planning_rust/data/
+management/app_planning_rust/.env

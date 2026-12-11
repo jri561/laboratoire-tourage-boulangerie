@@ -1,0 +1,7 @@
+# Bloc à ajouter dans /etc/caddy/Caddyfile sur le VPS (34.29.208.55)
+# Puis valider et redémarrer :
+#   sudo caddy validate --config /etc/caddy/Caddyfile && sudo systemctl restart caddy
+
+planning.34-29-208-55.sslip.io {
+    reverse_proxy 127.0.0.1:8085
+}

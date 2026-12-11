@@ -1,0 +1,158 @@
+{
+  "atelier_nom": "Laboratoire Tourage & Boulangerie",
+  "sous_titre": "Gestion d'équipe • Traçabilité Octopus • Plan de Nettoyage",
+  "equipe": [
+    {
+      "id": "theau",
+      "nom": "Théau",
+      "contrat_heures": 40,
+      "role": "Responsable / Production",
+      "couleur_badge": "#0f172a"
+    },
+    {
+      "id": "pascal",
+      "nom": "Pascal",
+      "contrat_heures": 40,
+      "role": "Production",
+      "couleur_badge": "#2563eb"
+    },
+    {
+      "id": "lucas",
+      "nom": "Lucas",
+      "contrat_heures": 35,
+      "role": "Cuiseur principal (Four)",
+      "couleur_badge": "#0f766e"
+    },
+    {
+      "id": "adrien",
+      "nom": "Adrien",
+      "contrat_heures": 35,
+      "role": "Production & Remplaçant Four",
+      "couleur_badge": "#b45309"
+    }
+  ],
+  "regles_horaires": {
+    "standard_40h": "05h00 – 13h00",
+    "four_35h": "04h00 – 11h00",
+    "four_40h": "04h00 – 12h00",
+    "standard_35h": "06h00 – 13h00"
+  },
+  "octopus_rappels": {
+    "ouverture": {
+      "titre": "OUVERTURE LABO",
+      "sous_titre": "PREMIER ARRIVÉ",
+      "couleur": "#2563eb",
+      "actions": [
+        "Ouvrir l'application Octopus HACCP dès l'arrivée au laboratoire.",
+        "Effectuer tous les relevés de températures dès 04h00 (poste du four / 1er arrivé) : chambres froides positives (+0/+2 °C), négatives (-18 °C) et cellule flash.",
+        "Vérifier l'absence d'alerte ou de dérive de température avant de démarrer la production.",
+        "En cas d'anomalie thermique : noter l'action corrective dans Octopus et prévenir l'équipe."
+      ]
+    },
+    "production": {
+      "titre": "EN PRODUCTION",
+      "sous_titre": "TOUTE L'ÉQUIPE",
+      "couleur": "#0f766e",
+      "actions": [
+        "Saisir la traçabilité sur Octopus à chaque ouverture de lot ou matière première (beurre, farine, œufs, crèmes, garnitures).",
+        "Scanner ou photographier les étiquettes fournisseurs au fil de l'eau (ne pas attendre la fin de journée).",
+        "Renseigner les DLC secondaires et l'étiquetage de chaque préparation ou bac stocké.",
+        "Valider les tâches planifiées du jour dans Octopus dès qu'elles sont réalisées."
+      ]
+    },
+    "fermeture": {
+      "titre": "FERMETURE LABO",
+      "sous_titre": "DERNIER PARTI",
+      "couleur": "#b45309",
+      "actions": [
+        "Effectuer les relevés de températures en partant sur Octopus avant de quitter le labo.",
+        "Contrôler que toutes les saisies de traçabilité et tâches du jour sont bien clôturées dans Octopus.",
+        "Valider les opérations du Plan de Nettoyage réalisées dans la journée sur Octopus.",
+        "Vérifier la fermeture des portes des chambres froides, l'arrêt des machines et l'évacuation des déchets."
+      ]
+    }
+  },
+  "plan_nettoyage": {
+    "etapes_methode": [
+      "1. Débarrasser / Dépoussiérer à sec",
+      "2. Nettoyer / Dégraisser",
+      "3. Rincer à l'eau potable",
+      "4. Désinfecter (temps de contact)",
+      "5. Rincer si contact alim. & Sécher"
+    ],
+    "frequences": {
+      "quotidien": [
+        {
+          "zone": "Plans de travail, tours & balances",
+          "indications": "Raclage des pâtes et farines à sec, lavage au détergent alimentaire, rinçage puis désinfection en fin de poste.",
+          "point_vigilance": "Ne jamais mouiller les afficheurs des balances ; essuyer avec lavette humide dédiée."
+        },
+        {
+          "zone": "Pétrins spirale & cuves",
+          "indications": "Grattage complet de la cuve, spirale et brise-pâte, lavage eau chaude + détergent, rinçage et séchage soigné.",
+          "point_vigilance": "Couper l'alimentation avant intervention ; sécher le fond de cuve pour éviter l'oxydation."
+        },
+        {
+          "zone": "Laminoir Rondo, Polyline & Croissomat",
+          "indications": "Nettoyage à sec prioritaire (brosses, racloirs, aspiration farines), dégraissage alimentaire des tapis et guides.",
+          "point_vigilance": "Zéro jet d'eau sur les moteurs, capteurs et armoires électriques ; séchage complet des bandes."
+        },
+        {
+          "zone": "Sols, siphons & zone déchets",
+          "indications": "Balayage humide/raclage des farines, lavage détergent-désinfectant, vidage et nettoyage des poubelles et siphons.",
+          "point_vigilance": "Évacuer les cartons hors zone de production ; nettoyer les grilles de siphons chaque jour."
+        }
+      ],
+      "hebdomadaire": [
+        {
+          "zone": "Chambres froides (positive & négative)",
+          "indications": "Nettoyage et désinfection des étagères, sols, poignées et joints de portes ; contrôle du rangement FIFO / DLC.",
+          "point_vigilance": "Vérifier l'étanchéité des joints et l'absence de givre excessif ou de condensation."
+        },
+        {
+          "zone": "Bacs Paneo, grilles 60×40 & échelles",
+          "indications": "Dégraissage complet en plonge ou lave-batterie, désinfection et séchage complet avant remise en rotation.",
+          "point_vigilance": "Ne jamais empiler de bacs ou plaques encore humides."
+        },
+        {
+          "zone": "Cellule de surgélation flash",
+          "indications": "Dégivrage programmé si nécessaire, essuyage des parois intérieures, glissières et joint de porte.",
+          "point_vigilance": "Travailler porte ouverte hors cycle et attendre la remise en température avant chargement."
+        },
+        {
+          "zone": "Points de contact & Tablette Octopus",
+          "indications": "Désinfection des poignées, interrupteurs, robinetterie, poignées de fours et écran de la tablette Octopus.",
+          "point_vigilance": "Utiliser une lingette désinfectante adaptée sans excès de liquide sur les écrans."
+        }
+      ],
+      "mensuel": [
+        {
+          "zone": "Hottes, filtres & extractions",
+          "indications": "Démontage des filtres à graisses, trempage dégraissant intensif, rinçage, séchage et nettoyage des parois de hotte.",
+          "point_vigilance": "Vérifier l'évacuation des condensats et l'absence d'accumulation grasse."
+        },
+        {
+          "zone": "Arrière & dessous des machines sur roulettes",
+          "indications": "Déplacement sécurisé du matériel (laminoir, tables, échelles), aspiration complète, dégraissage et désinfection du sol.",
+          "point_vigilance": "Débrancher les équipements mobiles avant déplacement ; contrôler l'état des câbles."
+        },
+        {
+          "zone": "Réserve sèche & stockage emballages",
+          "indications": "Dépoussiérage complet des rayonnages, nettoyage du sol, contrôle de l'intégrité des sacs et absence de nuisibles.",
+          "point_vigilance": "Respecter la règle zéro palette/sac posé directement au sol (surélévation minimale)."
+        },
+        {
+          "zone": "Contrôle visuel évaporateurs & murs",
+          "indications": "Lessivage des murs lavables éclaboussés, contrôle visuel de la propreté des grilles de ventilation froid.",
+          "point_vigilance": "Signaler immédiatement au responsable toute anomalie mécanique ou fuite détectée."
+        }
+      ]
+    },
+    "regles_securite": [
+      "Respecter strictement les dosages et temps de contact indiqués sur les fiches techniques des produits (agréés contact alimentaire).",
+      "Porter les EPI adaptés lors des opérations chimiques ou haute température (gants, lunettes si transvasement).",
+      "Ne jamais mélanger deux produits chimiques (risque de dégagement toxique).",
+      "Toute opération hebdomadaire ou mensuelle réalisée doit être cochée et validée dans Octopus."
+    ]
+  }
+}

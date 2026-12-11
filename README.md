@@ -9,7 +9,12 @@ Ce projet centralise l'ingénierie des formulations, le catalogue des fiches tec
 ```
 laboratoire-tourage-boulangerie/
 ├── INDEX_RECETTES.md              # Tableau de bord général des produits et statuts
+├── INDEX_MANAGEMENT.md            # Tableau de bord gestion d'équipe, Octopus & nettoyage
 ├── README.md                      # Guide d'exploitation du projet
+├── management/
+│   ├── config_atelier.json        # Équipe, rappels Octopus HACCP & plan de nettoyage
+│   ├── plannings/                 # Plannings hebdomadaires et calendriers mensuels
+│   └── affiches/                  # Textes de référence des affiches murales
 ├── recettes/
 │   ├── catalogue/                 # Fiches techniques validées en production
 │   │   ├── croissant-pac-excellence.md
@@ -18,7 +23,8 @@ laboratoire-tourage-boulangerie/
 │   ├── essais/                    # Formulations en cours de test au labo
 │   └── archives/                  # Anciennes versions et recettes historiques
 ├── scripts/
-│   └── calculateur_fournee.py     # Calcul automatique des pesées et balance eau/glace
+│   ├── calculateur_fournee.py     # Calcul automatique des pesées et balance eau/glace
+│   └── generate_management_pdf.py # Génération PDF des plannings, calendriers et affiches
 └── skills/
     └── maitre-tourrier-boulanger/ # Le cerveau expert embarqué avec le projet
         ├── SKILL.md               # Directives de formulation et de posture
@@ -43,6 +49,13 @@ Pour obtenir les pesées exactes au gramme près et savoir s'il faut ajouter de 
 ```bash
 # Exemple pour 10 bacs de PLF PAC avec une température de labo à 26 °C :
 python3 scripts/calculateur_fournee.py --bacs 10 --t-piece 26.0 --t-farine 22.0
+```
+
+### Générer les plannings et affiches d'équipe
+Pour produire les PDF prêts à imprimer (plannings, calendrier mensuel, rappels Octopus et plan de nettoyage) dans `exports_pdf/management/` (voir aussi [INDEX_MANAGEMENT.md](INDEX_MANAGEMENT.md)) :
+
+```bash
+python3 scripts/generate_management_pdf.py --all
 ```
 
 ---

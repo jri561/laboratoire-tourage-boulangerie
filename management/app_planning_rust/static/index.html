@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planning & Management — Laboratoire Tourage & Boulangerie</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <style id="print-orientation-style"></style>
+</head>
+<body>
+  <!-- Écran de connexion privé (Théau) -->
+  <main id="login-view" class="login-screen hidden">
+    <section class="login-card">
+      <div class="login-brand">
+        <span class="brand-tag">ACCÈS PRIVÉ</span>
+        <h1>Laboratoire Tourage & Boulangerie</h1>
+        <p>Gestion des plannings, calendriers et affiches HACCP (Octopus & PND)</p>
+      </div>
+      <form id="login-form" class="login-form">
+        <label for="login-password">Mot de passe administrateur (Théau)</label>
+        <input id="login-password" type="password" autocomplete="current-password" required placeholder="••••••••••••">
+        <div id="login-error" class="form-error hidden" role="alert"></div>
+        <button id="login-submit" type="submit" class="btn btn-primary btn-full">Se connecter</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Application principale -->
+  <div id="app-shell" class="app-shell hidden">
+    <header class="app-header no-print">
+      <div class="header-left">
+        <div class="header-title-row">
+          <span class="header-logo">ATELIER</span>
+          <h1 id="header-atelier-nom">Laboratoire Tourage & Boulangerie</h1>
+        </div>
+        <nav class="tabs" aria-label="Navigation principale">
+          <button type="button" class="tab-btn active" data-tab="planning">Planning Semaine</button>
+          <button type="button" class="tab-btn" data-tab="calendrier">Calendrier Mensuel</button>
+          <button type="button" class="tab-btn" data-tab="affiches">Affiches Octopus & PND</button>
+        </nav>
+      </div>
+      <div class="header-right">
+        <span class="user-badge">Théau</span>
+        <button id="btn-logout" type="button" class="btn btn-ghost">Déconnexion</button>
+      </div>
+    </header>
+
+    <div id="toast" class="toast hidden no-print" role="status" aria-live="polite"></div>
+
+    <!-- ONGLET 1 : PLANNING SEMAINE -->
+    <section id="tab-planning" class="tab-panel">
+      <div class="toolbar no-print">
+        <div class="toolbar-group">
+          <button id="btn-prev-week" type="button" class="btn btn-secondary">← Préc.</button>
+          <input id="week-picker" type="week" aria-label="Semaine ISO">
+          <button id="btn-next-week" type="button" class="btn btn-secondary">Suiv. →</button>
+          <button id="btn-today-week" type="button" class="btn btn-ghost">Semaine actuelle</button>
+        </div>
+        <div class="toolbar-group">
+          <span id="rotation-pill" class="rotation-pill">Rotation A</span>
+          <button id="btn-toggle-rotation" type="button" class="btn btn-secondary">Basculer Rotation A ↔ B</button>
+          <button id="btn-print-planning" type="button" class="btn btn-primary">Imprimer / PDF A4</button>
+        </div>
+      </div>
+
+      <div id="planning-alerts" class="alerts-stack no-print"></div>
+
+      <article id="printable-planning" class="print-sheet landscape-sheet">
+        <div class="sheet-topbar">
+          <div>
+            <h2 id="sheet-week-title" class="sheet-title">PLANNING ÉQUIPE</h2>
+            <p id="sheet-week-sub" class="sheet-sub"></p>
+          </div>
+          <div id="sheet-week-badge" class="sheet-badge">ROTATION A</div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="planning-table" id="planning-table">
+            <thead id="planning-thead"></thead>
+            <tbody id="planning-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="sheet-bottom-grid">
+          <div class="info-card">
+            <div class="info-card-head">
+              <h3>Notes & Consignes de la semaine</h3>
+              <button id="btn-save-notes" type="button" class="btn btn-xs btn-secondary no-print">Enregistrer</button>
+            </div>
+            <textarea id="week-notes-input" class="notes-textarea no-print" rows="2"></textarea>
+            <p id="week-notes-print" class="notes-print-only"></p>
+          </div>
+
+          <div class="info-card info-card-octopus">
+            <h3>Réflexes Octopus — Ouverture (04h) & Fermeture</h3>
+            <div id="octopus-duties-grid" class="duties-grid"></div>
+          </div>
+        </div>
+
+        <div class="sheet-footer">
+          <span id="sheet-team-footer">Équipe : Théau, Pascal, Lucas, Adrien</span>
+          <span>Poste du four : 04h00–11h00 (35h) / 04h00–12h00 (40h) • Relevés & traçabilité sur Octopus</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- ONGLET 2 : CALENDRIER MENSUEL -->
+    <section id="tab-calendrier" class="tab-panel hidden">
+      <div class="toolbar no-print">
+        <div class="toolbar-group">
+          <button id="btn-prev-month" type="button" class="btn btn-secondary">← Mois préc.</button>
+          <input id="month-picker" type="month" aria-label="Mois">
+          <button id="btn-next-month" type="button" class="btn btn-secondary">Mois suiv. →</button>
+        </div>
+        <div class="toolbar-group">
+          <button id="btn-print-calendar" type="button" class="btn btn-primary">Imprimer / PDF A4</button>
+        </div>
+      </div>
+
+      <article id="printable-calendar" class="print-sheet landscape-sheet">
+        <div class="sheet-topbar">
+          <div>
+            <h2 id="cal-title" class="sheet-title">CALENDRIER ATELIER</h2>
+            <p class="sheet-sub">Vue mensuelle d'équipe & planification nettoyage (cliquez un jour pour ajouter/retirer un repère)</p>
+          </div>
+          <div id="cal-badge" class="sheet-badge">2026-12</div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="cal-table">
+            <thead>
+              <tr>
+                <th>Lundi</th><th>Mardi</th><th>Mercredi</th><th>Jeudi</th><th>Vendredi</th><th>Samedi</th><th>Dimanche</th>
+              </tr>
+            </thead>
+            <tbody id="cal-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="cal-bottom-bar">
+          <div class="cal-obj-wrap">
+            <strong>Repères du mois :</strong>
+            <span id="cal-objectifs-text"></span>
+          </div>
+          <div class="cal-legend">
+            <span class="chip chip-nettoyage">Nettoyage</span>
+            <span class="chip chip-equipe">Équipe / Prod</span>
+            <span class="chip chip-ferme">Fermeture</span>
+          </div>
+        </div>
+
+        <div class="sheet-footer">
+          <span id="cal-team-footer">Équipe : Théau, Pascal, Lucas, Adrien</span>
+          <span>Traçabilité & relevés gérés sur Octopus HACCP • Format A4 Paysage</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- ONGLET 3 : AFFICHES OCTOPUS & PND -->
+    <section id="tab-affiches" class="tab-panel hidden">
+      <div class="toolbar no-print">
+        <div class="toolbar-group">
+          <button id="btn-poster-octopus" type="button" class="btn btn-secondary active-choice">Affiche Rappels Octopus</button>
+          <button id="btn-poster-pnd" type="button" class="btn btn-secondary">Affiche Plan de Nettoyage (PND)</button>
+        </div>
+        <div class="toolbar-group">
+          <button id="btn-edit-poster" type="button" class="btn btn-secondary">Modifier les consignes</button>
+          <button id="btn-print-poster" type="button" class="btn btn-primary">Imprimer / PDF A4 Portrait</button>
+        </div>
+      </div>
+
+      <article id="printable-poster-octopus" class="print-sheet portrait-sheet"></article>
+      <article id="printable-poster-pnd" class="print-sheet portrait-sheet hidden"></article>
+    </section>
+  </div>
+
+  <!-- Modal édition rapide d'une case du planning -->
+  <div id="shift-modal" class="modal-backdrop hidden no-print" role="dialog" aria-modal="true" aria-labelledby="shift-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="shift-modal-title">Modifier le créneau</h3>
+        <button id="shift-modal-close" type="button" class="btn-icon" aria-label="Fermer">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="preset-section">
+          <span class="field-label">Raccourcis rapides</span>
+          <div id="shift-presets" class="preset-grid"></div>
+        </div>
+        <form id="shift-form" class="modal-form">
+          <div class="form-row">
+            <label for="shift-status">Statut</label>
+            <select id="shift-status">
+              <option value="travail">Travail</option>
+              <option value="repos">Repos</option>
+              <option value="conge">Congé payé</option>
+              <option value="maladie">Arrêt maladie</option>
+              <option value="ferie">Jour férié / Fermé</option>
+            </select>
+          </div>
+          <div class="form-row" id="row-horaire">
+            <label for="shift-horaire">Horaire</label>
+            <input id="shift-horaire" type="text" placeholder="05h00 – 13h00">
+          </div>
+          <div class="form-row checkbox-row" id="row-is-four">
+            <label>
+              <input id="shift-is-four" type="checkbox">
+              Poste du four (ouverture 04h00 / Octopus)
+            </label>
+          </div>
+          <div class="form-row">
+            <label for="shift-note">Note (facultatif)</label>
+            <input id="shift-note" type="text" placeholder="Ex. Four • Ouverture Octopus, Grand nettoyage...">
+          </div>
+          <div class="form-row checkbox-row">
+            <label>
+              <input id="shift-smart-rule" type="checkbox" checked>
+              Appliquer la bascule auto Lucas → Adrien au four si Lucas est absent
+            </label>
+          </div>
+          <div class="modal-actions">
+            <button id="btn-set-day-ferie" type="button" class="btn btn-danger-outline">Mettre tout le labo Férié ce jour</button>
+            <button type="submit" class="btn btn-primary">Enregistrer</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal édition d'un jour du calendrier mensuel -->
+  <div id="cal-modal" class="modal-backdrop hidden no-print" role="dialog" aria-modal="true" aria-labelledby="cal-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="cal-modal-title">Événements du jour</h3>
+        <button id="cal-modal-close" type="button" class="btn-icon" aria-label="Fermer">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="cal-modal-list" class="event-list"></div>
+        <form id="cal-event-form" class="modal-form">
+          <div class="form-row">
+            <label for="cal-event-type">Catégorie</label>
+            <select id="cal-event-type">
+              <option value="nettoyage">Nettoyage (vert)</option>
+              <option value="equipe">Équipe / Production (bleu)</option>
+              <option value="ferme">Fermeture / Férié (rouge)</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="cal-event-text">Libellé</label>
+            <input id="cal-event-text" type="text" required placeholder="Ex. Grand nettoyage hebdo + Chambres froides">
+          </div>
+          <div class="modal-actions">
+            <button type="submit" class="btn btn-primary">Ajouter ce repère</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal édition des consignes Octopus / PND -->
+  <div id="poster-modal" class="modal-backdrop hidden no-print" role="dialog" aria-modal="true" aria-labelledby="poster-modal-title">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <h3 id="poster-modal-title">Modifier les consignes de l'affiche</h3>
+        <button id="poster-modal-close" type="button" class="btn-icon" aria-label="Fermer">✕</button>
+      </div>
+      <div class="modal-body">
+        <form id="poster-form" class="modal-form">
+          <div id="poster-form-fields"></div>
+          <div class="modal-actions">
+            <button type="submit" class="btn btn-primary">Sauvegarder l'affiche</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

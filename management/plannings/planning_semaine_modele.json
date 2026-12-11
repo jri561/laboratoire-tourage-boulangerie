@@ -1,0 +1,53 @@
+{
+  "titre": "PLANNING ÉQUIPE — SEMAINE 1 (ROTATION A)",
+  "periode": "Lucas Lun–Ven (Four) • Adrien Mar–Sam (Four le samedi)",
+  "notes_semaine": "Théau & Pascal : 40h (Lun–Ven 05h–13h). Lucas & Adrien : 35h en alternance (Four toujours 04h–11h en 35h).",
+  "rappel_octopus": "Ouverture (04h00 Four) = Relevé T° froid | Production = Traçabilité lots & DLC | Fermeture (dernier parti) = Relevé T° départ + clôture tâches",
+  "jours": [
+    "Lundi",
+    "Mardi",
+    "Mercredi",
+    "Jeudi",
+    "Vendredi",
+    "Samedi",
+    "Dimanche"
+  ],
+  "horaires": {
+    "theau": [
+      { "horaire": "05h00 – 13h00", "note": "" },
+      { "horaire": "05h00 – 13h00", "note": "" },
+      { "horaire": "05h00 – 13h00", "note": "" },
+      { "horaire": "05h00 – 13h00", "note": "" },
+      { "horaire": "05h00 – 13h00", "note": "" },
+      { "horaire": "REPOS", "note": "" },
+      { "horaire": "REPOS", "note": "" }
+    ],
+    "pascal": [
+      { "horaire": "05h00 – 13h00", "note": "" },
+      { "horaire": "05h00 – 13h00", "note": "" },
+      { "horaire": "05h00 – 13h00", "note": "" },
+      { "horaire": "05h00 – 13h00", "note": "" },
+      { "horaire": "05h00 – 13h00", "note": "" },
+      { "horaire": "REPOS", "note": "" },
+      { "horaire": "REPOS", "note": "" }
+    ],
+    "lucas": [
+      { "horaire": "04h00 – 11h00", "note": "Four • Ouverture Octopus" },
+      { "horaire": "04h00 – 11h00", "note": "Four • Ouverture Octopus" },
+      { "horaire": "04h00 – 11h00", "note": "Four • Ouverture Octopus" },
+      { "horaire": "04h00 – 11h00", "note": "Four • Ouverture Octopus" },
+      { "horaire": "04h00 – 11h00", "note": "Four • Ouverture Octopus" },
+      { "horaire": "REPOS", "note": "" },
+      { "horaire": "REPOS", "note": "" }
+    ],
+    "adrien": [
+      { "horaire": "REPOS", "note": "" },
+      { "horaire": "06h00 – 13h00", "note": "" },
+      { "horaire": "06h00 – 13h00", "note": "" },
+      { "horaire": "06h00 – 13h00", "note": "" },
+      { "horaire": "06h00 – 13h00", "note": "" },
+      { "horaire": "04h00 – 11h00", "note": "Four • Ouv. + Ferm. Octopus" },
+      { "horaire": "REPOS", "note": "" }
+    ]
+  }
+}

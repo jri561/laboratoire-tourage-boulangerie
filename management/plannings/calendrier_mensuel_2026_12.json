@@ -1,0 +1,32 @@
+{
+  "mois": "2026-12",
+  "titre": "CALENDRIER ATELIER — DÉCEMBRE 2026",
+  "objectifs_mois": [
+    "Relevés de températures Octopus obligatoires à l'ouverture (1er arrivé) et à la fermeture (dernier parti).",
+    "Traçabilité des lots matières premières saisie au fil de l'eau sur Octopus (période forte activité fêtes).",
+    "Validation hebdomadaire du Plan de Nettoyage chaque samedi avant fermeture."
+  ],
+  "evenements": {
+    "5": [
+      { "type": "nettoyage", "texte": "Grand nettoyage hebdo + Chambres froides" }
+    ],
+    "12": [
+      { "type": "nettoyage", "texte": "Grand nettoyage hebdo + Bacs & échelles" }
+    ],
+    "19": [
+      { "type": "nettoyage", "texte": "Grand nettoyage hebdo + Cellule flash" }
+    ],
+    "24": [
+      { "type": "equipe", "texte": "Production Réveillon — Clôture Octopus complète" }
+    ],
+    "25": [
+      { "type": "ferme", "texte": "Noël — Laboratoire fermé" }
+    ],
+    "26": [
+      { "type": "nettoyage", "texte": "Grand nettoyage mensuel (Hottes, dessous machines, réserve)" }
+    ],
+    "31": [
+      { "type": "equipe", "texte": "Production Saint-Sylvestre — Relevé T° final Octopus" }
+    ]
+  }
+}
